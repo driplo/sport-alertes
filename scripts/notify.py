@@ -94,6 +94,9 @@ def main():
     ap.add_argument("--now", help="heure simulée, ex. 2026-12-04T11:00")
     ap.add_argument("--state", default=str(STATE))
     args = ap.parse_args()
+    if os.environ.get("GITHUB_ACTIONS") and not (os.environ.get("TELEGRAM_BOT_TOKEN") and os.environ.get("TELEGRAM_CHAT_ID")):
+        print("::warning::Secrets TELEGRAM_BOT_TOKEN / TELEGRAM_CHAT_ID absents : aucune alerte envoyée.")
+        return
     now = dt.datetime.fromisoformat(args.now).replace(tzinfo=PARIS) if args.now else dt.datetime.now(PARIS)
     today = now.date()
     recap_hour = int(os.environ.get("RECAP_HOUR", "7"))
