@@ -1,0 +1,28 @@
+# Grille Endurance — contexte pour Claude
+
+Calendrier des épreuves d'endurance diffusées en France + alertes Telegram. Répondre en français.
+
+## Réglages voulus par l'utilisateur
+- Sports : biathlon, ski de fond, cyclisme (route, cyclo-cross **tous circuits** : Coupe du monde, Superprestige, X²O, HG Cross ex-Exact Cross, championnats, Coupe de France ; VTT), trail (grosses épreuves), athlétisme (Diamond League, championnats).
+- Toutes les épreuves (gratuites et payantes), hommes et femmes.
+- Appareils : Android, MacBook Pro, PC Windows → vue dans Google Agenda (flux .ics), alertes via bot Telegram.
+- Alertes : récap à 7 h, rappels 30 min et 15 min avant.
+- L'utilisateur valide chaque étape : proposer avant de faire des changements importants.
+
+## Fonctionnement
+- `data/events.json` est la **seule source** (champs français : sport, discipline, circuit, debut, fin, heure_fr en heure de Paris, lieu, pays, genre, epreuve, diffuseur_fr, acces, fiabilite_diffuseur ∈ confirmé / probable… / à confirmer, source). `events.csv` = export pour tableur, non lu par les scripts.
+- `scripts/build_ics.py` → `docs/` (calendar.ics + un flux par sport, index.html enveloppant `web/page.html`, copie de events.json). Python stdlib uniquement.
+- `scripts/notify.py` → Telegram ; état anti-doublon dans `state/sent.json`. Test local : `python3 scripts/notify.py --now 2026-12-04T10:55 --state /tmp/t.json`.
+- Workflows : `alertes.yml` (toutes les 10 min, secrets `TELEGRAM_BOT_TOKEN`, `TELEGRAM_CHAT_ID` ; sans secrets → avertissement, rien marqué envoyé), `calendrier.yml` (sur modif des données/scripts + chaque nuit, commit de `docs/`). Les deux committent : toujours `git pull --rebase` avant de pousser.
+- Site : https://driplo.github.io/sport-alertes/ (GitHub Pages, branche main, dossier /docs).
+
+## État au 29/11/2026
+- 246 épreuves de fin nov. 2026 à oct. 2027. 10 diffuseurs confirmés, ~210 probables (déduits des contrats : L'Équipe biathlon jusqu'en 2030, France TV–ASO 2026-2030, L'Équipe Diamond League jusqu'en 2028), 26 à confirmer (surtout cyclo-cross).
+- Heures connues seulement pour le biathlon et les Mondiaux de Falun → les autres épreuves n'ont que le récap du matin.
+- Manquants (non publiés) : Golden Trail Series 2027, date Vuelta Femenina, finale Diamond League 2027, Mondiaux de cross 2027, enduro VTT 2027, dates de la Coupe de France de cyclo-cross (Issoire).
+- Secrets Telegram : en cours d'ajout par l'utilisateur ; ensuite lancer `alertes.yml` à la main pour vérifier la réception.
+
+## Pistes suivantes
+- Automatiser la vérification des diffuseurs (tvsports.fr, tv-programme.com) au lieu de la liste du lundi.
+- Ajouter les heures de départ (cyclo-cross, ski de fond, route) quand elles sont publiées.
+- Compléter les calendriers manquants ci-dessus.
