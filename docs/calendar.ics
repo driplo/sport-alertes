@@ -1,0 +1,4760 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//sport-alertes//FR
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Sport à la TV
+X-WR-TIMEZONE:Europe/Paris
+REFRESH-INTERVAL;VALUE=DURATION:PT6H
+X-PUBLISHED-TTL:PT6H
+BEGIN:VTIMEZONE
+TZID:Europe/Paris
+BEGIN:DAYLIGHT
+TZOFFSETFROM:+0100
+TZOFFSETTO:+0200
+TZNAME:CEST
+DTSTART:19700329T020000
+RRULE:FREQ=YEARLY;BYMONTH=3;BYDAY=-1SU
+END:DAYLIGHT
+BEGIN:STANDARD
+TZOFFSETFROM:+0200
+TZOFFSETTO:+0100
+TZNAME:CET
+DTSTART:19701025T030000
+RRULE:FREQ=YEARLY;BYMONTH=10;BYDAY=-1SU
+END:STANDARD
+END:VTIMEZONE
+BEGIN:VEVENT
+UID:evt-0001@sport-alertes
+DTSTAMP:20261129T115612Z
+DTSTART;TZID=Europe/Paris:20261129T140000
+DTEND;TZID=Europe/Paris:20261129T150000
+SUMMARY:🎯 Sprint 10 km · Kontiolahti (H) — L'Équipe + Eurosport/Max 
+ 🆓
+LOCATION:Kontiolahti\, Finlande
+DESCRIPTION:Biathlon · Biathlon · Coupe du monde IBU\nÉpreuve : Sprint 1
+ 0 km\nDiffusion : L'Équipe + Eurosport/Max (gratuit)\nFiabilité : probab
+ le (droits L'Équipe jusqu'en 2030)\nRegarder : https://www.lequipe.fr/tv/
+ \nSource : proxcskiing.com + wikipedia 2026-27 Biathlon World Cup
+CATEGORIES:Biathlon
+URL:https://www.lequipe.fr/tv/
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:🎯 Sprint 10 km · Kontiolahti (H) — L'Équipe + Eurosport/
+ Max 🆓
+TRIGGER:-PT30M
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:🎯 Sprint 10 km · Kontiolahti (H) — L'Équipe + Eurosport/
+ Max 🆓
+TRIGGER:-PT15M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:evt-0002@sport-alertes
+DTSTAMP:20261129T115612Z
+DTSTART;TZID=Europe/Paris:20261129T171500
+DTEND;TZID=Europe/Paris:20261129T181500
+SUMMARY:🎯 Sprint 7\,5 km · Kontiolahti (F) — L'Équipe + Eurosport/Ma
+ x 🆓
+LOCATION:Kontiolahti\, Finlande
+DESCRIPTION:Biathlon · Biathlon · Coupe du monde IBU\nÉpreuve : Sprint 7
+ \,5 km\nDiffusion : L'Équipe + Eurosport/Max (gratuit)\nFiabilité : prob
+ able (droits L'Équipe jusqu'en 2030)\nRegarder : https://www.lequipe.fr/t
+ v/\nSource : proxcskiing.com + wikipedia 2026-27 Biathlon World Cup
+CATEGORIES:Biathlon
+URL:https://www.lequipe.fr/tv/
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:🎯 Sprint 7\,5 km · Kontiolahti (F) — L'Équipe + Eurospor
+ t/Max 🆓
+TRIGGER:-PT30M
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:🎯 Sprint 7\,5 km · Kontiolahti (F) — L'Équipe + Eurospor
+ t/Max 🆓
+TRIGGER:-PT15M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:evt-0003@sport-alertes
+DTSTAMP:20261129T115612Z
+DTSTART;VALUE=DATE:20261129
+DTEND;VALUE=DATE:20261130
+TRANSP:TRANSPARENT
+SUMMARY:🚴 Coupe du monde UCI · Tábor — Max/Eurosport 💳
+LOCATION:Tábor\, Tchéquie
+DESCRIPTION:Cyclisme · Cyclo-cross · Coupe du monde UCI\nÉpreuve : Cours
+ e élite\nDiffusion : Max/Eurosport (payant)\nFiabilité : à confirmer\nH
+ oraire : non publié\nRegarder : https://www.eurosport.fr/\nSource : sporz
+ a.be calendrier 2026-27 + cyclo-cross.fr (TV France au 29/10/2026)
+CATEGORIES:Cyclisme
+URL:https://www.eurosport.fr/
+END:VEVENT
+BEGIN:VEVENT
+UID:evt-0004@sport-alertes
+DTSTAMP:20261129T115612Z
+DTSTART;VALUE=DATE:20261129
+DTEND;VALUE=DATE:20261130
+TRANSP:TRANSPARENT
+SUMMARY:⛷️ 20 km libre mass start · Ruka — Eurosport/Max 💳
+LOCATION:Ruka\, Finlande
+DESCRIPTION:Ski de fond · Ski de fond · Coupe du monde FIS\nÉpreuve : 20
+  km libre mass start\nDiffusion : Eurosport/Max (payant)\nFiabilité : pro
+ bable\nHoraire : non publié\nRegarder : https://www.eurosport.fr/\nSource
+  : wikipedia 2026-27 FIS Cross-Country World Cup + fis-ski.com
+CATEGORIES:Ski de fond
+URL:https://www.eurosport.fr/
+END:VEVENT
+BEGIN:VEVENT
+UID:evt-0005@sport-alertes
+DTSTAMP:20261129T115612Z
+DTSTART;TZID=Europe/Paris:20261204T112500
+DTEND;TZID=Europe/Paris:20261204T122500
+SUMMARY:🎯 Sprint 7\,5 km · Hochfilzen (F) — L'Équipe + Eurosport/Max
+  🆓
+LOCATION:Hochfilzen\, Autriche
+DESCRIPTION:Biathlon · Biathlon · Coupe du monde IBU\nÉpreuve : Sprint 7
+ \,5 km\nDiffusion : L'Équipe + Eurosport/Max (gratuit)\nFiabilité : prob
+ able (droits L'Équipe jusqu'en 2030)\nRegarder : https://www.lequipe.fr/t
+ v/\nSource : proxcskiing.com + wikipedia 2026-27 Biathlon World Cup
+CATEGORIES:Biathlon
+URL:https://www.lequipe.fr/tv/
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:🎯 Sprint 7\,5 km · Hochfilzen (F) — L'Équipe + Eurosport
+ /Max 🆓
+TRIGGER:-PT30M
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:🎯 Sprint 7\,5 km · Hochfilzen (F) — L'Équipe + Eurosport
+ /Max 🆓
+TRIGGER:-PT15M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:evt-0006@sport-alertes
+DTSTAMP:20261129T115612Z
+DTSTART;TZID=Europe/Paris:20261204T141500
+DTEND;TZID=Europe/Paris:20261204T151500
+SUMMARY:🎯 Sprint 10 km · Hochfilzen (H) — L'Équipe + Eurosport/Max 
+ 🆓
+LOCATION:Hochfilzen\, Autriche
+DESCRIPTION:Biathlon · Biathlon · Coupe du monde IBU\nÉpreuve : Sprint 1
+ 0 km\nDiffusion : L'Équipe + Eurosport/Max (gratuit)\nFiabilité : probab
+ le (droits L'Équipe jusqu'en 2030)\nRegarder : https://www.lequipe.fr/tv/
+ \nSource : proxcskiing.com + wikipedia 2026-27 Biathlon World Cup
+CATEGORIES:Biathlon
+URL:https://www.lequipe.fr/tv/
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:🎯 Sprint 10 km · Hochfilzen (H) — L'Équipe + Eurosport/M
+ ax 🆓
+TRIGGER:-PT30M
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:🎯 Sprint 10 km · Hochfilzen (H) — L'Équipe + Eurosport/M
+ ax 🆓
+TRIGGER:-PT15M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:evt-0007@sport-alertes
+DTSTAMP:20261129T115612Z
+DTSTART;VALUE=DATE:20261204
+DTEND;VALUE=DATE:20261205
+TRANSP:TRANSPARENT
+SUMMARY:⛷️ 10 km classique · Trondheim — Eurosport/Max 💳
+LOCATION:Trondheim\, Norvège
+DESCRIPTION:Ski de fond · Ski de fond · Coupe du monde FIS\nÉpreuve : 10
+  km classique\nDiffusion : Eurosport/Max (payant)\nFiabilité : probable\n
+ Horaire : non publié\nRegarder : https://www.eurosport.fr/\nSource : wiki
+ pedia 2026-27 FIS Cross-Country World Cup + fis-ski.com
+CATEGORIES:Ski de fond
+URL:https://www.eurosport.fr/
+END:VEVENT
+BEGIN:VEVENT
+UID:evt-0008@sport-alertes
+DTSTAMP:20261129T115612Z
+DTSTART;TZID=Europe/Paris:20261205T121500
+DTEND;TZID=Europe/Paris:20261205T131500
+SUMMARY:🎯 Poursuite 10 km · Hochfilzen (F) — L'Équipe + Eurosport/Ma
+ x 🆓
+LOCATION:Hochfilzen\, Autriche
+DESCRIPTION:Biathlon · Biathlon · Coupe du monde IBU\nÉpreuve : Poursuit
+ e 10 km\nDiffusion : L'Équipe + Eurosport/Max (gratuit)\nFiabilité : pro
+ bable (droits L'Équipe jusqu'en 2030)\nRegarder : https://www.lequipe.fr/
+ tv/\nSource : proxcskiing.com + wikipedia 2026-27 Biathlon World Cup
+CATEGORIES:Biathlon
+URL:https://www.lequipe.fr/tv/
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:🎯 Poursuite 10 km · Hochfilzen (F) — L'Équipe + Eurospor
+ t/Max 🆓
+TRIGGER:-PT30M
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:🎯 Poursuite 10 km · Hochfilzen (F) — L'Équipe + Eurospor
+ t/Max 🆓
+TRIGGER:-PT15M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:evt-0009@sport-alertes
+DTSTAMP:20261129T115612Z
+DTSTART;TZID=Europe/Paris:20261205T143000
+DTEND;TZID=Europe/Paris:20261205T153000
+SUMMARY:🎯 Poursuite 12\,5 km · Hochfilzen (H) — L'Équipe + Eurosport
+ /Max 🆓
+LOCATION:Hochfilzen\, Autriche
+DESCRIPTION:Biathlon · Biathlon · Coupe du monde IBU\nÉpreuve : Poursuit
+ e 12\,5 km\nDiffusion : L'Équipe + Eurosport/Max (gratuit)\nFiabilité : 
+ probable (droits L'Équipe jusqu'en 2030)\nRegarder : https://www.lequipe.
+ fr/tv/\nSource : proxcskiing.com + wikipedia 2026-27 Biathlon World Cup
+CATEGORIES:Biathlon
+URL:https://www.lequipe.fr/tv/
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:🎯 Poursuite 12\,5 km · Hochfilzen (H) — L'Équipe + Euros
+ port/Max 🆓
+TRIGGER:-PT30M
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:🎯 Poursuite 12\,5 km · Hochfilzen (H) — L'Équipe + Euros
+ port/Max 🆓
+TRIGGER:-PT15M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:evt-0010@sport-alertes
+DTSTAMP:20261129T115612Z
+DTSTART;VALUE=DATE:20261205
+DTEND;VALUE=DATE:20261206
+TRANSP:TRANSPARENT
+SUMMARY:⛷️ Sprint libre · Trondheim — Eurosport/Max 💳
+LOCATION:Trondheim\, Norvège
+DESCRIPTION:Ski de fond · Ski de fond · Coupe du monde FIS\nÉpreuve : Sp
+ rint libre\nDiffusion : Eurosport/Max (payant)\nFiabilité : probable\nHor
+ aire : non publié\nRegarder : https://www.eurosport.fr/\nSource : wikiped
+ ia 2026-27 FIS Cross-Country World Cup + fis-ski.com
+CATEGORIES:Ski de fond
+URL:https://www.eurosport.fr/
+END:VEVENT
+BEGIN:VEVENT
+UID:evt-0011@sport-alertes
+DTSTAMP:20261129T115612Z
+DTSTART;TZID=Europe/Paris:20261206T113000
+DTEND;TZID=Europe/Paris:20261206T123000
+SUMMARY:🎯 Relais 4x6 km · Hochfilzen (F) — L'Équipe + Eurosport/Max 
+ 🆓
+LOCATION:Hochfilzen\, Autriche
+DESCRIPTION:Biathlon · Biathlon · Coupe du monde IBU\nÉpreuve : Relais 4
+ x6 km\nDiffusion : L'Équipe + Eurosport/Max (gratuit)\nFiabilité : proba
+ ble (droits L'Équipe jusqu'en 2030)\nRegarder : https://www.lequipe.fr/tv
+ /\nSource : proxcskiing.com + wikipedia 2026-27 Biathlon World Cup
+CATEGORIES:Biathlon
+URL:https://www.lequipe.fr/tv/
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:🎯 Relais 4x6 km · Hochfilzen (F) — L'Équipe + Eurosport/
+ Max 🆓
+TRIGGER:-PT30M
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:🎯 Relais 4x6 km · Hochfilzen (F) — L'Équipe + Eurosport/
+ Max 🆓
+TRIGGER:-PT15M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:evt-0012@sport-alertes
+DTSTAMP:20261129T115612Z
+DTSTART;TZID=Europe/Paris:20261206T141500
+DTEND;TZID=Europe/Paris:20261206T151500
+SUMMARY:🎯 Relais 4x7\,5 km · Hochfilzen (H) — L'Équipe + Eurosport/M
+ ax 🆓
+LOCATION:Hochfilzen\, Autriche
+DESCRIPTION:Biathlon · Biathlon · Coupe du monde IBU\nÉpreuve : Relais 4
+ x7\,5 km\nDiffusion : L'Équipe + Eurosport/Max (gratuit)\nFiabilité : pr
+ obable (droits L'Équipe jusqu'en 2030)\nRegarder : https://www.lequipe.fr
+ /tv/\nSource : proxcskiing.com + wikipedia 2026-27 Biathlon World Cup
+CATEGORIES:Biathlon
+URL:https://www.lequipe.fr/tv/
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:🎯 Relais 4x7\,5 km · Hochfilzen (H) — L'Équipe + Eurospo
+ rt/Max 🆓
+TRIGGER:-PT30M
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:🎯 Relais 4x7\,5 km · Hochfilzen (H) — L'Équipe + Eurospo
+ rt/Max 🆓
+TRIGGER:-PT15M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:evt-0013@sport-alertes
+DTSTAMP:20261129T115612Z
+DTSTART;VALUE=DATE:20261206
+DTEND;VALUE=DATE:20261207
+TRANSP:TRANSPARENT
+SUMMARY:🚴 Superprestige · Ruddervoorde — Eurosport 2 (Max) 💳
+LOCATION:Ruddervoorde\, Belgique
+DESCRIPTION:Cyclisme · Cyclo-cross · Superprestige\nÉpreuve : Course él
+ ite\nDiffusion : Eurosport 2 (Max) (payant)\nFiabilité : confirmé\nHorai
+ re : non publié\nRegarder : https://www.eurosport.fr/\nSource : sporza.be
+  calendrier 2026-27 + cyclo-cross.fr (TV France au 29/10/2026)
+CATEGORIES:Cyclisme
+URL:https://www.eurosport.fr/
+END:VEVENT
+BEGIN:VEVENT
+UID:evt-0014@sport-alertes
+DTSTAMP:20261129T115612Z
+DTSTART;VALUE=DATE:20261206
+DTEND;VALUE=DATE:20261207
+TRANSP:TRANSPARENT
+SUMMARY:⛷️ Skiathlon 20 km · Trondheim — Eurosport/Max 💳
+LOCATION:Trondheim\, Norvège
+DESCRIPTION:Ski de fond · Ski de fond · Coupe du monde FIS\nÉpreuve : Sk
+ iathlon 20 km\nDiffusion : Eurosport/Max (payant)\nFiabilité : probable\n
+ Horaire : non publié\nRegarder : https://www.eurosport.fr/\nSource : wiki
+ pedia 2026-27 FIS Cross-Country World Cup + fis-ski.com
+CATEGORIES:Ski de fond
+URL:https://www.eurosport.fr/
+END:VEVENT
+BEGIN:VEVENT
+UID:evt-0015@sport-alertes
+DTSTAMP:20261129T115612Z
+DTSTART;TZID=Europe/Paris:20261210T141500
+DTEND;TZID=Europe/Paris:20261210T151500
+SUMMARY:🎯 Sprint 7\,5 km · Annecy-Le Grand-Bornand (F) — L'Équipe + 
+ Eurosport/Max 🆓
+LOCATION:Annecy-Le Grand-Bornand\, France
+DESCRIPTION:Biathlon · Biathlon · Coupe du monde IBU\nÉpreuve : Sprint 7
+ \,5 km\nDiffusion : L'Équipe + Eurosport/Max (gratuit)\nFiabilité : prob
+ able (droits L'Équipe jusqu'en 2030)\nRegarder : https://www.lequipe.fr/t
+ v/\nSource : proxcskiing.com + wikipedia 2026-27 Biathlon World Cup
+CATEGORIES:Biathlon
+URL:https://www.lequipe.fr/tv/
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:🎯 Sprint 7\,5 km · Annecy-Le Grand-Bornand (F) — L'Équip
+ e + Eurosport/Max 🆓
+TRIGGER:-PT30M
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:🎯 Sprint 7\,5 km · Annecy-Le Grand-Bornand (F) — L'Équip
+ e + Eurosport/Max 🆓
+TRIGGER:-PT15M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:evt-0016@sport-alertes
+DTSTAMP:20261129T115612Z
+DTSTART;TZID=Europe/Paris:20261211T141500
+DTEND;TZID=Europe/Paris:20261211T151500
+SUMMARY:🎯 Sprint 10 km · Annecy-Le Grand-Bornand (H) — L'Équipe + Eu
+ rosport/Max 🆓
+LOCATION:Annecy-Le Grand-Bornand\, France
+DESCRIPTION:Biathlon · Biathlon · Coupe du monde IBU\nÉpreuve : Sprint 1
+ 0 km\nDiffusion : L'Équipe + Eurosport/Max (gratuit)\nFiabilité : probab
+ le (droits L'Équipe jusqu'en 2030)\nRegarder : https://www.lequipe.fr/tv/
+ \nSource : proxcskiing.com + wikipedia 2026-27 Biathlon World Cup
+CATEGORIES:Biathlon
+URL:https://www.lequipe.fr/tv/
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:🎯 Sprint 10 km · Annecy-Le Grand-Bornand (H) — L'Équipe 
+ + Eurosport/Max 🆓
+TRIGGER:-PT30M
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:🎯 Sprint 10 km · Annecy-Le Grand-Bornand (H) — L'Équipe 
+ + Eurosport/Max 🆓
+TRIGGER:-PT15M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:evt-0017@sport-alertes
+DTSTAMP:20261129T115612Z
+DTSTART;VALUE=DATE:20261211
+DTEND;VALUE=DATE:20261212
+TRANSP:TRANSPARENT
+SUMMARY:⛷️ Team sprint libre · Davos — Eurosport/Max 💳
+LOCATION:Davos\, Suisse
+DESCRIPTION:Ski de fond · Ski de fond · Coupe du monde FIS\nÉpreuve : Te
+ am sprint libre\nDiffusion : Eurosport/Max (payant)\nFiabilité : probable
+ \nHoraire : non publié\nRegarder : https://www.eurosport.fr/\nSource : wi
+ kipedia 2026-27 FIS Cross-Country World Cup + fis-ski.com
+CATEGORIES:Ski de fond
+URL:https://www.eurosport.fr/
+END:VEVENT
+BEGIN:VEVENT
+UID:evt-0018@sport-alertes
+DTSTAMP:20261129T115612Z
+DTSTART;TZID=Europe/Paris:20261212T121500
+DTEND;TZID=Europe/Paris:20261212T131500
+SUMMARY:🎯 Poursuite 10 km · Annecy-Le Grand-Bornand (F) — L'Équipe +
+  Eurosport/Max 🆓
+LOCATION:Annecy-Le Grand-Bornand\, France
+DESCRIPTION:Biathlon · Biathlon · Coupe du monde IBU\nÉpreuve : Poursuit
+ e 10 km\nDiffusion : L'Équipe + Eurosport/Max (gratuit)\nFiabilité : pro
+ bable (droits L'Équipe jusqu'en 2030)\nRegarder : https://www.lequipe.fr/
+ tv/\nSource : proxcskiing.com + wikipedia 2026-27 Biathlon World Cup
+CATEGORIES:Biathlon
+URL:https://www.lequipe.fr/tv/
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:🎯 Poursuite 10 km · Annecy-Le Grand-Bornand (F) — L'Équi
+ pe + Eurosport/Max 🆓
+TRIGGER:-PT30M
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:🎯 Poursuite 10 km · Annecy-Le Grand-Bornand (F) — L'Équi
+ pe + Eurosport/Max 🆓
+TRIGGER:-PT15M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:evt-0019@sport-alertes
+DTSTAMP:20261129T115612Z
+DTSTART;TZID=Europe/Paris:20261212T144500
+DTEND;TZID=Europe/Paris:20261212T154500
+SUMMARY:🎯 Poursuite 12\,5 km · Annecy-Le Grand-Bornand (H) — L'Équip
+ e + Eurosport/Max 🆓
+LOCATION:Annecy-Le Grand-Bornand\, France
+DESCRIPTION:Biathlon · Biathlon · Coupe du monde IBU\nÉpreuve : Poursuit
+ e 12\,5 km\nDiffusion : L'Équipe + Eurosport/Max (gratuit)\nFiabilité : 
+ probable (droits L'Équipe jusqu'en 2030)\nRegarder : https://www.lequipe.
+ fr/tv/\nSource : proxcskiing.com + wikipedia 2026-27 Biathlon World Cup
+CATEGORIES:Biathlon
+URL:https://www.lequipe.fr/tv/
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:🎯 Poursuite 12\,5 km · Annecy-Le Grand-Bornand (H) — L'É
+ quipe + Eurosport/Max 🆓
+TRIGGER:-PT30M
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:🎯 Poursuite 12\,5 km · Annecy-Le Grand-Bornand (H) — L'É
+ quipe + Eurosport/Max 🆓
+TRIGGER:-PT15M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:evt-0020@sport-alertes
+DTSTAMP:20261129T115612Z
+DTSTART;VALUE=DATE:20261212
+DTEND;VALUE=DATE:20261214
+TRANSP:TRANSPARENT
+SUMMARY:🚴 Manches 5 et 6 · Saint-Prouant — Pas de direct annoncé (V
+ élo+TV FFC ?) ❔
+LOCATION:Saint-Prouant\, France
+DESCRIPTION:Cyclisme · Cyclo-cross · Coupe de France FFC\nÉpreuve : Manc
+ hes 5 et 6\nDiffusion : Pas de direct annoncé (Vélo+TV FFC ?) (inconnu)\
+ nFiabilité : à confirmer\nHoraire : non publié\nSource : dicodusport.fr
+  + cyclo-cross.fr
+CATEGORIES:Cyclisme
+END:VEVENT
+BEGIN:VEVENT
+UID:evt-0021@sport-alertes
+DTSTAMP:20261129T115612Z
+DTSTART;VALUE=DATE:20261212
+DTEND;VALUE=DATE:20261213
+TRANSP:TRANSPARENT
+SUMMARY:⛷️ Sprint libre · Davos — Eurosport/Max 💳
+LOCATION:Davos\, Suisse
+DESCRIPTION:Ski de fond · Ski de fond · Coupe du monde FIS\nÉpreuve : Sp
+ rint libre\nDiffusion : Eurosport/Max (payant)\nFiabilité : probable\nHor
+ aire : non publié\nRegarder : https://www.eurosport.fr/\nSource : wikiped
+ ia 2026-27 FIS Cross-Country World Cup + fis-ski.com
+CATEGORIES:Ski de fond
+URL:https://www.eurosport.fr/
+END:VEVENT
+BEGIN:VEVENT
+UID:evt-0022@sport-alertes
+DTSTAMP:20261129T115612Z
+DTSTART;TZID=Europe/Paris:20261213T121500
+DTEND;TZID=Europe/Paris:20261213T131500
+SUMMARY:🎯 Mass start 12\,5 km · Annecy-Le Grand-Bornand (F) — L'Équi
+ pe + Eurosport/Max 🆓
+LOCATION:Annecy-Le Grand-Bornand\, France
+DESCRIPTION:Biathlon · Biathlon · Coupe du monde IBU\nÉpreuve : Mass sta
+ rt 12\,5 km\nDiffusion : L'Équipe + Eurosport/Max (gratuit)\nFiabilité :
+  probable (droits L'Équipe jusqu'en 2030)\nRegarder : https://www.lequipe
+ .fr/tv/\nSource : proxcskiing.com + wikipedia 2026-27 Biathlon World Cup
+CATEGORIES:Biathlon
+URL:https://www.lequipe.fr/tv/
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:🎯 Mass start 12\,5 km · Annecy-Le Grand-Bornand (F) — L'
+ Équipe + Eurosport/Max 🆓
+TRIGGER:-PT30M
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:🎯 Mass start 12\,5 km · Annecy-Le Grand-Bornand (F) — L'
+ Équipe + Eurosport/Max 🆓
+TRIGGER:-PT15M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:evt-0023@sport-alertes
+DTSTAMP:20261129T115612Z
+DTSTART;TZID=Europe/Paris:20261213T144500
+DTEND;TZID=Europe/Paris:20261213T154500
+SUMMARY:🎯 Mass start 15 km · Annecy-Le Grand-Bornand (H) — L'Équipe 
+ + Eurosport/Max 🆓
+LOCATION:Annecy-Le Grand-Bornand\, France
+DESCRIPTION:Biathlon · Biathlon · Coupe du monde IBU\nÉpreuve : Mass sta
+ rt 15 km\nDiffusion : L'Équipe + Eurosport/Max (gratuit)\nFiabilité : pr
+ obable (droits L'Équipe jusqu'en 2030)\nRegarder : https://www.lequipe.fr
+ /tv/\nSource : proxcskiing.com + wikipedia 2026-27 Biathlon World Cup
+CATEGORIES:Biathlon
+URL:https://www.lequipe.fr/tv/
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:🎯 Mass start 15 km · Annecy-Le Grand-Bornand (H) — L'Équ
+ ipe + Eurosport/Max 🆓
+TRIGGER:-PT30M
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:🎯 Mass start 15 km · Annecy-Le Grand-Bornand (H) — L'Équ
+ ipe + Eurosport/Max 🆓
+TRIGGER:-PT15M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:evt-0024@sport-alertes
+DTSTAMP:20261129T115612Z
+DTSTART;VALUE=DATE:20261213
+DTEND;VALUE=DATE:20261214
+TRANSP:TRANSPARENT
+SUMMARY:🏃 Championnats d'Europe de cross · Belgrade — Eurovision Spor
+ t (stream gratuit) / France TV ? 🆓
+LOCATION:Belgrade\, Serbie
+DESCRIPTION:Athlétisme · Cross-country · Championnats d'Europe\nÉpreuve
+  : Championnats d'Europe de cross\nDiffusion : Eurovision Sport (stream gr
+ atuit) / France TV ? (gratuit (streaming))\nFiabilité : à confirmer\nHor
+ aire : non publié\nRegarder : https://www.france.tv/sport/\nSource : athl
+ eticsweekly.com\, runblogrun.com
+CATEGORIES:Athlétisme
+URL:https://www.france.tv/sport/
+END:VEVENT
+BEGIN:VEVENT
+UID:evt-0025@sport-alertes
+DTSTAMP:20261129T115612Z
+DTSTART;VALUE=DATE:20261213
+DTEND;VALUE=DATE:20261214
+TRANSP:TRANSPARENT
+SUMMARY:🚴 Coupe du monde UCI · Glasgow — Max/Eurosport 💳
+LOCATION:Glasgow\, Royaume-Uni
+DESCRIPTION:Cyclisme · Cyclo-cross · Coupe du monde UCI\nÉpreuve : Cours
+ e élite\nDiffusion : Max/Eurosport (payant)\nFiabilité : à confirmer\nH
+ oraire : non publié\nRegarder : https://www.eurosport.fr/\nSource : sporz
+ a.be calendrier 2026-27 + cyclo-cross.fr (TV France au 29/10/2026)
+CATEGORIES:Cyclisme
+URL:https://www.eurosport.fr/
+END:VEVENT
+BEGIN:VEVENT
+UID:evt-0026@sport-alertes
+DTSTAMP:20261129T115612Z
+DTSTART;VALUE=DATE:20261213
+DTEND;VALUE=DATE:20261214
+TRANSP:TRANSPARENT
+SUMMARY:⛷️ 5 km libre (heat mass start) · Davos — Eurosport/Max 💳
+LOCATION:Davos\, Suisse
+DESCRIPTION:Ski de fond · Ski de fond · Coupe du monde FIS\nÉpreuve : 5 
+ km libre (heat mass start)\nDiffusion : Eurosport/Max (payant)\nFiabilité
+  : probable\nHoraire : non publié\nRegarder : https://www.eurosport.fr/\n
+ Source : wikipedia 2026-27 FIS Cross-Country World Cup + fis-ski.com
+CATEGORIES:Ski de fond
+URL:https://www.eurosport.fr/
+END:VEVENT
+BEGIN:VEVENT
+UID:evt-0027@sport-alertes
+DTSTAMP:20261129T115612Z
+DTSTART;VALUE=DATE:20261217
+DTEND;VALUE=DATE:20261218
+TRANSP:TRANSPARENT
+SUMMARY:🚴 HG Cross · Mol — Max 💳
+LOCATION:Mol\, Belgique
+DESCRIPTION:Cyclisme · Cyclo-cross · HG Cross\nÉpreuve : Course élite\n
+ Diffusion : Max (payant)\nFiabilité : à confirmer\nHoraire : non publié
+ \nRegarder : https://www.hbomax.com/fr/fr\nSource : sporza.be calendrier 2
+ 026-27 + cyclo-cross.fr (TV France au 29/10/2026)
+CATEGORIES:Cyclisme
+URL:https://www.hbomax.com/fr/fr
+END:VEVENT
+BEGIN:VEVENT
+UID:evt-0028@sport-alertes
+DTSTAMP:20261129T115612Z
+DTSTART;VALUE=DATE:20261219
+DTEND;VALUE=DATE:20261220
+TRANSP:TRANSPARENT
+SUMMARY:🚴 Coupe du monde UCI · Anvers — Max/Eurosport 💳
+LOCATION:Anvers\, Belgique
+DESCRIPTION:Cyclisme · Cyclo-cross · Coupe du monde UCI\nÉpreuve : Cours
+ e élite\nDiffusion : Max/Eurosport (payant)\nFiabilité : à confirmer\nH
+ oraire : non publié\nRegarder : https://www.eurosport.fr/\nSource : sporz
+ a.be calendrier 2026-27 + cyclo-cross.fr (TV France au 29/10/2026)
+CATEGORIES:Cyclisme
+URL:https://www.eurosport.fr/
+END:VEVENT
+BEGIN:VEVENT
+UID:evt-0029@sport-alertes
+DTSTAMP:20261129T115612Z
+DTSTART;VALUE=DATE:20261220
+DTEND;VALUE=DATE:20261221
+TRANSP:TRANSPARENT
+SUMMARY:🚴 Coupe du monde UCI · Koksijde — Max/Eurosport 💳
+LOCATION:Koksijde\, Belgique
+DESCRIPTION:Cyclisme · Cyclo-cross · Coupe du monde UCI\nÉpreuve : Cours
+ e élite\nDiffusion : Max/Eurosport (payant)\nFiabilité : à confirmer\nH
+ oraire : non publié\nRegarder : https://www.eurosport.fr/\nSource : sporz
+ a.be calendrier 2026-27 + cyclo-cross.fr (TV France au 29/10/2026)
+CATEGORIES:Cyclisme
+URL:https://www.eurosport.fr/
+END:VEVENT
+BEGIN:VEVENT
+UID:evt-0030@sport-alertes
+DTSTAMP:20261129T115612Z
+DTSTART;VALUE=DATE:20261222
+DTEND;VALUE=DATE:20261223
+TRANSP:TRANSPARENT
+SUMMARY:🚴 X²O Badkamers Trofee · Hofstade — Max 💳
+LOCATION:Hofstade\, Belgique
+DESCRIPTION:Cyclisme · Cyclo-cross · X²O Badkamers Trofee\nÉpreuve : Co
+ urse élite\nDiffusion : Max (payant)\nFiabilité : à confirmer\nHoraire 
+ : non publié\nRegarder : https://www.hbomax.com/fr/fr\nSource : sporza.be
+  calendrier 2026-27 + cyclo-cross.fr (TV France au 29/10/2026)
+CATEGORIES:Cyclisme
+URL:https://www.hbomax.com/fr/fr
+END:VEVENT
+BEGIN:VEVENT
+UID:evt-0031@sport-alertes
+DTSTAMP:20261129T115612Z
+DTSTART;VALUE=DATE:20261223
+DTEND;VALUE=DATE:20261224
+TRANSP:TRANSPARENT
+SUMMARY:🚴 X²O Badkamers Trofee · Loenhout — Max 💳
+LOCATION:Loenhout\, Belgique
+DESCRIPTION:Cyclisme · Cyclo-cross · X²O Badkamers Trofee\nÉpreuve : Co
+ urse élite\nDiffusion : Max (payant)\nFiabilité : à confirmer\nHoraire 
+ : non publié\nRegarder : https://www.hbomax.com/fr/fr\nSource : sporza.be
+  calendrier 2026-27 + cyclo-cross.fr (TV France au 29/10/2026)
+CATEGORIES:Cyclisme
+URL:https://www.hbomax.com/fr/fr
+END:VEVENT
+BEGIN:VEVENT
+UID:evt-0032@sport-alertes
+DTSTAMP:20261129T115612Z
+DTSTART;VALUE=DATE:20261225
+DTEND;VALUE=DATE:20261226
+TRANSP:TRANSPARENT
+SUMMARY:🚴 Superprestige · Heusden-Zolder — Eurosport 1 (Max) 💳
+LOCATION:Heusden-Zolder\, Belgique
+DESCRIPTION:Cyclisme · Cyclo-cross · Superprestige\nÉpreuve : Course él
+ ite\nDiffusion : Eurosport 1 (Max) (payant)\nFiabilité : confirmé\nHorai
+ re : non publié\nRegarder : https://www.eurosport.fr/\nSource : sporza.be
+  calendrier 2026-27 + cyclo-cross.fr (TV France au 29/10/2026)
+CATEGORIES:Cyclisme
+URL:https://www.eurosport.fr/
+END:VEVENT
+BEGIN:VEVENT
+UID:evt-0033@sport-alertes
+DTSTAMP:20261129T115612Z
+DTSTART;VALUE=DATE:20261226
+DTEND;VALUE=DATE:20261227
+TRANSP:TRANSPARENT
+SUMMARY:🚴 Coupe du monde UCI · Gavere — Max/Eurosport 💳
+LOCATION:Gavere\, Belgique
+DESCRIPTION:Cyclisme · Cyclo-cross · Coupe du monde UCI\nÉpreuve : Cours
+ e élite\nDiffusion : Max/Eurosport (payant)\nFiabilité : à confirmer\nH
+ oraire : non publié\nRegarder : https://www.eurosport.fr/\nSource : sporz
+ a.be calendrier 2026-27 + cyclo-cross.fr (TV France au 29/10/2026)
+CATEGORIES:Cyclisme
+URL:https://www.eurosport.fr/
+END:VEVENT
+BEGIN:VEVENT
+UID:evt-0034@sport-alertes
+DTSTAMP:20261129T115612Z
+DTSTART;VALUE=DATE:20261227
+DTEND;VALUE=DATE:20261228
+TRANSP:TRANSPARENT
+SUMMARY:🚴 Coupe du monde UCI · Namur — Max/Eurosport 💳
+LOCATION:Namur\, Belgique
+DESCRIPTION:Cyclisme · Cyclo-cross · Coupe du monde UCI\nÉpreuve : Cours
+ e élite\nDiffusion : Max/Eurosport (payant)\nFiabilité : à confirmer\nH
+ oraire : non publié\nRegarder : https://www.eurosport.fr/\nSource : sporz
+ a.be calendrier 2026-27 + cyclo-cross.fr (TV France au 29/10/2026)
+CATEGORIES:Cyclisme
+URL:https://www.eurosport.fr/
+END:VEVENT
+BEGIN:VEVENT
+UID:evt-0035@sport-alertes
+DTSTAMP:20261129T115612Z
+DTSTART;VALUE=DATE:20261229
+DTEND;VALUE=DATE:20261230
+TRANSP:TRANSPARENT
+SUMMARY:🚴 Coupe du monde UCI · Besançon — Non communiqué (clair pos
+ sible) ❔
+LOCATION:Besançon\, France
+DESCRIPTION:Cyclisme · Cyclo-cross · Coupe du monde UCI\nÉpreuve : Cours
+ e élite\nDiffusion : Non communiqué (clair possible) (inconnu)\nFiabilit
+ é : à confirmer\nHoraire : non publié\nSource : sporza.be calendrier 20
+ 26-27 + cyclo-cross.fr (TV France au 29/10/2026)
+CATEGORIES:Cyclisme
+END:VEVENT
+BEGIN:VEVENT
+UID:evt-0036@sport-alertes
+DTSTAMP:20261129T115612Z
+DTSTART;VALUE=DATE:20261230
+DTEND;VALUE=DATE:20261231
+TRANSP:TRANSPARENT
+SUMMARY:🚴 Superprestige · Diegem — Eurosport 1 (Max) 💳
+LOCATION:Diegem\, Belgique
+DESCRIPTION:Cyclisme · Cyclo-cross · Superprestige\nÉpreuve : Course él
+ ite\nDiffusion : Eurosport 1 (Max) (payant)\nFiabilité : confirmé\nHorai
+ re : non publié\nRegarder : https://www.eurosport.fr/\nSource : sporza.be
+  calendrier 2026-27 + cyclo-cross.fr (TV France au 29/10/2026)
+CATEGORIES:Cyclisme
+URL:https://www.eurosport.fr/
+END:VEVENT
+BEGIN:VEVENT
+UID:evt-0037@sport-alertes
+DTSTAMP:20261129T115612Z
+DTSTART;VALUE=DATE:20270101
+DTEND;VALUE=DATE:20270102
+TRANSP:TRANSPARENT
+SUMMARY:🚴 X²O Badkamers Trofee · Baal — Max 💳
+LOCATION:Baal\, Belgique
+DESCRIPTION:Cyclisme · Cyclo-cross · X²O Badkamers Trofee\nÉpreuve : Co
+ urse élite\nDiffusion : Max (payant)\nFiabilité : à confirmer\nHoraire 
+ : non publié\nRegarder : https://www.hbomax.com/fr/fr\nSource : sporza.be
+  calendrier 2026-27 + cyclo-cross.fr (TV France au 29/10/2026)
+CATEGORIES:Cyclisme
+URL:https://www.hbomax.com/fr/fr
+END:VEVENT
+BEGIN:VEVENT
+UID:evt-0038@sport-alertes
+DTSTAMP:20261129T115612Z
+DTSTART;VALUE=DATE:20270101
+DTEND;VALUE=DATE:20270102
+TRANSP:TRANSPARENT
+SUMMARY:⛷️ Sprint classique (étape 1) · Les Rousses — Eurosport/Max
+  (+ L'Équipe pour les étapes françaises ?) 💳
+LOCATION:Les Rousses\, France
+DESCRIPTION:Ski de fond · Ski de fond · Tour de Ski\nÉpreuve : Sprint cl
+ assique (étape 1)\nDiffusion : Eurosport/Max (+ L'Équipe pour les étape
+ s françaises ?) (payant)\nFiabilité : probable\nHoraire : non publié\nR
+ egarder : https://www.lequipe.fr/tv/\nSource : wikipedia 2026-27 FIS Cross
+ -Country World Cup + fis-ski.com
+CATEGORIES:Ski de fond
+URL:https://www.lequipe.fr/tv/
+END:VEVENT
+BEGIN:VEVENT
+UID:evt-0039@sport-alertes
+DTSTAMP:20261129T115612Z
+DTSTART;TZID=Europe/Paris:20270102T112500
+DTEND;TZID=Europe/Paris:20270102T122500
+SUMMARY:🎯 Sprint 10 km · Pokljuka (H) — L'Équipe + Eurosport/Max 
+ 🆓
+LOCATION:Pokljuka\, Slovénie
+DESCRIPTION:Biathlon · Biathlon · Coupe du monde IBU\nÉpreuve : Sprint 1
+ 0 km\nDiffusion : L'Équipe + Eurosport/Max (gratuit)\nFiabilité : probab
+ le (droits L'Équipe jusqu'en 2030)\nRegarder : https://www.lequipe.fr/tv/
+ \nSource : proxcskiing.com + wikipedia 2026-27 Biathlon World Cup
+CATEGORIES:Biathlon
+URL:https://www.lequipe.fr/tv/
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:🎯 Sprint 10 km · Pokljuka (H) — L'Équipe + Eurosport/Max
+  🆓
+TRIGGER:-PT30M
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:🎯 Sprint 10 km · Pokljuka (H) — L'Équipe + Eurosport/Max
+  🆓
+TRIGGER:-PT15M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:evt-0040@sport-alertes
+DTSTAMP:20261129T115612Z
+DTSTART;TZID=Europe/Paris:20270102T141000
+DTEND;TZID=Europe/Paris:20270102T151000
+SUMMARY:🎯 Sprint 7\,5 km · Pokljuka (F) — L'Équipe + Eurosport/Max 
+ 🆓
+LOCATION:Pokljuka\, Slovénie
+DESCRIPTION:Biathlon · Biathlon · Coupe du monde IBU\nÉpreuve : Sprint 7
+ \,5 km\nDiffusion : L'Équipe + Eurosport/Max (gratuit)\nFiabilité : prob
+ able (droits L'Équipe jusqu'en 2030)\nRegarder : https://www.lequipe.fr/t
+ v/\nSource : proxcskiing.com + wikipedia 2026-27 Biathlon World Cup
+CATEGORIES:Biathlon
+URL:https://www.lequipe.fr/tv/
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:🎯 Sprint 7\,5 km · Pokljuka (F) — L'Équipe + Eurosport/M
+ ax 🆓
+TRIGGER:-PT30M
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:🎯 Sprint 7\,5 km · Pokljuka (F) — L'Équipe + Eurosport/M
+ ax 🆓
+TRIGGER:-PT15M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:evt-0041@sport-alertes
+DTSTAMP:20261129T115612Z
+DTSTART;VALUE=DATE:20270102
+DTEND;VALUE=DATE:20270103
+TRANSP:TRANSPARENT
+SUMMARY:🚴 Superprestige · Gullegem — Eurosport 2 (Max) 💳
+LOCATION:Gullegem\, Belgique
+DESCRIPTION:Cyclisme · Cyclo-cross · Superprestige\nÉpreuve : Course él
+ ite\nDiffusion : Eurosport 2 (Max) (payant)\nFiabilité : confirmé\nHorai
+ re : non publié\nRegarder : https://www.eurosport.fr/\nSource : sporza.be
+  calendrier 2026-27 + cyclo-cross.fr (TV France au 29/10/2026)
+CATEGORIES:Cyclisme
+URL:https://www.eurosport.fr/
+END:VEVENT
+BEGIN:VEVENT
+UID:evt-0042@sport-alertes
+DTSTAMP:20261129T115612Z
+DTSTART;VALUE=DATE:20270102
+DTEND;VALUE=DATE:20270103
+TRANSP:TRANSPARENT
+SUMMARY:⛷️ 20 km classique mass start (étape 2) · Les Rousses — Eur
+ osport/Max (+ L'Équipe pour les étapes françaises ?) 💳
+LOCATION:Les Rousses\, France
+DESCRIPTION:Ski de fond · Ski de fond · Tour de Ski\nÉpreuve : 20 km cla
+ ssique mass start (étape 2)\nDiffusion : Eurosport/Max (+ L'Équipe pour 
+ les étapes françaises ?) (payant)\nFiabilité : probable\nHoraire : non 
+ publié\nRegarder : https://www.lequipe.fr/tv/\nSource : wikipedia 2026-27
+  FIS Cross-Country World Cup + fis-ski.com
+CATEGORIES:Ski de fond
+URL:https://www.lequipe.fr/tv/
+END:VEVENT
+BEGIN:VEVENT
+UID:evt-0043@sport-alertes
+DTSTAMP:20261129T115612Z
+DTSTART;TZID=Europe/Paris:20270103T113500
+DTEND;TZID=Europe/Paris:20270103T123500
+SUMMARY:🎯 Relais 4x7\,5 km · Pokljuka (H) — L'Équipe + Eurosport/Max
+  🆓
+LOCATION:Pokljuka\, Slovénie
+DESCRIPTION:Biathlon · Biathlon · Coupe du monde IBU\nÉpreuve : Relais 4
+ x7\,5 km\nDiffusion : L'Équipe + Eurosport/Max (gratuit)\nFiabilité : pr
+ obable (droits L'Équipe jusqu'en 2030)\nRegarder : https://www.lequipe.fr
+ /tv/\nSource : proxcskiing.com + wikipedia 2026-27 Biathlon World Cup
+CATEGORIES:Biathlon
+URL:https://www.lequipe.fr/tv/
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:🎯 Relais 4x7\,5 km · Pokljuka (H) — L'Équipe + Eurosport
+ /Max 🆓
+TRIGGER:-PT30M
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:🎯 Relais 4x7\,5 km · Pokljuka (H) — L'Équipe + Eurosport
+ /Max 🆓
+TRIGGER:-PT15M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:evt-0044@sport-alertes
+DTSTAMP:20261129T115612Z
+DTSTART;TZID=Europe/Paris:20270103T141500
+DTEND;TZID=Europe/Paris:20270103T151500
+SUMMARY:🎯 Relais 4x6 km · Pokljuka (F) — L'Équipe + Eurosport/Max 
+ 🆓
+LOCATION:Pokljuka\, Slovénie
+DESCRIPTION:Biathlon · Biathlon · Coupe du monde IBU\nÉpreuve : Relais 4
+ x6 km\nDiffusion : L'Équipe + Eurosport/Max (gratuit)\nFiabilité : proba
+ ble (droits L'Équipe jusqu'en 2030)\nRegarder : https://www.lequipe.fr/tv
+ /\nSource : proxcskiing.com + wikipedia 2026-27 Biathlon World Cup
+CATEGORIES:Biathlon
+URL:https://www.lequipe.fr/tv/
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:🎯 Relais 4x6 km · Pokljuka (F) — L'Équipe + Eurosport/Ma
+ x 🆓
+TRIGGER:-PT30M
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:🎯 Relais 4x6 km · Pokljuka (F) — L'Équipe + Eurosport/Ma
+ x 🆓
+TRIGGER:-PT15M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:evt-0045@sport-alertes
+DTSTAMP:20261129T115612Z
+DTSTART;VALUE=DATE:20270103
+DTEND;VALUE=DATE:20270104
+TRANSP:TRANSPARENT
+SUMMARY:🚴 Coupe du monde UCI · Zonhoven — Max/Eurosport 💳
+LOCATION:Zonhoven\, Belgique
+DESCRIPTION:Cyclisme · Cyclo-cross · Coupe du monde UCI\nÉpreuve : Cours
+ e élite\nDiffusion : Max/Eurosport (payant)\nFiabilité : à confirmer\nH
+ oraire : non publié\nRegarder : https://www.eurosport.fr/\nSource : sporz
+ a.be calendrier 2026-27 + cyclo-cross.fr (TV France au 29/10/2026)
+CATEGORIES:Cyclisme
+URL:https://www.eurosport.fr/
+END:VEVENT
+BEGIN:VEVENT
+UID:evt-0046@sport-alertes
+DTSTAMP:20261129T115612Z
+DTSTART;VALUE=DATE:20270103
+DTEND;VALUE=DATE:20270104
+TRANSP:TRANSPARENT
+SUMMARY:⛷️ 15 km libre poursuite (étape 3) · Les Rousses — Eurospor
+ t/Max (+ L'Équipe pour les étapes françaises ?) 💳
+LOCATION:Les Rousses\, France
+DESCRIPTION:Ski de fond · Ski de fond · Tour de Ski\nÉpreuve : 15 km lib
+ re poursuite (étape 3)\nDiffusion : Eurosport/Max (+ L'Équipe pour les 
+ étapes françaises ?) (payant)\nFiabilité : probable\nHoraire : non publ
+ ié\nRegarder : https://www.lequipe.fr/tv/\nSource : wikipedia 2026-27 FIS
+  Cross-Country World Cup + fis-ski.com
+CATEGORIES:Ski de fond
+URL:https://www.lequipe.fr/tv/
+END:VEVENT
+BEGIN:VEVENT
+UID:evt-0047@sport-alertes
+DTSTAMP:20261129T115612Z
+DTSTART;VALUE=DATE:20270105
+DTEND;VALUE=DATE:20270106
+TRANSP:TRANSPARENT
+SUMMARY:⛷️ 15 km classique mass start (étape 4) · Oberstdorf — Euro
+ sport/Max 💳
+LOCATION:Oberstdorf\, Allemagne
+DESCRIPTION:Ski de fond · Ski de fond · Tour de Ski\nÉpreuve : 15 km cla
+ ssique mass start (étape 4)\nDiffusion : Eurosport/Max (payant)\nFiabilit
+ é : probable\nHoraire : non publié\nRegarder : https://www.eurosport.fr/
+ \nSource : wikipedia 2026-27 FIS Cross-Country World Cup + fis-ski.com
+CATEGORIES:Ski de fond
+URL:https://www.eurosport.fr/
+END:VEVENT
+BEGIN:VEVENT
+UID:evt-0048@sport-alertes
+DTSTAMP:20261129T115612Z
+DTSTART;TZID=Europe/Paris:20270106T141500
+DTEND;TZID=Europe/Paris:20270106T151500
+SUMMARY:🎯 Relais 4x6 km · Ruhpolding (F) — L'Équipe + Eurosport/Max 
+ 🆓
+LOCATION:Ruhpolding\, Allemagne
+DESCRIPTION:Biathlon · Biathlon · Coupe du monde IBU\nÉpreuve : Relais 4
+ x6 km\nDiffusion : L'Équipe + Eurosport/Max (gratuit)\nFiabilité : proba
+ ble (droits L'Équipe jusqu'en 2030)\nRegarder : https://www.lequipe.fr/tv
+ /\nSource : proxcskiing.com + wikipedia 2026-27 Biathlon World Cup
+CATEGORIES:Biathlon
+URL:https://www.lequipe.fr/tv/
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:🎯 Relais 4x6 km · Ruhpolding (F) — L'Équipe + Eurosport/
+ Max 🆓
+TRIGGER:-PT30M
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:🎯 Relais 4x6 km · Ruhpolding (F) — L'Équipe + Eurosport/
+ Max 🆓
+TRIGGER:-PT15M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:evt-0049@sport-alertes
+DTSTAMP:20261129T115612Z
+DTSTART;VALUE=DATE:20270106
+DTEND;VALUE=DATE:20270107
+TRANSP:TRANSPARENT
+SUMMARY:⛷️ 5 km libre heat mass start (étape 5) · Oberstdorf — Euro
+ sport/Max 💳
+LOCATION:Oberstdorf\, Allemagne
+DESCRIPTION:Ski de fond · Ski de fond · Tour de Ski\nÉpreuve : 5 km libr
+ e heat mass start (étape 5)\nDiffusion : Eurosport/Max (payant)\nFiabilit
+ é : probable\nHoraire : non publié\nRegarder : https://www.eurosport.fr/
+ \nSource : wikipedia 2026-27 FIS Cross-Country World Cup + fis-ski.com
+CATEGORIES:Ski de fond
+URL:https://www.eurosport.fr/
+END:VEVENT
+BEGIN:VEVENT
+UID:evt-0050@sport-alertes
+DTSTAMP:20261129T115612Z
+DTSTART;TZID=Europe/Paris:20270107T141500
+DTEND;TZID=Europe/Paris:20270107T151500
+SUMMARY:🎯 Relais 4x7\,5 km · Ruhpolding (H) — L'Équipe + Eurosport/M
+ ax 🆓
+LOCATION:Ruhpolding\, Allemagne
+DESCRIPTION:Biathlon · Biathlon · Coupe du monde IBU\nÉpreuve : Relais 4
+ x7\,5 km\nDiffusion : L'Équipe + Eurosport/Max (gratuit)\nFiabilité : pr
+ obable (droits L'Équipe jusqu'en 2030)\nRegarder : https://www.lequipe.fr
+ /tv/\nSource : proxcskiing.com + wikipedia 2026-27 Biathlon World Cup
+CATEGORIES:Biathlon
+URL:https://www.lequipe.fr/tv/
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:🎯 Relais 4x7\,5 km · Ruhpolding (H) — L'Équipe + Eurospo
+ rt/Max 🆓
+TRIGGER:-PT30M
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:🎯 Relais 4x7\,5 km · Ruhpolding (H) — L'Équipe + Eurospo
+ rt/Max 🆓
+TRIGGER:-PT15M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:evt-0051@sport-alertes
+DTSTAMP:20261129T115612Z
+DTSTART;TZID=Europe/Paris:20270108T141500
+DTEND;TZID=Europe/Paris:20270108T151500
+SUMMARY:🎯 Sprint 7\,5 km · Ruhpolding (F) — L'Équipe + Eurosport/Max
+  🆓
+LOCATION:Ruhpolding\, Allemagne
+DESCRIPTION:Biathlon · Biathlon · Coupe du monde IBU\nÉpreuve : Sprint 7
+ \,5 km\nDiffusion : L'Équipe + Eurosport/Max (gratuit)\nFiabilité : prob
+ able (droits L'Équipe jusqu'en 2030)\nRegarder : https://www.lequipe.fr/t
+ v/\nSource : proxcskiing.com + wikipedia 2026-27 Biathlon World Cup
+CATEGORIES:Biathlon
+URL:https://www.lequipe.fr/tv/
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:🎯 Sprint 7\,5 km · Ruhpolding (F) — L'Équipe + Eurosport
+ /Max 🆓
+TRIGGER:-PT30M
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:🎯 Sprint 7\,5 km · Ruhpolding (F) — L'Équipe + Eurosport
+ /Max 🆓
+TRIGGER:-PT15M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:evt-0052@sport-alertes
+DTSTAMP:20261129T115612Z
+DTSTART;VALUE=DATE:20270108
+DTEND;VALUE=DATE:20270109
+TRANSP:TRANSPARENT
+SUMMARY:⛷️ Skiathlon 15 km (étape 6) · Val di Fiemme — Eurosport/Ma
+ x 💳
+LOCATION:Val di Fiemme\, Italie
+DESCRIPTION:Ski de fond · Ski de fond · Tour de Ski\nÉpreuve : Skiathlon
+  15 km (étape 6)\nDiffusion : Eurosport/Max (payant)\nFiabilité : probab
+ le\nHoraire : non publié\nRegarder : https://www.eurosport.fr/\nSource : 
+ wikipedia 2026-27 FIS Cross-Country World Cup + fis-ski.com
+CATEGORIES:Ski de fond
+URL:https://www.eurosport.fr/
+END:VEVENT
+BEGIN:VEVENT
+UID:evt-0053@sport-alertes
+DTSTAMP:20261129T115612Z
+DTSTART;TZID=Europe/Paris:20270109T120000
+DTEND;TZID=Europe/Paris:20270109T130000
+SUMMARY:🎯 Sprint 10 km · Ruhpolding (H) — L'Équipe + Eurosport/Max 
+ 🆓
+LOCATION:Ruhpolding\, Allemagne
+DESCRIPTION:Biathlon · Biathlon · Coupe du monde IBU\nÉpreuve : Sprint 1
+ 0 km\nDiffusion : L'Équipe + Eurosport/Max (gratuit)\nFiabilité : probab
+ le (droits L'Équipe jusqu'en 2030)\nRegarder : https://www.lequipe.fr/tv/
+ \nSource : proxcskiing.com + wikipedia 2026-27 Biathlon World Cup
+CATEGORIES:Biathlon
+URL:https://www.lequipe.fr/tv/
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:🎯 Sprint 10 km · Ruhpolding (H) — L'Équipe + Eurosport/M
+ ax 🆓
+TRIGGER:-PT30M
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:🎯 Sprint 10 km · Ruhpolding (H) — L'Équipe + Eurosport/M
+ ax 🆓
+TRIGGER:-PT15M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:evt-0054@sport-alertes
+DTSTAMP:20261129T115612Z
+DTSTART;VALUE=DATE:20270109
+DTEND;VALUE=DATE:20270110
+TRANSP:TRANSPARENT
+SUMMARY:🚴 Championnats de Belgique · Bilzen — Sporza (géobloqué) 
+ ❔
+LOCATION:Bilzen\, Belgique
+DESCRIPTION:Cyclisme · Cyclo-cross · Championnats de Belgique\nÉpreuve :
+  Course élite\nDiffusion : Sporza (géobloqué) (inconnu)\nFiabilité : p
+ robable\nHoraire : non publié\nRegarder : https://sporza.be/nl/categorie/
+ wielrennen/veldrijden/\nSource : sporza.be calendrier 2026-27 + cyclo-cros
+ s.fr (TV France au 29/10/2026)
+CATEGORIES:Cyclisme
+URL:https://sporza.be/nl/categorie/wielrennen/veldrijden/
+END:VEVENT
+BEGIN:VEVENT
+UID:evt-0055@sport-alertes
+DTSTAMP:20261129T115612Z
+DTSTART;VALUE=DATE:20270109
+DTEND;VALUE=DATE:20270111
+TRANSP:TRANSPARENT
+SUMMARY:🚴 Championnats de France · Quelneuc — France TV (environ 70 m
+ in de direct) 🆓
+LOCATION:Quelneuc\, France
+DESCRIPTION:Cyclisme · Cyclo-cross · Championnats de France\nÉpreuve : C
+ hampionnats de France\nDiffusion : France TV (environ 70 min de direct) (g
+ ratuit)\nFiabilité : à confirmer\nHoraire : non publié\nRegarder : http
+ s://www.france.tv/sport/\nSource : dicodusport.fr + cif-ffc.fr
+CATEGORIES:Cyclisme
+URL:https://www.france.tv/sport/
+END:VEVENT
+BEGIN:VEVENT
+UID:evt-0056@sport-alertes
+DTSTAMP:20261129T115612Z
+DTSTART;VALUE=DATE:20270109
+DTEND;VALUE=DATE:20270110
+TRANSP:TRANSPARENT
+SUMMARY:⛷️ Sprint libre (étape 7) · Val di Fiemme — Eurosport/Max 
+ 💳
+LOCATION:Val di Fiemme\, Italie
+DESCRIPTION:Ski de fond · Ski de fond · Tour de Ski\nÉpreuve : Sprint li
+ bre (étape 7)\nDiffusion : Eurosport/Max (payant)\nFiabilité : probable\
+ nHoraire : non publié\nRegarder : https://www.eurosport.fr/\nSource : wik
+ ipedia 2026-27 FIS Cross-Country World Cup + fis-ski.com
+CATEGORIES:Ski de fond
+URL:https://www.eurosport.fr/
+END:VEVENT
+BEGIN:VEVENT
+UID:evt-0057@sport-alertes
+DTSTAMP:20261129T115612Z
+DTSTART;TZID=Europe/Paris:20270110T120000
+DTEND;TZID=Europe/Paris:20270110T130000
+SUMMARY:🎯 Poursuite 10 km · Ruhpolding (F) — L'Équipe + Eurosport/Ma
+ x 🆓
+LOCATION:Ruhpolding\, Allemagne
+DESCRIPTION:Biathlon · Biathlon · Coupe du monde IBU\nÉpreuve : Poursuit
+ e 10 km\nDiffusion : L'Équipe + Eurosport/Max (gratuit)\nFiabilité : pro
+ bable (droits L'Équipe jusqu'en 2030)\nRegarder : https://www.lequipe.fr/
+ tv/\nSource : proxcskiing.com + wikipedia 2026-27 Biathlon World Cup
+CATEGORIES:Biathlon
+URL:https://www.lequipe.fr/tv/
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:🎯 Poursuite 10 km · Ruhpolding (F) — L'Équipe + Eurospor
+ t/Max 🆓
+TRIGGER:-PT30M
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:🎯 Poursuite 10 km · Ruhpolding (F) — L'Équipe + Eurospor
+ t/Max 🆓
+TRIGGER:-PT15M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:evt-0058@sport-alertes
+DTSTAMP:20261129T115612Z
+DTSTART;TZID=Europe/Paris:20270110T144500
+DTEND;TZID=Europe/Paris:20270110T154500
+SUMMARY:🎯 Poursuite 12\,5 km · Ruhpolding (H) — L'Équipe + Eurosport
+ /Max 🆓
+LOCATION:Ruhpolding\, Allemagne
+DESCRIPTION:Biathlon · Biathlon · Coupe du monde IBU\nÉpreuve : Poursuit
+ e 12\,5 km\nDiffusion : L'Équipe + Eurosport/Max (gratuit)\nFiabilité : 
+ probable (droits L'Équipe jusqu'en 2030)\nRegarder : https://www.lequipe.
+ fr/tv/\nSource : proxcskiing.com + wikipedia 2026-27 Biathlon World Cup
+CATEGORIES:Biathlon
+URL:https://www.lequipe.fr/tv/
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:🎯 Poursuite 12\,5 km · Ruhpolding (H) — L'Équipe + Euros
+ port/Max 🆓
+TRIGGER:-PT30M
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:🎯 Poursuite 12\,5 km · Ruhpolding (H) — L'Équipe + Euros
+ port/Max 🆓
+TRIGGER:-PT15M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:evt-0059@sport-alertes
+DTSTAMP:20261129T115612Z
+DTSTART;VALUE=DATE:20270110
+DTEND;VALUE=DATE:20270111
+TRANSP:TRANSPARENT
+SUMMARY:⛷️ 10 km libre montée finale (étape 8) · Val di Fiemme — E
+ urosport/Max 💳
+LOCATION:Val di Fiemme\, Italie
+DESCRIPTION:Ski de fond · Ski de fond · Tour de Ski\nÉpreuve : 10 km lib
+ re montée finale (étape 8)\nDiffusion : Eurosport/Max (payant)\nFiabilit
+ é : probable\nHoraire : non publié\nRegarder : https://www.eurosport.fr/
+ \nSource : wikipedia 2026-27 FIS Cross-Country World Cup + fis-ski.com
+CATEGORIES:Ski de fond
+URL:https://www.eurosport.fr/
+END:VEVENT
+BEGIN:VEVENT
+UID:evt-0060@sport-alertes
+DTSTAMP:20261129T115612Z
+DTSTART;TZID=Europe/Paris:20270114T141500
+DTEND;TZID=Europe/Paris:20270114T151500
+SUMMARY:🎯 Individuel 20 km · Antholz-Anterselva (H) — L'Équipe + Eur
+ osport/Max 🆓
+LOCATION:Antholz-Anterselva\, Italie
+DESCRIPTION:Biathlon · Biathlon · Coupe du monde IBU\nÉpreuve : Individu
+ el 20 km\nDiffusion : L'Équipe + Eurosport/Max (gratuit)\nFiabilité : pr
+ obable (droits L'Équipe jusqu'en 2030)\nRegarder : https://www.lequipe.fr
+ /tv/\nSource : proxcskiing.com + wikipedia 2026-27 Biathlon World Cup
+CATEGORIES:Biathlon
+URL:https://www.lequipe.fr/tv/
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:🎯 Individuel 20 km · Antholz-Anterselva (H) — L'Équipe +
+  Eurosport/Max 🆓
+TRIGGER:-PT30M
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:🎯 Individuel 20 km · Antholz-Anterselva (H) — L'Équipe +
+  Eurosport/Max 🆓
+TRIGGER:-PT15M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:evt-0061@sport-alertes
+DTSTAMP:20261129T115612Z
+DTSTART;TZID=Europe/Paris:20270115T141500
+DTEND;TZID=Europe/Paris:20270115T151500
+SUMMARY:🎯 Individuel 15 km · Antholz-Anterselva (F) — L'Équipe + Eur
+ osport/Max 🆓
+LOCATION:Antholz-Anterselva\, Italie
+DESCRIPTION:Biathlon · Biathlon · Coupe du monde IBU\nÉpreuve : Individu
+ el 15 km\nDiffusion : L'Équipe + Eurosport/Max (gratuit)\nFiabilité : pr
+ obable (droits L'Équipe jusqu'en 2030)\nRegarder : https://www.lequipe.fr
+ /tv/\nSource : proxcskiing.com + wikipedia 2026-27 Biathlon World Cup
+CATEGORIES:Biathlon
+URL:https://www.lequipe.fr/tv/
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:🎯 Individuel 15 km · Antholz-Anterselva (F) — L'Équipe +
+  Eurosport/Max 🆓
+TRIGGER:-PT30M
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:🎯 Individuel 15 km · Antholz-Anterselva (F) — L'Équipe +
+  Eurosport/Max 🆓
+TRIGGER:-PT15M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:evt-0062@sport-alertes
+DTSTAMP:20261129T115612Z
+DTSTART;TZID=Europe/Paris:20270116T114500
+DTEND;TZID=Europe/Paris:20270116T124500
+SUMMARY:🎯 Single mixed relay · Antholz-Anterselva (mixte) — L'Équipe
+  + Eurosport/Max 🆓
+LOCATION:Antholz-Anterselva\, Italie
+DESCRIPTION:Biathlon · Biathlon · Coupe du monde IBU\nÉpreuve : Single m
+ ixed relay\nDiffusion : L'Équipe + Eurosport/Max (gratuit)\nFiabilité : 
+ probable (droits L'Équipe jusqu'en 2030)\nRegarder : https://www.lequipe.
+ fr/tv/\nSource : proxcskiing.com + wikipedia 2026-27 Biathlon World Cup
+CATEGORIES:Biathlon
+URL:https://www.lequipe.fr/tv/
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:🎯 Single mixed relay · Antholz-Anterselva (mixte) — L'Éq
+ uipe + Eurosport/Max 🆓
+TRIGGER:-PT30M
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:🎯 Single mixed relay · Antholz-Anterselva (mixte) — L'Éq
+ uipe + Eurosport/Max 🆓
+TRIGGER:-PT15M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:evt-0063@sport-alertes
+DTSTAMP:20261129T115612Z
+DTSTART;TZID=Europe/Paris:20270116T143000
+DTEND;TZID=Europe/Paris:20270116T153000
+SUMMARY:🎯 Relais mixte 4x6 km · Antholz-Anterselva (mixte) — L'Équip
+ e + Eurosport/Max 🆓
+LOCATION:Antholz-Anterselva\, Italie
+DESCRIPTION:Biathlon · Biathlon · Coupe du monde IBU\nÉpreuve : Relais m
+ ixte 4x6 km\nDiffusion : L'Équipe + Eurosport/Max (gratuit)\nFiabilité :
+  probable (droits L'Équipe jusqu'en 2030)\nRegarder : https://www.lequipe
+ .fr/tv/\nSource : proxcskiing.com + wikipedia 2026-27 Biathlon World Cup
+CATEGORIES:Biathlon
+URL:https://www.lequipe.fr/tv/
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:🎯 Relais mixte 4x6 km · Antholz-Anterselva (mixte) — L'É
+ quipe + Eurosport/Max 🆓
+TRIGGER:-PT30M
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:🎯 Relais mixte 4x6 km · Antholz-Anterselva (mixte) — L'É
+ quipe + Eurosport/Max 🆓
+TRIGGER:-PT15M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:evt-0064@sport-alertes
+DTSTAMP:20261129T115612Z
+DTSTART;TZID=Europe/Paris:20270117T124500
+DTEND;TZID=Europe/Paris:20270117T134500
+SUMMARY:🎯 Mass start 15 km · Antholz-Anterselva (H) — L'Équipe + Eur
+ osport/Max 🆓
+LOCATION:Antholz-Anterselva\, Italie
+DESCRIPTION:Biathlon · Biathlon · Coupe du monde IBU\nÉpreuve : Mass sta
+ rt 15 km\nDiffusion : L'Équipe + Eurosport/Max (gratuit)\nFiabilité : pr
+ obable (droits L'Équipe jusqu'en 2030)\nRegarder : https://www.lequipe.fr
+ /tv/\nSource : proxcskiing.com + wikipedia 2026-27 Biathlon World Cup
+CATEGORIES:Biathlon
+URL:https://www.lequipe.fr/tv/
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:🎯 Mass start 15 km · Antholz-Anterselva (H) — L'Équipe +
+  Eurosport/Max 🆓
+TRIGGER:-PT30M
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:🎯 Mass start 15 km · Antholz-Anterselva (H) — L'Équipe +
+  Eurosport/Max 🆓
+TRIGGER:-PT15M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:evt-0065@sport-alertes
+DTSTAMP:20261129T115612Z
+DTSTART;TZID=Europe/Paris:20270117T150000
+DTEND;TZID=Europe/Paris:20270117T160000
+SUMMARY:🎯 Mass start 12\,5 km · Antholz-Anterselva (F) — L'Équipe + 
+ Eurosport/Max 🆓
+LOCATION:Antholz-Anterselva\, Italie
+DESCRIPTION:Biathlon · Biathlon · Coupe du monde IBU\nÉpreuve : Mass sta
+ rt 12\,5 km\nDiffusion : L'Équipe + Eurosport/Max (gratuit)\nFiabilité :
+  probable (droits L'Équipe jusqu'en 2030)\nRegarder : https://www.lequipe
+ .fr/tv/\nSource : proxcskiing.com + wikipedia 2026-27 Biathlon World Cup
+CATEGORIES:Biathlon
+URL:https://www.lequipe.fr/tv/
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:🎯 Mass start 12\,5 km · Antholz-Anterselva (F) — L'Équip
+ e + Eurosport/Max 🆓
+TRIGGER:-PT30M
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:🎯 Mass start 12\,5 km · Antholz-Anterselva (F) — L'Équip
+ e + Eurosport/Max 🆓
+TRIGGER:-PT15M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:evt-0066@sport-alertes
+DTSTAMP:20261129T115612Z
+DTSTART;VALUE=DATE:20270117
+DTEND;VALUE=DATE:20270118
+TRANSP:TRANSPARENT
+SUMMARY:🚴 Coupe du monde UCI · Benidorm — Max/Eurosport 💳
+LOCATION:Benidorm\, Espagne
+DESCRIPTION:Cyclisme · Cyclo-cross · Coupe du monde UCI\nÉpreuve : Cours
+ e élite\nDiffusion : Max/Eurosport (payant)\nFiabilité : à confirmer\nH
+ oraire : non publié\nRegarder : https://www.eurosport.fr/\nSource : sporz
+ a.be calendrier 2026-27 + cyclo-cross.fr (TV France au 29/10/2026)
+CATEGORIES:Cyclisme
+URL:https://www.eurosport.fr/
+END:VEVENT
+BEGIN:VEVENT
+UID:evt-0067@sport-alertes
+DTSTAMP:20261129T115612Z
+DTSTART;VALUE=DATE:20270119
+DTEND;VALUE=DATE:20270125
+TRANSP:TRANSPARENT
+SUMMARY:🚴 Tour Down Under (course par étapes) (H) — Eurosport/Max 
+ 💳
+LOCATION:Tour Down Under\, Australie
+DESCRIPTION:Cyclisme · Route · UCI WorldTour\nÉpreuve : Tour Down Under 
+ (course par étapes)\nDiffusion : Eurosport/Max (payant)\nFiabilité : pro
+ bable\nHoraire : non publié\nRegarder : https://www.eurosport.fr/\nSource
+  : wikipedia 2027 UCI World Tour
+CATEGORIES:Cyclisme
+URL:https://www.eurosport.fr/
+END:VEVENT
+BEGIN:VEVENT
+UID:evt-0068@sport-alertes
+DTSTAMP:20261129T115612Z
+DTSTART;TZID=Europe/Paris:20270121T163000
+DTEND;TZID=Europe/Paris:20270121T173000
+SUMMARY:🎯 Sprint 7\,5 km · Nové Město (F) — L'Équipe + Eurosport/M
+ ax 🆓
+LOCATION:Nové Město\, Tchéquie
+DESCRIPTION:Biathlon · Biathlon · Coupe du monde IBU\nÉpreuve : Sprint 7
+ \,5 km\nDiffusion : L'Équipe + Eurosport/Max (gratuit)\nFiabilité : prob
+ able (droits L'Équipe jusqu'en 2030)\nRegarder : https://www.lequipe.fr/t
+ v/\nSource : proxcskiing.com + wikipedia 2026-27 Biathlon World Cup
+CATEGORIES:Biathlon
+URL:https://www.lequipe.fr/tv/
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:🎯 Sprint 7\,5 km · Nové Město (F) — L'Équipe + Eurospo
+ rt/Max 🆓
+TRIGGER:-PT30M
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:🎯 Sprint 7\,5 km · Nové Město (F) — L'Équipe + Eurospo
+ rt/Max 🆓
+TRIGGER:-PT15M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:evt-0069@sport-alertes
+DTSTAMP:20261129T115612Z
+DTSTART;TZID=Europe/Paris:20270122T163000
+DTEND;TZID=Europe/Paris:20270122T173000
+SUMMARY:🎯 Sprint 10 km · Nové Město (H) — L'Équipe + Eurosport/Max
+  🆓
+LOCATION:Nové Město\, Tchéquie
+DESCRIPTION:Biathlon · Biathlon · Coupe du monde IBU\nÉpreuve : Sprint 1
+ 0 km\nDiffusion : L'Équipe + Eurosport/Max (gratuit)\nFiabilité : probab
+ le (droits L'Équipe jusqu'en 2030)\nRegarder : https://www.lequipe.fr/tv/
+ \nSource : proxcskiing.com + wikipedia 2026-27 Biathlon World Cup
+CATEGORIES:Biathlon
+URL:https://www.lequipe.fr/tv/
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:🎯 Sprint 10 km · Nové Město (H) — L'Équipe + Eurosport
+ /Max 🆓
+TRIGGER:-PT30M
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:🎯 Sprint 10 km · Nové Město (H) — L'Équipe + Eurosport
+ /Max 🆓
+TRIGGER:-PT15M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:evt-0070@sport-alertes
+DTSTAMP:20261129T115612Z
+DTSTART;VALUE=DATE:20270122
+DTEND;VALUE=DATE:20270125
+TRANSP:TRANSPARENT
+SUMMARY:🚴 Tour Down Under (F) (course par étapes) — Eurosport/Max 
+ 💳
+LOCATION:Tour Down Under (F)\, Australie
+DESCRIPTION:Cyclisme · Route · UCI Women's WorldTour\nÉpreuve : Tour Dow
+ n Under (F) (course par étapes)\nDiffusion : Eurosport/Max (payant)\nFiab
+ ilité : probable\nHoraire : non publié\nRegarder : https://www.eurosport
+ .fr/\nSource : cyclingnews.com 06/06/2026
+CATEGORIES:Cyclisme
+URL:https://www.eurosport.fr/
+END:VEVENT
+BEGIN:VEVENT
+UID:evt-0071@sport-alertes
+DTSTAMP:20261129T115612Z
+DTSTART;VALUE=DATE:20270122
+DTEND;VALUE=DATE:20270123
+TRANSP:TRANSPARENT
+SUMMARY:⛷️ Relais mixte 4x5 km · Engadin (mixte) — Eurosport/Max 
+ 💳
+LOCATION:Engadin\, Suisse
+DESCRIPTION:Ski de fond · Ski de fond · Coupe du monde FIS\nÉpreuve : Re
+ lais mixte 4x5 km\nDiffusion : Eurosport/Max (payant)\nFiabilité : probab
+ le\nHoraire : non publié\nRegarder : https://www.eurosport.fr/\nSource : 
+ wikipedia 2026-27 FIS Cross-Country World Cup + fis-ski.com
+CATEGORIES:Ski de fond
+URL:https://www.eurosport.fr/
+END:VEVENT
+BEGIN:VEVENT
+UID:evt-0072@sport-alertes
+DTSTAMP:20261129T115612Z
+DTSTART;TZID=Europe/Paris:20270123T144500
+DTEND;TZID=Europe/Paris:20270123T154500
+SUMMARY:🎯 Mass start 12\,5 km · Nové Město (F) — L'Équipe + Eurosp
+ ort/Max 🆓
+LOCATION:Nové Město\, Tchéquie
+DESCRIPTION:Biathlon · Biathlon · Coupe du monde IBU\nÉpreuve : Mass sta
+ rt 12\,5 km\nDiffusion : L'Équipe + Eurosport/Max (gratuit)\nFiabilité :
+  probable (droits L'Équipe jusqu'en 2030)\nRegarder : https://www.lequipe
+ .fr/tv/\nSource : proxcskiing.com + wikipedia 2026-27 Biathlon World Cup
+CATEGORIES:Biathlon
+URL:https://www.lequipe.fr/tv/
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:🎯 Mass start 12\,5 km · Nové Město (F) — L'Équipe + Eu
+ rosport/Max 🆓
+TRIGGER:-PT30M
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:🎯 Mass start 12\,5 km · Nové Město (F) — L'Équipe + Eu
+ rosport/Max 🆓
+TRIGGER:-PT15M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:evt-0073@sport-alertes
+DTSTAMP:20261129T115612Z
+DTSTART;TZID=Europe/Paris:20270123T170000
+DTEND;TZID=Europe/Paris:20270123T180000
+SUMMARY:🎯 Relais 4x7\,5 km · Nové Město (H) — L'Équipe + Eurosport
+ /Max 🆓
+LOCATION:Nové Město\, Tchéquie
+DESCRIPTION:Biathlon · Biathlon · Coupe du monde IBU\nÉpreuve : Relais 4
+ x7\,5 km\nDiffusion : L'Équipe + Eurosport/Max (gratuit)\nFiabilité : pr
+ obable (droits L'Équipe jusqu'en 2030)\nRegarder : https://www.lequipe.fr
+ /tv/\nSource : proxcskiing.com + wikipedia 2026-27 Biathlon World Cup
+CATEGORIES:Biathlon
+URL:https://www.lequipe.fr/tv/
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:🎯 Relais 4x7\,5 km · Nové Město (H) — L'Équipe + Euros
+ port/Max 🆓
+TRIGGER:-PT30M
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:🎯 Relais 4x7\,5 km · Nové Město (H) — L'Équipe + Euros
+ port/Max 🆓
+TRIGGER:-PT15M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:evt-0074@sport-alertes
+DTSTAMP:20261129T115612Z
+DTSTART;VALUE=DATE:20270123
+DTEND;VALUE=DATE:20270124
+TRANSP:TRANSPARENT
+SUMMARY:🚴 Coupe du monde UCI · Hamme — Max/Eurosport 💳
+LOCATION:Hamme\, Belgique
+DESCRIPTION:Cyclisme · Cyclo-cross · Coupe du monde UCI\nÉpreuve : Cours
+ e élite\nDiffusion : Max/Eurosport (payant)\nFiabilité : à confirmer\nH
+ oraire : non publié\nRegarder : https://www.eurosport.fr/\nSource : sporz
+ a.be calendrier 2026-27 + cyclo-cross.fr (TV France au 29/10/2026)
+CATEGORIES:Cyclisme
+URL:https://www.eurosport.fr/
+END:VEVENT
+BEGIN:VEVENT
+UID:evt-0075@sport-alertes
+DTSTAMP:20261129T115612Z
+DTSTART;VALUE=DATE:20270123
+DTEND;VALUE=DATE:20270124
+TRANSP:TRANSPARENT
+SUMMARY:⛷️ Sprint libre · Engadin — Eurosport/Max 💳
+LOCATION:Engadin\, Suisse
+DESCRIPTION:Ski de fond · Ski de fond · Coupe du monde FIS\nÉpreuve : Sp
+ rint libre\nDiffusion : Eurosport/Max (payant)\nFiabilité : probable\nHor
+ aire : non publié\nRegarder : https://www.eurosport.fr/\nSource : wikiped
+ ia 2026-27 FIS Cross-Country World Cup + fis-ski.com
+CATEGORIES:Ski de fond
+URL:https://www.eurosport.fr/
+END:VEVENT
+BEGIN:VEVENT
+UID:evt-0076@sport-alertes
+DTSTAMP:20261129T115612Z
+DTSTART;TZID=Europe/Paris:20270124T143500
+DTEND;TZID=Europe/Paris:20270124T153500
+SUMMARY:🎯 Relais 4x6 km · Nové Město (F) — L'Équipe + Eurosport/Ma
+ x 🆓
+LOCATION:Nové Město\, Tchéquie
+DESCRIPTION:Biathlon · Biathlon · Coupe du monde IBU\nÉpreuve : Relais 4
+ x6 km\nDiffusion : L'Équipe + Eurosport/Max (gratuit)\nFiabilité : proba
+ ble (droits L'Équipe jusqu'en 2030)\nRegarder : https://www.lequipe.fr/tv
+ /\nSource : proxcskiing.com + wikipedia 2026-27 Biathlon World Cup
+CATEGORIES:Biathlon
+URL:https://www.lequipe.fr/tv/
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:🎯 Relais 4x6 km · Nové Město (F) — L'Équipe + Eurospor
+ t/Max 🆓
+TRIGGER:-PT30M
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:🎯 Relais 4x6 km · Nové Město (F) — L'Équipe + Eurospor
+ t/Max 🆓
+TRIGGER:-PT15M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:evt-0077@sport-alertes
+DTSTAMP:20261129T115612Z
+DTSTART;TZID=Europe/Paris:20270124T171000
+DTEND;TZID=Europe/Paris:20270124T181000
+SUMMARY:🎯 Mass start 15 km · Nové Město (H) — L'Équipe + Eurosport
+ /Max 🆓
+LOCATION:Nové Město\, Tchéquie
+DESCRIPTION:Biathlon · Biathlon · Coupe du monde IBU\nÉpreuve : Mass sta
+ rt 15 km\nDiffusion : L'Équipe + Eurosport/Max (gratuit)\nFiabilité : pr
+ obable (droits L'Équipe jusqu'en 2030)\nRegarder : https://www.lequipe.fr
+ /tv/\nSource : proxcskiing.com + wikipedia 2026-27 Biathlon World Cup
+CATEGORIES:Biathlon
+URL:https://www.lequipe.fr/tv/
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:🎯 Mass start 15 km · Nové Město (H) — L'Équipe + Euros
+ port/Max 🆓
+TRIGGER:-PT30M
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:🎯 Mass start 15 km · Nové Město (H) — L'Équipe + Euros
+ port/Max 🆓
+TRIGGER:-PT15M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:evt-0078@sport-alertes
+DTSTAMP:20261129T115612Z
+DTSTART;VALUE=DATE:20270124
+DTEND;VALUE=DATE:20270125
+TRANSP:TRANSPARENT
+SUMMARY:🚴 Coupe du monde UCI · Hoogerheide — Max/Eurosport 💳
+LOCATION:Hoogerheide\, Pays-Bas
+DESCRIPTION:Cyclisme · Cyclo-cross · Coupe du monde UCI\nÉpreuve : Cours
+ e élite\nDiffusion : Max/Eurosport (payant)\nFiabilité : à confirmer\nH
+ oraire : non publié\nRegarder : https://www.eurosport.fr/\nSource : sporz
+ a.be calendrier 2026-27 + cyclo-cross.fr (TV France au 29/10/2026)
+CATEGORIES:Cyclisme
+URL:https://www.eurosport.fr/
+END:VEVENT
+BEGIN:VEVENT
+UID:evt-0079@sport-alertes
+DTSTAMP:20261129T115612Z
+DTSTART;VALUE=DATE:20270124
+DTEND;VALUE=DATE:20270125
+TRANSP:TRANSPARENT
+SUMMARY:⛷️ 20 km libre mass start · Engadin — Eurosport/Max 💳
+LOCATION:Engadin\, Suisse
+DESCRIPTION:Ski de fond · Ski de fond · Coupe du monde FIS\nÉpreuve : 20
+  km libre mass start\nDiffusion : Eurosport/Max (payant)\nFiabilité : pro
+ bable\nHoraire : non publié\nRegarder : https://www.eurosport.fr/\nSource
+  : wikipedia 2026-27 FIS Cross-Country World Cup + fis-ski.com
+CATEGORIES:Ski de fond
+URL:https://www.eurosport.fr/
+END:VEVENT
+BEGIN:VEVENT
+UID:evt-0080@sport-alertes
+DTSTAMP:20261129T115612Z
+DTSTART;VALUE=DATE:20270129
+DTEND;VALUE=DATE:20270201
+TRANSP:TRANSPARENT
+SUMMARY:🚴 Mondiaux (toutes catégories) · Ostende — France TV / L'Éq
+ uipe + Eurosport/Max 🆓
+LOCATION:Ostende\, Belgique
+DESCRIPTION:Cyclisme · Cyclo-cross · Championnats du monde\nÉpreuve : Mo
+ ndiaux (toutes catégories)\nDiffusion : France TV / L'Équipe + Eurosport
+ /Max (gratuit)\nFiabilité : à confirmer\nHoraire : non publié\nRegarder
+  : https://www.france.tv/sport/\nSource : sporza.be calendrier 2026-27 + c
+ yclo-cross.fr (TV France au 29/10/2026)
+CATEGORIES:Cyclisme
+URL:https://www.france.tv/sport/
+END:VEVENT
+BEGIN:VEVENT
+UID:evt-0081@sport-alertes
+DTSTAMP:20261129T115612Z
+DTSTART;VALUE=DATE:20270129
+DTEND;VALUE=DATE:20270130
+TRANSP:TRANSPARENT
+SUMMARY:⛷️ 10 km libre · Toblach — Eurosport/Max 💳
+LOCATION:Toblach\, Italie
+DESCRIPTION:Ski de fond · Ski de fond · Coupe du monde FIS\nÉpreuve : 10
+  km libre\nDiffusion : Eurosport/Max (payant)\nFiabilité : probable\nHora
+ ire : non publié\nRegarder : https://www.eurosport.fr/\nSource : wikipedi
+ a 2026-27 FIS Cross-Country World Cup + fis-ski.com
+CATEGORIES:Ski de fond
+URL:https://www.eurosport.fr/
+END:VEVENT
+BEGIN:VEVENT
+UID:evt-0082@sport-alertes
+DTSTAMP:20261129T115612Z
+DTSTART;VALUE=DATE:20270130
+DTEND;VALUE=DATE:20270131
+TRANSP:TRANSPARENT
+SUMMARY:🚴 Cadel Evans Great Ocean Road Race (F) (classique) — Eurospor
+ t/Max 💳
+LOCATION:Cadel Evans Great Ocean Road Race (F)\, Australie
+DESCRIPTION:Cyclisme · Route · UCI Women's WorldTour\nÉpreuve : Cadel Ev
+ ans Great Ocean Road Race (F) (classique)\nDiffusion : Eurosport/Max (paya
+ nt)\nFiabilité : probable\nHoraire : non publié\nRegarder : https://www.
+ eurosport.fr/\nSource : cyclingnews.com 06/06/2026
+CATEGORIES:Cyclisme
+URL:https://www.eurosport.fr/
+END:VEVENT
+BEGIN:VEVENT
+UID:evt-0083@sport-alertes
+DTSTAMP:20261129T115612Z
+DTSTART;VALUE=DATE:20270130
+DTEND;VALUE=DATE:20270131
+TRANSP:TRANSPARENT
+SUMMARY:⛷️ Sprint libre · Toblach — Eurosport/Max 💳
+LOCATION:Toblach\, Italie
+DESCRIPTION:Ski de fond · Ski de fond · Coupe du monde FIS\nÉpreuve : Sp
+ rint libre\nDiffusion : Eurosport/Max (payant)\nFiabilité : probable\nHor
+ aire : non publié\nRegarder : https://www.eurosport.fr/\nSource : wikiped
+ ia 2026-27 FIS Cross-Country World Cup + fis-ski.com
+CATEGORIES:Ski de fond
+URL:https://www.eurosport.fr/
+END:VEVENT
+BEGIN:VEVENT
+UID:evt-0084@sport-alertes
+DTSTAMP:20261129T115612Z
+DTSTART;VALUE=DATE:20270131
+DTEND;VALUE=DATE:20270201
+TRANSP:TRANSPARENT
+SUMMARY:🚴 Cadel Evans Great Ocean Road Race (classique) (H) — Eurospor
+ t/Max 💳
+LOCATION:Cadel Evans Great Ocean Road Race\, Australie
+DESCRIPTION:Cyclisme · Route · UCI WorldTour\nÉpreuve : Cadel Evans Grea
+ t Ocean Road Race (classique)\nDiffusion : Eurosport/Max (payant)\nFiabili
+ té : probable\nHoraire : non publié\nRegarder : https://www.eurosport.fr
+ /\nSource : wikipedia 2027 UCI World Tour
+CATEGORIES:Cyclisme
+URL:https://www.eurosport.fr/
+END:VEVENT
+BEGIN:VEVENT
+UID:evt-0085@sport-alertes
+DTSTAMP:20261129T115612Z
+DTSTART;VALUE=DATE:20270131
+DTEND;VALUE=DATE:20270201
+TRANSP:TRANSPARENT
+SUMMARY:⛷️ 20 km classique mass start · Toblach — Eurosport/Max 💳
+LOCATION:Toblach\, Italie
+DESCRIPTION:Ski de fond · Ski de fond · Coupe du monde FIS\nÉpreuve : 20
+  km classique mass start\nDiffusion : Eurosport/Max (payant)\nFiabilité :
+  probable\nHoraire : non publié\nRegarder : https://www.eurosport.fr/\nSo
+ urce : wikipedia 2026-27 FIS Cross-Country World Cup + fis-ski.com
+CATEGORIES:Ski de fond
+URL:https://www.eurosport.fr/
+END:VEVENT
+BEGIN:VEVENT
+UID:evt-0086@sport-alertes
+DTSTAMP:20261129T115612Z
+DTSTART;VALUE=DATE:20270203
+DTEND;VALUE=DATE:20270204
+TRANSP:TRANSPARENT
+SUMMARY:🚴 HG Cross · Maldegem — Max 💳
+LOCATION:Maldegem\, Belgique
+DESCRIPTION:Cyclisme · Cyclo-cross · HG Cross\nÉpreuve : Course élite\n
+ Diffusion : Max (payant)\nFiabilité : à confirmer\nHoraire : non publié
+ \nRegarder : https://www.hbomax.com/fr/fr\nSource : sporza.be calendrier 2
+ 026-27 + cyclo-cross.fr (TV France au 29/10/2026)
+CATEGORIES:Cyclisme
+URL:https://www.hbomax.com/fr/fr
+END:VEVENT
+BEGIN:VEVENT
+UID:evt-0087@sport-alertes
+DTSTAMP:20261129T115612Z
+DTSTART;VALUE=DATE:20270203
+DTEND;VALUE=DATE:20270207
+TRANSP:TRANSPARENT
+SUMMARY:🚴 UAE Tour Women (course par étapes) (F) — Eurosport/Max 💳
+LOCATION:UAE Tour Women\, Émirats arabes unis
+DESCRIPTION:Cyclisme · Route · UCI Women's WorldTour\nÉpreuve : UAE Tour
+  Women (course par étapes)\nDiffusion : Eurosport/Max (payant)\nFiabilit
+ é : probable\nHoraire : non publié\nRegarder : https://www.eurosport.fr/
+ \nSource : cyclingnews.com 06/06/2026
+CATEGORIES:Cyclisme
+URL:https://www.eurosport.fr/
+END:VEVENT
+BEGIN:VEVENT
+UID:evt-0088@sport-alertes
+DTSTAMP:20261129T115612Z
+DTSTART;VALUE=DATE:20270207
+DTEND;VALUE=DATE:20270208
+TRANSP:TRANSPARENT
+SUMMARY:🚴 X²O Badkamers Trofee · Lille — Max 💳
+LOCATION:Lille\, France
+DESCRIPTION:Cyclisme · Cyclo-cross · X²O Badkamers Trofee\nÉpreuve : Co
+ urse élite\nDiffusion : Max (payant)\nFiabilité : à confirmer\nHoraire 
+ : non publié\nRegarder : https://www.hbomax.com/fr/fr\nSource : sporza.be
+  calendrier 2026-27 + cyclo-cross.fr (TV France au 29/10/2026)
+CATEGORIES:Cyclisme
+URL:https://www.hbomax.com/fr/fr
+END:VEVENT
+BEGIN:VEVENT
+UID:evt-0089@sport-alertes
+DTSTAMP:20261129T115612Z
+DTSTART;TZID=Europe/Paris:20270210T171000
+DTEND;TZID=Europe/Paris:20270210T181000
+SUMMARY:🎯 Relais mixte 4x6 km · Otepää (mixte) — L'Équipe + Eurosp
+ ort/Max 🆓
+LOCATION:Otepää\, Estonie
+DESCRIPTION:Biathlon · Biathlon · Championnats du monde\nÉpreuve : Relai
+ s mixte 4x6 km\nDiffusion : L'Équipe + Eurosport/Max (gratuit)\nFiabilit
+ é : probable (droits L'Équipe jusqu'en 2030)\nRegarder : https://www.leq
+ uipe.fr/tv/\nSource : proxcskiing.com + wikipedia 2026-27 Biathlon World C
+ up
+CATEGORIES:Biathlon
+URL:https://www.lequipe.fr/tv/
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:🎯 Relais mixte 4x6 km · Otepää (mixte) — L'Équipe + Eu
+ rosport/Max 🆓
+TRIGGER:-PT30M
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:🎯 Relais mixte 4x6 km · Otepää (mixte) — L'Équipe + Eu
+ rosport/Max 🆓
+TRIGGER:-PT15M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:evt-0090@sport-alertes
+DTSTAMP:20261129T115612Z
+DTSTART;TZID=Europe/Paris:20270212T173000
+DTEND;TZID=Europe/Paris:20270212T183000
+SUMMARY:🎯 Sprint 10 km · Otepää (H) — L'Équipe + Eurosport/Max 
+ 🆓
+LOCATION:Otepää\, Estonie
+DESCRIPTION:Biathlon · Biathlon · Championnats du monde\nÉpreuve : Sprin
+ t 10 km\nDiffusion : L'Équipe + Eurosport/Max (gratuit)\nFiabilité : pro
+ bable (droits L'Équipe jusqu'en 2030)\nRegarder : https://www.lequipe.fr/
+ tv/\nSource : proxcskiing.com + wikipedia 2026-27 Biathlon World Cup
+CATEGORIES:Biathlon
+URL:https://www.lequipe.fr/tv/
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:🎯 Sprint 10 km · Otepää (H) — L'Équipe + Eurosport/Max
+  🆓
+TRIGGER:-PT30M
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:🎯 Sprint 10 km · Otepää (H) — L'Équipe + Eurosport/Max
+  🆓
+TRIGGER:-PT15M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:evt-0091@sport-alertes
+DTSTAMP:20261129T115612Z
+DTSTART;VALUE=DATE:20270212
+DTEND;VALUE=DATE:20270213
+TRANSP:TRANSPARENT
+SUMMARY:⛷️ Sprint classique · Lahti — Eurosport/Max 💳
+LOCATION:Lahti\, Finlande
+DESCRIPTION:Ski de fond · Ski de fond · Coupe du monde FIS\nÉpreuve : Sp
+ rint classique\nDiffusion : Eurosport/Max (payant)\nFiabilité : probable\
+ nHoraire : non publié\nRegarder : https://www.eurosport.fr/\nSource : wik
+ ipedia 2026-27 FIS Cross-Country World Cup + fis-ski.com
+CATEGORIES:Ski de fond
+URL:https://www.eurosport.fr/
+END:VEVENT
+BEGIN:VEVENT
+UID:evt-0092@sport-alertes
+DTSTAMP:20261129T115612Z
+DTSTART;TZID=Europe/Paris:20270213T180000
+DTEND;TZID=Europe/Paris:20270213T190000
+SUMMARY:🎯 Sprint 7\,5 km · Otepää (F) — L'Équipe + Eurosport/Max 
+ 🆓
+LOCATION:Otepää\, Estonie
+DESCRIPTION:Biathlon · Biathlon · Championnats du monde\nÉpreuve : Sprin
+ t 7\,5 km\nDiffusion : L'Équipe + Eurosport/Max (gratuit)\nFiabilité : p
+ robable (droits L'Équipe jusqu'en 2030)\nRegarder : https://www.lequipe.f
+ r/tv/\nSource : proxcskiing.com + wikipedia 2026-27 Biathlon World Cup
+CATEGORIES:Biathlon
+URL:https://www.lequipe.fr/tv/
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:🎯 Sprint 7\,5 km · Otepää (F) — L'Équipe + Eurosport/M
+ ax 🆓
+TRIGGER:-PT30M
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:🎯 Sprint 7\,5 km · Otepää (F) — L'Équipe + Eurosport/M
+ ax 🆓
+TRIGGER:-PT15M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:evt-0093@sport-alertes
+DTSTAMP:20261129T115612Z
+DTSTART;VALUE=DATE:20270213
+DTEND;VALUE=DATE:20270214
+TRANSP:TRANSPARENT
+SUMMARY:🚴 HG Cross · Sint-Niklaas — Max 💳
+LOCATION:Sint-Niklaas\, Belgique
+DESCRIPTION:Cyclisme · Cyclo-cross · HG Cross\nÉpreuve : Course élite\n
+ Diffusion : Max (payant)\nFiabilité : à confirmer\nHoraire : non publié
+ \nRegarder : https://www.hbomax.com/fr/fr\nSource : sporza.be calendrier 2
+ 026-27 + cyclo-cross.fr (TV France au 29/10/2026)
+CATEGORIES:Cyclisme
+URL:https://www.hbomax.com/fr/fr
+END:VEVENT
+BEGIN:VEVENT
+UID:evt-0094@sport-alertes
+DTSTAMP:20261129T115612Z
+DTSTART;VALUE=DATE:20270213
+DTEND;VALUE=DATE:20270214
+TRANSP:TRANSPARENT
+SUMMARY:⛷️ Skiathlon 20 km · Lahti — Eurosport/Max 💳
+LOCATION:Lahti\, Finlande
+DESCRIPTION:Ski de fond · Ski de fond · Coupe du monde FIS\nÉpreuve : Sk
+ iathlon 20 km\nDiffusion : Eurosport/Max (payant)\nFiabilité : probable\n
+ Horaire : non publié\nRegarder : https://www.eurosport.fr/\nSource : wiki
+ pedia 2026-27 FIS Cross-Country World Cup + fis-ski.com
+CATEGORIES:Ski de fond
+URL:https://www.eurosport.fr/
+END:VEVENT
+BEGIN:VEVENT
+UID:evt-0095@sport-alertes
+DTSTAMP:20261129T115612Z
+DTSTART;VALUE=DATE:20270213
+DTEND;VALUE=DATE:20270215
+TRANSP:TRANSPARENT
+SUMMARY:⛰️ Tarawera by UTMB · Rotorua — UTMB Live (live.utmb.world) 
+ + YouTube UTMB 🆓
+LOCATION:Rotorua\, Nouvelle-Zélande
+DESCRIPTION:Trail · Trail / ultra · UTMB World Series\nÉpreuve : Tarawer
+ a by UTMB\nDiffusion : UTMB Live (live.utmb.world) + YouTube UTMB (gratuit
+  (streaming))\nFiabilité : probable\nHoraire : non publié\nRegarder : ht
+ tps://live.utmb.world\nSource : utmb.world\, wser.org\, hardrock100.com\, 
+ grandraid-reunion.com\, festivaldestempliers.com
+CATEGORIES:Trail
+URL:https://live.utmb.world
+END:VEVENT
+BEGIN:VEVENT
+UID:evt-0096@sport-alertes
+DTSTAMP:20261129T115612Z
+DTSTART;TZID=Europe/Paris:20270214T170500
+DTEND;TZID=Europe/Paris:20270214T180500
+SUMMARY:🎯 Poursuite 12\,5 km · Otepää (H) — L'Équipe + Eurosport/M
+ ax 🆓
+LOCATION:Otepää\, Estonie
+DESCRIPTION:Biathlon · Biathlon · Championnats du monde\nÉpreuve : Pours
+ uite 12\,5 km\nDiffusion : L'Équipe + Eurosport/Max (gratuit)\nFiabilité
+  : probable (droits L'Équipe jusqu'en 2030)\nRegarder : https://www.lequi
+ pe.fr/tv/\nSource : proxcskiing.com + wikipedia 2026-27 Biathlon World Cup
+CATEGORIES:Biathlon
+URL:https://www.lequipe.fr/tv/
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:🎯 Poursuite 12\,5 km · Otepää (H) — L'Équipe + Eurospo
+ rt/Max 🆓
+TRIGGER:-PT30M
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:🎯 Poursuite 12\,5 km · Otepää (H) — L'Équipe + Eurospo
+ rt/Max 🆓
+TRIGGER:-PT15M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:evt-0097@sport-alertes
+DTSTAMP:20261129T115612Z
+DTSTART;TZID=Europe/Paris:20270214T193000
+DTEND;TZID=Europe/Paris:20270214T203000
+SUMMARY:🎯 Poursuite 10 km · Otepää (F) — L'Équipe + Eurosport/Max 
+ 🆓
+LOCATION:Otepää\, Estonie
+DESCRIPTION:Biathlon · Biathlon · Championnats du monde\nÉpreuve : Pours
+ uite 10 km\nDiffusion : L'Équipe + Eurosport/Max (gratuit)\nFiabilité : 
+ probable (droits L'Équipe jusqu'en 2030)\nRegarder : https://www.lequipe.
+ fr/tv/\nSource : proxcskiing.com + wikipedia 2026-27 Biathlon World Cup
+CATEGORIES:Biathlon
+URL:https://www.lequipe.fr/tv/
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:🎯 Poursuite 10 km · Otepää (F) — L'Équipe + Eurosport/
+ Max 🆓
+TRIGGER:-PT30M
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:🎯 Poursuite 10 km · Otepää (F) — L'Équipe + Eurosport/
+ Max 🆓
+TRIGGER:-PT15M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:evt-0098@sport-alertes
+DTSTAMP:20261129T115612Z
+DTSTART;VALUE=DATE:20270214
+DTEND;VALUE=DATE:20270215
+TRANSP:TRANSPARENT
+SUMMARY:🚴 X²O Badkamers Trofee · Bruxelles — Max 💳
+LOCATION:Bruxelles\, Belgique
+DESCRIPTION:Cyclisme · Cyclo-cross · X²O Badkamers Trofee\nÉpreuve : Co
+ urse élite\nDiffusion : Max (payant)\nFiabilité : à confirmer\nHoraire 
+ : non publié\nRegarder : https://www.hbomax.com/fr/fr\nSource : sporza.be
+  calendrier 2026-27 + cyclo-cross.fr (TV France au 29/10/2026)
+CATEGORIES:Cyclisme
+URL:https://www.hbomax.com/fr/fr
+END:VEVENT
+BEGIN:VEVENT
+UID:evt-0099@sport-alertes
+DTSTAMP:20261129T115612Z
+DTSTART;VALUE=DATE:20270214
+DTEND;VALUE=DATE:20270215
+TRANSP:TRANSPARENT
+SUMMARY:⛷️ 10 km classique · Lahti — Eurosport/Max 💳
+LOCATION:Lahti\, Finlande
+DESCRIPTION:Ski de fond · Ski de fond · Coupe du monde FIS\nÉpreuve : 10
+  km classique\nDiffusion : Eurosport/Max (payant)\nFiabilité : probable\n
+ Horaire : non publié\nRegarder : https://www.eurosport.fr/\nSource : wiki
+ pedia 2026-27 FIS Cross-Country World Cup + fis-ski.com
+CATEGORIES:Ski de fond
+URL:https://www.eurosport.fr/
+END:VEVENT
+BEGIN:VEVENT
+UID:evt-0100@sport-alertes
+DTSTAMP:20261129T115612Z
+DTSTART;VALUE=DATE:20270215
+DTEND;VALUE=DATE:20270222
+TRANSP:TRANSPARENT
+SUMMARY:🚴 UAE Tour (course par étapes) (H) — Eurosport/Max 💳
+LOCATION:UAE Tour\, Émirats arabes unis
+DESCRIPTION:Cyclisme · Route · UCI WorldTour\nÉpreuve : UAE Tour (course
+  par étapes)\nDiffusion : Eurosport/Max (payant)\nFiabilité : probable\n
+ Horaire : non publié\nRegarder : https://www.eurosport.fr/\nSource : wiki
+ pedia 2027 UCI World Tour
+CATEGORIES:Cyclisme
+URL:https://www.eurosport.fr/
+END:VEVENT
+BEGIN:VEVENT
+UID:evt-0101@sport-alertes
+DTSTAMP:20261129T115612Z
+DTSTART;TZID=Europe/Paris:20270216T181000
+DTEND;TZID=Europe/Paris:20270216T191000
+SUMMARY:🎯 Single mixed relay · Otepää (mixte) — L'Équipe + Eurospo
+ rt/Max 🆓
+LOCATION:Otepää\, Estonie
+DESCRIPTION:Biathlon · Biathlon · Championnats du monde\nÉpreuve : Singl
+ e mixed relay\nDiffusion : L'Équipe + Eurosport/Max (gratuit)\nFiabilité
+  : probable (droits L'Équipe jusqu'en 2030)\nRegarder : https://www.lequi
+ pe.fr/tv/\nSource : proxcskiing.com + wikipedia 2026-27 Biathlon World Cup
+CATEGORIES:Biathlon
+URL:https://www.lequipe.fr/tv/
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:🎯 Single mixed relay · Otepää (mixte) — L'Équipe + Eur
+ osport/Max 🆓
+TRIGGER:-PT30M
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:🎯 Single mixed relay · Otepää (mixte) — L'Équipe + Eur
+ osport/Max 🆓
+TRIGGER:-PT15M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:evt-0102@sport-alertes
+DTSTAMP:20261129T115612Z
+DTSTART;TZID=Europe/Paris:20270217T181000
+DTEND;TZID=Europe/Paris:20270217T191000
+SUMMARY:🎯 Individuel 20 km · Otepää (H) — L'Équipe + Eurosport/Max
+  🆓
+LOCATION:Otepää\, Estonie
+DESCRIPTION:Biathlon · Biathlon · Championnats du monde\nÉpreuve : Indiv
+ iduel 20 km\nDiffusion : L'Équipe + Eurosport/Max (gratuit)\nFiabilité :
+  probable (droits L'Équipe jusqu'en 2030)\nRegarder : https://www.lequipe
+ .fr/tv/\nSource : proxcskiing.com + wikipedia 2026-27 Biathlon World Cup
+CATEGORIES:Biathlon
+URL:https://www.lequipe.fr/tv/
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:🎯 Individuel 20 km · Otepää (H) — L'Équipe + Eurosport
+ /Max 🆓
+TRIGGER:-PT30M
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:🎯 Individuel 20 km · Otepää (H) — L'Équipe + Eurosport
+ /Max 🆓
+TRIGGER:-PT15M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:evt-0103@sport-alertes
+DTSTAMP:20261129T115612Z
+DTSTART;TZID=Europe/Paris:20270218T181000
+DTEND;TZID=Europe/Paris:20270218T191000
+SUMMARY:🎯 Individuel 15 km · Otepää (F) — L'Équipe + Eurosport/Max
+  🆓
+LOCATION:Otepää\, Estonie
+DESCRIPTION:Biathlon · Biathlon · Championnats du monde\nÉpreuve : Indiv
+ iduel 15 km\nDiffusion : L'Équipe + Eurosport/Max (gratuit)\nFiabilité :
+  probable (droits L'Équipe jusqu'en 2030)\nRegarder : https://www.lequipe
+ .fr/tv/\nSource : proxcskiing.com + wikipedia 2026-27 Biathlon World Cup
+CATEGORIES:Biathlon
+URL:https://www.lequipe.fr/tv/
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:🎯 Individuel 15 km · Otepää (F) — L'Équipe + Eurosport
+ /Max 🆓
+TRIGGER:-PT30M
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:🎯 Individuel 15 km · Otepää (F) — L'Équipe + Eurosport
+ /Max 🆓
+TRIGGER:-PT15M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:evt-0104@sport-alertes
+DTSTAMP:20261129T115612Z
+DTSTART;TZID=Europe/Paris:20270219T183000
+DTEND;TZID=Europe/Paris:20270219T193000
+SUMMARY:🎯 Relais 4x7\,5 km · Otepää (H) — L'Équipe + Eurosport/Max
+  🆓
+LOCATION:Otepää\, Estonie
+DESCRIPTION:Biathlon · Biathlon · Championnats du monde\nÉpreuve : Relai
+ s 4x7\,5 km\nDiffusion : L'Équipe + Eurosport/Max (gratuit)\nFiabilité :
+  probable (droits L'Équipe jusqu'en 2030)\nRegarder : https://www.lequipe
+ .fr/tv/\nSource : proxcskiing.com + wikipedia 2026-27 Biathlon World Cup
+CATEGORIES:Biathlon
+URL:https://www.lequipe.fr/tv/
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:🎯 Relais 4x7\,5 km · Otepää (H) — L'Équipe + Eurosport
+ /Max 🆓
+TRIGGER:-PT30M
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:🎯 Relais 4x7\,5 km · Otepää (H) — L'Équipe + Eurosport
+ /Max 🆓
+TRIGGER:-PT15M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:evt-0105@sport-alertes
+DTSTAMP:20261129T115612Z
+DTSTART;TZID=Europe/Paris:20270220T183000
+DTEND;TZID=Europe/Paris:20270220T193000
+SUMMARY:🎯 Relais 4x6 km · Otepää (F) — L'Équipe + Eurosport/Max 
+ 🆓
+LOCATION:Otepää\, Estonie
+DESCRIPTION:Biathlon · Biathlon · Championnats du monde\nÉpreuve : Relai
+ s 4x6 km\nDiffusion : L'Équipe + Eurosport/Max (gratuit)\nFiabilité : pr
+ obable (droits L'Équipe jusqu'en 2030)\nRegarder : https://www.lequipe.fr
+ /tv/\nSource : proxcskiing.com + wikipedia 2026-27 Biathlon World Cup
+CATEGORIES:Biathlon
+URL:https://www.lequipe.fr/tv/
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:🎯 Relais 4x6 km · Otepää (F) — L'Équipe + Eurosport/Ma
+ x 🆓
+TRIGGER:-PT30M
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:🎯 Relais 4x6 km · Otepää (F) — L'Équipe + Eurosport/Ma
+ x 🆓
+TRIGGER:-PT15M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:evt-0106@sport-alertes
+DTSTAMP:20261129T115612Z
+DTSTART;TZID=Europe/Paris:20270221T164500
+DTEND;TZID=Europe/Paris:20270221T174500
+SUMMARY:🎯 Mass start 15 km · Otepää (H) — L'Équipe + Eurosport/Max
+  🆓
+LOCATION:Otepää\, Estonie
+DESCRIPTION:Biathlon · Biathlon · Championnats du monde\nÉpreuve : Mass 
+ start 15 km\nDiffusion : L'Équipe + Eurosport/Max (gratuit)\nFiabilité :
+  probable (droits L'Équipe jusqu'en 2030)\nRegarder : https://www.lequipe
+ .fr/tv/\nSource : proxcskiing.com + wikipedia 2026-27 Biathlon World Cup
+CATEGORIES:Biathlon
+URL:https://www.lequipe.fr/tv/
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:🎯 Mass start 15 km · Otepää (H) — L'Équipe + Eurosport
+ /Max 🆓
+TRIGGER:-PT30M
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:🎯 Mass start 15 km · Otepää (H) — L'Équipe + Eurosport
+ /Max 🆓
+TRIGGER:-PT15M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:evt-0107@sport-alertes
+DTSTAMP:20261129T115612Z
+DTSTART;TZID=Europe/Paris:20270221T191000
+DTEND;TZID=Europe/Paris:20270221T201000
+SUMMARY:🎯 Mass start 12\,5 km · Otepää (F) — L'Équipe + Eurosport/
+ Max 🆓
+LOCATION:Otepää\, Estonie
+DESCRIPTION:Biathlon · Biathlon · Championnats du monde\nÉpreuve : Mass 
+ start 12\,5 km\nDiffusion : L'Équipe + Eurosport/Max (gratuit)\nFiabilit
+ é : probable (droits L'Équipe jusqu'en 2030)\nRegarder : https://www.leq
+ uipe.fr/tv/\nSource : proxcskiing.com + wikipedia 2026-27 Biathlon World C
+ up
+CATEGORIES:Biathlon
+URL:https://www.lequipe.fr/tv/
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:🎯 Mass start 12\,5 km · Otepää (F) — L'Équipe + Eurosp
+ ort/Max 🆓
+TRIGGER:-PT30M
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:🎯 Mass start 12\,5 km · Otepää (F) — L'Équipe + Eurosp
+ ort/Max 🆓
+TRIGGER:-PT15M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:evt-0108@sport-alertes
+DTSTAMP:20261129T115612Z
+DTSTART;TZID=Europe/Paris:20270225T114500
+DTEND;TZID=Europe/Paris:20270225T131500
+SUMMARY:⛷️ Sprint libre (qualif + finales) · Falun — L'Équipe + Eur
+ osport/Max 🆓
+LOCATION:Falun\, Suède
+DESCRIPTION:Ski de fond · Ski de fond · Championnats du monde\nÉpreuve :
+  Sprint libre (qualif + finales)\nDiffusion : L'Équipe + Eurosport/Max (g
+ ratuit)\nFiabilité : probable\nRegarder : https://www.lequipe.fr/tv/\nSou
+ rce : falun2027.com (créneaux horaires)
+CATEGORIES:Ski de fond
+URL:https://www.lequipe.fr/tv/
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:⛷️ Sprint libre (qualif + finales) · Falun — L'Équipe +
+  Eurosport/Max 🆓
+TRIGGER:-PT30M
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:⛷️ Sprint libre (qualif + finales) · Falun — L'Équipe +
+  Eurosport/Max 🆓
+TRIGGER:-PT15M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:evt-0109@sport-alertes
+DTSTAMP:20261129T115612Z
+DTSTART;TZID=Europe/Paris:20270227T140000
+DTEND;TZID=Europe/Paris:20270227T153000
+SUMMARY:⛷️ Skiathlon 20 km · Falun (H) — L'Équipe + Eurosport/Max 
+ 🆓
+LOCATION:Falun\, Suède
+DESCRIPTION:Ski de fond · Ski de fond · Championnats du monde\nÉpreuve :
+  Skiathlon 20 km\nDiffusion : L'Équipe + Eurosport/Max (gratuit)\nFiabili
+ té : probable\nRegarder : https://www.lequipe.fr/tv/\nSource : falun2027.
+ com (créneaux horaires)
+CATEGORIES:Ski de fond
+URL:https://www.lequipe.fr/tv/
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:⛷️ Skiathlon 20 km · Falun (H) — L'Équipe + Eurosport/M
+ ax 🆓
+TRIGGER:-PT30M
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:⛷️ Skiathlon 20 km · Falun (H) — L'Équipe + Eurosport/M
+ ax 🆓
+TRIGGER:-PT15M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:evt-0110@sport-alertes
+DTSTAMP:20261129T115612Z
+DTSTART;VALUE=DATE:20270227
+DTEND;VALUE=DATE:20270228
+TRANSP:TRANSPARENT
+SUMMARY:🚴 Omloop Het Nieuwsblad (classique) (H) — Eurosport/Max 💳
+LOCATION:Omloop Het Nieuwsblad\, Belgique
+DESCRIPTION:Cyclisme · Route · UCI WorldTour\nÉpreuve : Omloop Het Nieuw
+ sblad (classique)\nDiffusion : Eurosport/Max (payant)\nFiabilité : probab
+ le\nHoraire : non publié\nRegarder : https://www.eurosport.fr/\nSource : 
+ wikipedia 2027 UCI World Tour
+CATEGORIES:Cyclisme
+URL:https://www.eurosport.fr/
+END:VEVENT
+BEGIN:VEVENT
+UID:evt-0111@sport-alertes
+DTSTAMP:20261129T115612Z
+DTSTART;VALUE=DATE:20270227
+DTEND;VALUE=DATE:20270228
+TRANSP:TRANSPARENT
+SUMMARY:🚴 Omloop Nieuwsblad (F) (classique) — Eurosport/Max 💳
+LOCATION:Omloop Nieuwsblad (F)\, Belgique
+DESCRIPTION:Cyclisme · Route · UCI Women's WorldTour\nÉpreuve : Omloop N
+ ieuwsblad (F) (classique)\nDiffusion : Eurosport/Max (payant)\nFiabilité 
+ : probable\nHoraire : non publié\nRegarder : https://www.eurosport.fr/\nS
+ ource : cyclingnews.com 06/06/2026
+CATEGORIES:Cyclisme
+URL:https://www.eurosport.fr/
+END:VEVENT
+BEGIN:VEVENT
+UID:evt-0112@sport-alertes
+DTSTAMP:20261129T115612Z
+DTSTART;TZID=Europe/Paris:20270228T140000
+DTEND;TZID=Europe/Paris:20270228T153000
+SUMMARY:⛷️ Skiathlon 20 km · Falun (F) — L'Équipe + Eurosport/Max 
+ 🆓
+LOCATION:Falun\, Suède
+DESCRIPTION:Ski de fond · Ski de fond · Championnats du monde\nÉpreuve :
+  Skiathlon 20 km\nDiffusion : L'Équipe + Eurosport/Max (gratuit)\nFiabili
+ té : probable\nRegarder : https://www.lequipe.fr/tv/\nSource : falun2027.
+ com (créneaux horaires)
+CATEGORIES:Ski de fond
+URL:https://www.lequipe.fr/tv/
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:⛷️ Skiathlon 20 km · Falun (F) — L'Équipe + Eurosport/M
+ ax 🆓
+TRIGGER:-PT30M
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:⛷️ Skiathlon 20 km · Falun (F) — L'Équipe + Eurosport/M
+ ax 🆓
+TRIGGER:-PT15M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:evt-0113@sport-alertes
+DTSTAMP:20261129T115612Z
+DTSTART;TZID=Europe/Paris:20270302T131500
+DTEND;TZID=Europe/Paris:20270302T144500
+SUMMARY:⛷️ 10 km classique · Falun (H) — L'Équipe + Eurosport/Max 
+ 🆓
+LOCATION:Falun\, Suède
+DESCRIPTION:Ski de fond · Ski de fond · Championnats du monde\nÉpreuve :
+  10 km classique\nDiffusion : L'Équipe + Eurosport/Max (gratuit)\nFiabili
+ té : probable\nRegarder : https://www.lequipe.fr/tv/\nSource : falun2027.
+ com (créneaux horaires)
+CATEGORIES:Ski de fond
+URL:https://www.lequipe.fr/tv/
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:⛷️ 10 km classique · Falun (H) — L'Équipe + Eurosport/M
+ ax 🆓
+TRIGGER:-PT30M
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:⛷️ 10 km classique · Falun (H) — L'Équipe + Eurosport/M
+ ax 🆓
+TRIGGER:-PT15M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:evt-0114@sport-alertes
+DTSTAMP:20261129T115612Z
+DTSTART;TZID=Europe/Paris:20270302T154500
+DTEND;TZID=Europe/Paris:20270302T171500
+SUMMARY:⛷️ 10 km classique · Falun (F) — L'Équipe + Eurosport/Max 
+ 🆓
+LOCATION:Falun\, Suède
+DESCRIPTION:Ski de fond · Ski de fond · Championnats du monde\nÉpreuve :
+  10 km classique\nDiffusion : L'Équipe + Eurosport/Max (gratuit)\nFiabili
+ té : probable\nRegarder : https://www.lequipe.fr/tv/\nSource : falun2027.
+ com (créneaux horaires)
+CATEGORIES:Ski de fond
+URL:https://www.lequipe.fr/tv/
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:⛷️ 10 km classique · Falun (F) — L'Équipe + Eurosport/M
+ ax 🆓
+TRIGGER:-PT30M
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:⛷️ 10 km classique · Falun (F) — L'Équipe + Eurosport/M
+ ax 🆓
+TRIGGER:-PT15M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:evt-0115@sport-alertes
+DTSTAMP:20261129T115612Z
+DTSTART;TZID=Europe/Paris:20270303T121500
+DTEND;TZID=Europe/Paris:20270303T134500
+SUMMARY:⛷️ Team sprint classique · Falun — L'Équipe + Eurosport/Max
+  🆓
+LOCATION:Falun\, Suède
+DESCRIPTION:Ski de fond · Ski de fond · Championnats du monde\nÉpreuve :
+  Team sprint classique\nDiffusion : L'Équipe + Eurosport/Max (gratuit)\nF
+ iabilité : probable\nRegarder : https://www.lequipe.fr/tv/\nSource : falu
+ n2027.com (créneaux horaires)
+CATEGORIES:Ski de fond
+URL:https://www.lequipe.fr/tv/
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:⛷️ Team sprint classique · Falun — L'Équipe + Eurosport
+ /Max 🆓
+TRIGGER:-PT30M
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:⛷️ Team sprint classique · Falun — L'Équipe + Eurosport
+ /Max 🆓
+TRIGGER:-PT15M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:evt-0116@sport-alertes
+DTSTAMP:20261129T115612Z
+DTSTART;TZID=Europe/Paris:20270304T131500
+DTEND;TZID=Europe/Paris:20270304T144500
+SUMMARY:⛷️ Relais 4x7\,5 km · Falun (H) — L'Équipe + Eurosport/Max 
+ 🆓
+LOCATION:Falun\, Suède
+DESCRIPTION:Ski de fond · Ski de fond · Championnats du monde\nÉpreuve :
+  Relais 4x7\,5 km\nDiffusion : L'Équipe + Eurosport/Max (gratuit)\nFiabil
+ ité : probable\nRegarder : https://www.lequipe.fr/tv/\nSource : falun2027
+ .com (créneaux horaires)
+CATEGORIES:Ski de fond
+URL:https://www.lequipe.fr/tv/
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:⛷️ Relais 4x7\,5 km · Falun (H) — L'Équipe + Eurosport/
+ Max 🆓
+TRIGGER:-PT30M
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:⛷️ Relais 4x7\,5 km · Falun (H) — L'Équipe + Eurosport/
+ Max 🆓
+TRIGGER:-PT15M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:evt-0117@sport-alertes
+DTSTAMP:20261129T115612Z
+DTSTART;TZID=Europe/Paris:20270304T144500
+DTEND;TZID=Europe/Paris:20270304T154500
+SUMMARY:🎯 Sprint 10 km · Oberhof (H) — L'Équipe + Eurosport/Max 🆓
+LOCATION:Oberhof\, Allemagne
+DESCRIPTION:Biathlon · Biathlon · Coupe du monde IBU\nÉpreuve : Sprint 1
+ 0 km\nDiffusion : L'Équipe + Eurosport/Max (gratuit)\nFiabilité : probab
+ le (droits L'Équipe jusqu'en 2030)\nRegarder : https://www.lequipe.fr/tv/
+ \nSource : proxcskiing.com + wikipedia 2026-27 Biathlon World Cup
+CATEGORIES:Biathlon
+URL:https://www.lequipe.fr/tv/
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:🎯 Sprint 10 km · Oberhof (H) — L'Équipe + Eurosport/Max 
+ 🆓
+TRIGGER:-PT30M
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:🎯 Sprint 10 km · Oberhof (H) — L'Équipe + Eurosport/Max 
+ 🆓
+TRIGGER:-PT15M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:evt-0118@sport-alertes
+DTSTAMP:20261129T115612Z
+DTSTART;VALUE=DATE:20270304
+DTEND;VALUE=DATE:20270308
+TRANSP:TRANSPARENT
+SUMMARY:🏃 Championnats d'Europe en salle · Valence — France TV 🆓
+LOCATION:Valence\, Espagne
+DESCRIPTION:Athlétisme · Athlétisme · Championnats d'Europe en salle\n
+ Épreuve : Championnats d'Europe en salle\nDiffusion : France TV (gratuit)
+ \nFiabilité : probable\nHoraire : non publié\nRegarder : https://www.fra
+ nce.tv/sport/\nSource : european-athletics.com
+CATEGORIES:Athlétisme
+URL:https://www.france.tv/sport/
+END:VEVENT
+BEGIN:VEVENT
+UID:evt-0119@sport-alertes
+DTSTAMP:20261129T115612Z
+DTSTART;TZID=Europe/Paris:20270305T141000
+DTEND;TZID=Europe/Paris:20270305T151000
+SUMMARY:🎯 Sprint 7\,5 km · Oberhof (F) — L'Équipe + Eurosport/Max 
+ 🆓
+LOCATION:Oberhof\, Allemagne
+DESCRIPTION:Biathlon · Biathlon · Coupe du monde IBU\nÉpreuve : Sprint 7
+ \,5 km\nDiffusion : L'Équipe + Eurosport/Max (gratuit)\nFiabilité : prob
+ able (droits L'Équipe jusqu'en 2030)\nRegarder : https://www.lequipe.fr/t
+ v/\nSource : proxcskiing.com + wikipedia 2026-27 Biathlon World Cup
+CATEGORIES:Biathlon
+URL:https://www.lequipe.fr/tv/
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:🎯 Sprint 7\,5 km · Oberhof (F) — L'Équipe + Eurosport/Ma
+ x 🆓
+TRIGGER:-PT30M
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:🎯 Sprint 7\,5 km · Oberhof (F) — L'Équipe + Eurosport/Ma
+ x 🆓
+TRIGGER:-PT15M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:evt-0120@sport-alertes
+DTSTAMP:20261129T115612Z
+DTSTART;TZID=Europe/Paris:20270305T153000
+DTEND;TZID=Europe/Paris:20270305T170000
+SUMMARY:⛷️ Relais 4x7\,5 km · Falun (F) — L'Équipe + Eurosport/Max 
+ 🆓
+LOCATION:Falun\, Suède
+DESCRIPTION:Ski de fond · Ski de fond · Championnats du monde\nÉpreuve :
+  Relais 4x7\,5 km\nDiffusion : L'Équipe + Eurosport/Max (gratuit)\nFiabil
+ ité : probable\nRegarder : https://www.lequipe.fr/tv/\nSource : falun2027
+ .com (créneaux horaires)
+CATEGORIES:Ski de fond
+URL:https://www.lequipe.fr/tv/
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:⛷️ Relais 4x7\,5 km · Falun (F) — L'Équipe + Eurosport/
+ Max 🆓
+TRIGGER:-PT30M
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:⛷️ Relais 4x7\,5 km · Falun (F) — L'Équipe + Eurosport/
+ Max 🆓
+TRIGGER:-PT15M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:evt-0121@sport-alertes
+DTSTAMP:20261129T115612Z
+DTSTART;TZID=Europe/Paris:20270306T113000
+DTEND;TZID=Europe/Paris:20270306T130000
+SUMMARY:⛷️ 50 km libre mass start · Falun (H) — L'Équipe + Eurospor
+ t/Max 🆓
+LOCATION:Falun\, Suède
+DESCRIPTION:Ski de fond · Ski de fond · Championnats du monde\nÉpreuve :
+  50 km libre mass start\nDiffusion : L'Équipe + Eurosport/Max (gratuit)\n
+ Fiabilité : probable\nRegarder : https://www.lequipe.fr/tv/\nSource : fal
+ un2027.com (créneaux horaires)
+CATEGORIES:Ski de fond
+URL:https://www.lequipe.fr/tv/
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:⛷️ 50 km libre mass start · Falun (H) — L'Équipe + Euro
+ sport/Max 🆓
+TRIGGER:-PT30M
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:⛷️ 50 km libre mass start · Falun (H) — L'Équipe + Euro
+ sport/Max 🆓
+TRIGGER:-PT15M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:evt-0122@sport-alertes
+DTSTAMP:20261129T115612Z
+DTSTART;TZID=Europe/Paris:20270306T134500
+DTEND;TZID=Europe/Paris:20270306T144500
+SUMMARY:🎯 Poursuite 12\,5 km · Oberhof (H) — L'Équipe + Eurosport/Ma
+ x 🆓
+LOCATION:Oberhof\, Allemagne
+DESCRIPTION:Biathlon · Biathlon · Coupe du monde IBU\nÉpreuve : Poursuit
+ e 12\,5 km\nDiffusion : L'Équipe + Eurosport/Max (gratuit)\nFiabilité : 
+ probable (droits L'Équipe jusqu'en 2030)\nRegarder : https://www.lequipe.
+ fr/tv/\nSource : proxcskiing.com + wikipedia 2026-27 Biathlon World Cup
+CATEGORIES:Biathlon
+URL:https://www.lequipe.fr/tv/
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:🎯 Poursuite 12\,5 km · Oberhof (H) — L'Équipe + Eurospor
+ t/Max 🆓
+TRIGGER:-PT30M
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:🎯 Poursuite 12\,5 km · Oberhof (H) — L'Équipe + Eurospor
+ t/Max 🆓
+TRIGGER:-PT15M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:evt-0123@sport-alertes
+DTSTAMP:20261129T115612Z
+DTSTART;TZID=Europe/Paris:20270306T160000
+DTEND;TZID=Europe/Paris:20270306T170000
+SUMMARY:🎯 Poursuite 10 km · Oberhof (F) — L'Équipe + Eurosport/Max 
+ 🆓
+LOCATION:Oberhof\, Allemagne
+DESCRIPTION:Biathlon · Biathlon · Coupe du monde IBU\nÉpreuve : Poursuit
+ e 10 km\nDiffusion : L'Équipe + Eurosport/Max (gratuit)\nFiabilité : pro
+ bable (droits L'Équipe jusqu'en 2030)\nRegarder : https://www.lequipe.fr/
+ tv/\nSource : proxcskiing.com + wikipedia 2026-27 Biathlon World Cup
+CATEGORIES:Biathlon
+URL:https://www.lequipe.fr/tv/
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:🎯 Poursuite 10 km · Oberhof (F) — L'Équipe + Eurosport/M
+ ax 🆓
+TRIGGER:-PT30M
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:🎯 Poursuite 10 km · Oberhof (F) — L'Équipe + Eurosport/M
+ ax 🆓
+TRIGGER:-PT15M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:evt-0124@sport-alertes
+DTSTAMP:20261129T115612Z
+DTSTART;VALUE=DATE:20270306
+DTEND;VALUE=DATE:20270307
+TRANSP:TRANSPARENT
+SUMMARY:🚴 Strade Bianche (classique) (H) — Eurosport/Max 💳
+LOCATION:Strade Bianche\, Italie
+DESCRIPTION:Cyclisme · Route · UCI WorldTour\nÉpreuve : Strade Bianche (
+ classique)\nDiffusion : Eurosport/Max (payant)\nFiabilité : probable\nHor
+ aire : non publié\nRegarder : https://www.eurosport.fr/\nSource : wikiped
+ ia 2027 UCI World Tour
+CATEGORIES:Cyclisme
+URL:https://www.eurosport.fr/
+END:VEVENT
+BEGIN:VEVENT
+UID:evt-0125@sport-alertes
+DTSTAMP:20261129T115612Z
+DTSTART;VALUE=DATE:20270306
+DTEND;VALUE=DATE:20270307
+TRANSP:TRANSPARENT
+SUMMARY:🚴 Strade Bianche Donne (classique) (F) — Eurosport/Max 💳
+LOCATION:Strade Bianche Donne\, Italie
+DESCRIPTION:Cyclisme · Route · UCI Women's WorldTour\nÉpreuve : Strade B
+ ianche Donne (classique)\nDiffusion : Eurosport/Max (payant)\nFiabilité :
+  probable\nHoraire : non publié\nRegarder : https://www.eurosport.fr/\nSo
+ urce : cyclingnews.com 06/06/2026
+CATEGORIES:Cyclisme
+URL:https://www.eurosport.fr/
+END:VEVENT
+BEGIN:VEVENT
+UID:evt-0126@sport-alertes
+DTSTAMP:20261129T115612Z
+DTSTART;TZID=Europe/Paris:20270307T124500
+DTEND;TZID=Europe/Paris:20270307T134500
+SUMMARY:🎯 Relais 4x7\,5 km · Oberhof (H) — L'Équipe + Eurosport/Max 
+ 🆓
+LOCATION:Oberhof\, Allemagne
+DESCRIPTION:Biathlon · Biathlon · Coupe du monde IBU\nÉpreuve : Relais 4
+ x7\,5 km\nDiffusion : L'Équipe + Eurosport/Max (gratuit)\nFiabilité : pr
+ obable (droits L'Équipe jusqu'en 2030)\nRegarder : https://www.lequipe.fr
+ /tv/\nSource : proxcskiing.com + wikipedia 2026-27 Biathlon World Cup
+CATEGORIES:Biathlon
+URL:https://www.lequipe.fr/tv/
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:🎯 Relais 4x7\,5 km · Oberhof (H) — L'Équipe + Eurosport/
+ Max 🆓
+TRIGGER:-PT30M
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:🎯 Relais 4x7\,5 km · Oberhof (H) — L'Équipe + Eurosport/
+ Max 🆓
+TRIGGER:-PT15M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:evt-0127@sport-alertes
+DTSTAMP:20261129T115612Z
+DTSTART;TZID=Europe/Paris:20270307T130000
+DTEND;TZID=Europe/Paris:20270307T143000
+SUMMARY:⛷️ 50 km libre mass start · Falun (F) — L'Équipe + Eurospor
+ t/Max 🆓
+LOCATION:Falun\, Suède
+DESCRIPTION:Ski de fond · Ski de fond · Championnats du monde\nÉpreuve :
+  50 km libre mass start\nDiffusion : L'Équipe + Eurosport/Max (gratuit)\n
+ Fiabilité : probable\nRegarder : https://www.lequipe.fr/tv/\nSource : fal
+ un2027.com (créneaux horaires)
+CATEGORIES:Ski de fond
+URL:https://www.lequipe.fr/tv/
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:⛷️ 50 km libre mass start · Falun (F) — L'Équipe + Euro
+ sport/Max 🆓
+TRIGGER:-PT30M
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:⛷️ 50 km libre mass start · Falun (F) — L'Équipe + Euro
+ sport/Max 🆓
+TRIGGER:-PT15M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:evt-0128@sport-alertes
+DTSTAMP:20261129T115612Z
+DTSTART;TZID=Europe/Paris:20270307T155000
+DTEND;TZID=Europe/Paris:20270307T165000
+SUMMARY:🎯 Relais 4x6 km · Oberhof (F) — L'Équipe + Eurosport/Max 
+ 🆓
+LOCATION:Oberhof\, Allemagne
+DESCRIPTION:Biathlon · Biathlon · Coupe du monde IBU\nÉpreuve : Relais 4
+ x6 km\nDiffusion : L'Équipe + Eurosport/Max (gratuit)\nFiabilité : proba
+ ble (droits L'Équipe jusqu'en 2030)\nRegarder : https://www.lequipe.fr/tv
+ /\nSource : proxcskiing.com + wikipedia 2026-27 Biathlon World Cup
+CATEGORIES:Biathlon
+URL:https://www.lequipe.fr/tv/
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:🎯 Relais 4x6 km · Oberhof (F) — L'Équipe + Eurosport/Max
+  🆓
+TRIGGER:-PT30M
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:🎯 Relais 4x6 km · Oberhof (F) — L'Équipe + Eurosport/Max
+  🆓
+TRIGGER:-PT15M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:evt-0129@sport-alertes
+DTSTAMP:20261129T115612Z
+DTSTART;VALUE=DATE:20270307
+DTEND;VALUE=DATE:20270315
+TRANSP:TRANSPARENT
+SUMMARY:🚴 Paris–Nice (course par étapes) (H) — France TV + Eurospor
+ t/Max 🆓
+LOCATION:Paris–Nice\, France
+DESCRIPTION:Cyclisme · Route · UCI WorldTour\nÉpreuve : Paris–Nice (co
+ urse par étapes)\nDiffusion : France TV + Eurosport/Max (gratuit)\nFiabil
+ ité : probable (accord France TV–ASO 2026-2030)\nHoraire : non publié\
+ nRegarder : https://www.france.tv/sport/\nSource : wikipedia 2027 UCI Worl
+ d Tour
+CATEGORIES:Cyclisme
+URL:https://www.france.tv/sport/
+END:VEVENT
+BEGIN:VEVENT
+UID:evt-0130@sport-alertes
+DTSTAMP:20261129T115612Z
+DTSTART;VALUE=DATE:20270308
+DTEND;VALUE=DATE:20270315
+TRANSP:TRANSPARENT
+SUMMARY:🚴 Tirreno–Adriatico (course par étapes) (H) — Eurosport/Max
+  💳
+LOCATION:Tirreno–Adriatico\, Italie
+DESCRIPTION:Cyclisme · Route · UCI WorldTour\nÉpreuve : Tirreno–Adriat
+ ico (course par étapes)\nDiffusion : Eurosport/Max (payant)\nFiabilité :
+  probable\nHoraire : non publié\nRegarder : https://www.eurosport.fr/\nSo
+ urce : wikipedia 2027 UCI World Tour
+CATEGORIES:Cyclisme
+URL:https://www.eurosport.fr/
+END:VEVENT
+BEGIN:VEVENT
+UID:evt-0131@sport-alertes
+DTSTAMP:20261129T115612Z
+DTSTART;TZID=Europe/Paris:20270311T161000
+DTEND;TZID=Europe/Paris:20270311T171000
+SUMMARY:🎯 Individuel 15 km · Östersund (F) — L'Équipe + Eurosport/M
+ ax 🆓
+LOCATION:Östersund\, Suède
+DESCRIPTION:Biathlon · Biathlon · Coupe du monde IBU\nÉpreuve : Individu
+ el 15 km\nDiffusion : L'Équipe + Eurosport/Max (gratuit)\nFiabilité : pr
+ obable (droits L'Équipe jusqu'en 2030)\nRegarder : https://www.lequipe.fr
+ /tv/\nSource : proxcskiing.com + wikipedia 2026-27 Biathlon World Cup
+CATEGORIES:Biathlon
+URL:https://www.lequipe.fr/tv/
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:🎯 Individuel 15 km · Östersund (F) — L'Équipe + Eurospo
+ rt/Max 🆓
+TRIGGER:-PT30M
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:🎯 Individuel 15 km · Östersund (F) — L'Équipe + Eurospo
+ rt/Max 🆓
+TRIGGER:-PT15M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:evt-0132@sport-alertes
+DTSTAMP:20261129T115612Z
+DTSTART;TZID=Europe/Paris:20270312T161000
+DTEND;TZID=Europe/Paris:20270312T171000
+SUMMARY:🎯 Individuel 20 km · Östersund (H) — L'Équipe + Eurosport/M
+ ax 🆓
+LOCATION:Östersund\, Suède
+DESCRIPTION:Biathlon · Biathlon · Coupe du monde IBU\nÉpreuve : Individu
+ el 20 km\nDiffusion : L'Équipe + Eurosport/Max (gratuit)\nFiabilité : pr
+ obable (droits L'Équipe jusqu'en 2030)\nRegarder : https://www.lequipe.fr
+ /tv/\nSource : proxcskiing.com + wikipedia 2026-27 Biathlon World Cup
+CATEGORIES:Biathlon
+URL:https://www.lequipe.fr/tv/
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:🎯 Individuel 20 km · Östersund (H) — L'Équipe + Eurospo
+ rt/Max 🆓
+TRIGGER:-PT30M
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:🎯 Individuel 20 km · Östersund (H) — L'Équipe + Eurospo
+ rt/Max 🆓
+TRIGGER:-PT15M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:evt-0133@sport-alertes
+DTSTAMP:20261129T115612Z
+DTSTART;TZID=Europe/Paris:20270313T143000
+DTEND;TZID=Europe/Paris:20270313T153000
+SUMMARY:🎯 Single mixed relay · Östersund (mixte) — L'Équipe + Euros
+ port/Max 🆓
+LOCATION:Östersund\, Suède
+DESCRIPTION:Biathlon · Biathlon · Coupe du monde IBU\nÉpreuve : Single m
+ ixed relay\nDiffusion : L'Équipe + Eurosport/Max (gratuit)\nFiabilité : 
+ probable (droits L'Équipe jusqu'en 2030)\nRegarder : https://www.lequipe.
+ fr/tv/\nSource : proxcskiing.com + wikipedia 2026-27 Biathlon World Cup
+CATEGORIES:Biathlon
+URL:https://www.lequipe.fr/tv/
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:🎯 Single mixed relay · Östersund (mixte) — L'Équipe + E
+ urosport/Max 🆓
+TRIGGER:-PT30M
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:🎯 Single mixed relay · Östersund (mixte) — L'Équipe + E
+ urosport/Max 🆓
+TRIGGER:-PT15M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:evt-0134@sport-alertes
+DTSTAMP:20261129T115612Z
+DTSTART;TZID=Europe/Paris:20270313T171000
+DTEND;TZID=Europe/Paris:20270313T181000
+SUMMARY:🎯 Relais mixte 4x6 km · Östersund (mixte) — L'Équipe + Euro
+ sport/Max 🆓
+LOCATION:Östersund\, Suède
+DESCRIPTION:Biathlon · Biathlon · Coupe du monde IBU\nÉpreuve : Relais m
+ ixte 4x6 km\nDiffusion : L'Équipe + Eurosport/Max (gratuit)\nFiabilité :
+  probable (droits L'Équipe jusqu'en 2030)\nRegarder : https://www.lequipe
+ .fr/tv/\nSource : proxcskiing.com + wikipedia 2026-27 Biathlon World Cup
+CATEGORIES:Biathlon
+URL:https://www.lequipe.fr/tv/
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:🎯 Relais mixte 4x6 km · Östersund (mixte) — L'Équipe + 
+ Eurosport/Max 🆓
+TRIGGER:-PT30M
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:🎯 Relais mixte 4x6 km · Östersund (mixte) — L'Équipe + 
+ Eurosport/Max 🆓
+TRIGGER:-PT15M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:evt-0135@sport-alertes
+DTSTAMP:20261129T115612Z
+DTSTART;VALUE=DATE:20270313
+DTEND;VALUE=DATE:20270314
+TRANSP:TRANSPARENT
+SUMMARY:⛷️ 50 km classique mass start · Oslo Holmenkollen (H) — Euro
+ sport/Max 💳
+LOCATION:Oslo Holmenkollen\, Norvège
+DESCRIPTION:Ski de fond · Ski de fond · Coupe du monde FIS\nÉpreuve : 50
+  km classique mass start\nDiffusion : Eurosport/Max (payant)\nFiabilité :
+  probable\nHoraire : non publié\nRegarder : https://www.eurosport.fr/\nSo
+ urce : wikipedia 2026-27 FIS Cross-Country World Cup + fis-ski.com
+CATEGORIES:Ski de fond
+URL:https://www.eurosport.fr/
+END:VEVENT
+BEGIN:VEVENT
+UID:evt-0136@sport-alertes
+DTSTAMP:20261129T115612Z
+DTSTART;TZID=Europe/Paris:20270314T143000
+DTEND;TZID=Europe/Paris:20270314T153000
+SUMMARY:🎯 Mass start 12\,5 km · Östersund (F) — L'Équipe + Eurospor
+ t/Max 🆓
+LOCATION:Östersund\, Suède
+DESCRIPTION:Biathlon · Biathlon · Coupe du monde IBU\nÉpreuve : Mass sta
+ rt 12\,5 km\nDiffusion : L'Équipe + Eurosport/Max (gratuit)\nFiabilité :
+  probable (droits L'Équipe jusqu'en 2030)\nRegarder : https://www.lequipe
+ .fr/tv/\nSource : proxcskiing.com + wikipedia 2026-27 Biathlon World Cup
+CATEGORIES:Biathlon
+URL:https://www.lequipe.fr/tv/
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:🎯 Mass start 12\,5 km · Östersund (F) — L'Équipe + Euro
+ sport/Max 🆓
+TRIGGER:-PT30M
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:🎯 Mass start 12\,5 km · Östersund (F) — L'Équipe + Euro
+ sport/Max 🆓
+TRIGGER:-PT15M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:evt-0137@sport-alertes
+DTSTAMP:20261129T115612Z
+DTSTART;TZID=Europe/Paris:20270314T171000
+DTEND;TZID=Europe/Paris:20270314T181000
+SUMMARY:🎯 Mass start 15 km · Östersund (H) — L'Équipe + Eurosport/M
+ ax 🆓
+LOCATION:Östersund\, Suède
+DESCRIPTION:Biathlon · Biathlon · Coupe du monde IBU\nÉpreuve : Mass sta
+ rt 15 km\nDiffusion : L'Équipe + Eurosport/Max (gratuit)\nFiabilité : pr
+ obable (droits L'Équipe jusqu'en 2030)\nRegarder : https://www.lequipe.fr
+ /tv/\nSource : proxcskiing.com + wikipedia 2026-27 Biathlon World Cup
+CATEGORIES:Biathlon
+URL:https://www.lequipe.fr/tv/
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:🎯 Mass start 15 km · Östersund (H) — L'Équipe + Eurospo
+ rt/Max 🆓
+TRIGGER:-PT30M
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:🎯 Mass start 15 km · Östersund (H) — L'Équipe + Eurospo
+ rt/Max 🆓
+TRIGGER:-PT15M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:evt-0138@sport-alertes
+DTSTAMP:20261129T115612Z
+DTSTART;VALUE=DATE:20270314
+DTEND;VALUE=DATE:20270315
+TRANSP:TRANSPARENT
+SUMMARY:🚴 Trofeo Alfredo Binda (classique) (F) — Eurosport/Max 💳
+LOCATION:Trofeo Alfredo Binda\, Italie
+DESCRIPTION:Cyclisme · Route · UCI Women's WorldTour\nÉpreuve : Trofeo A
+ lfredo Binda (classique)\nDiffusion : Eurosport/Max (payant)\nFiabilité :
+  probable\nHoraire : non publié\nRegarder : https://www.eurosport.fr/\nSo
+ urce : cyclingnews.com 06/06/2026
+CATEGORIES:Cyclisme
+URL:https://www.eurosport.fr/
+END:VEVENT
+BEGIN:VEVENT
+UID:evt-0139@sport-alertes
+DTSTAMP:20261129T115612Z
+DTSTART;VALUE=DATE:20270314
+DTEND;VALUE=DATE:20270315
+TRANSP:TRANSPARENT
+SUMMARY:⛷️ 50 km classique mass start · Oslo Holmenkollen (F) — Euro
+ sport/Max 💳
+LOCATION:Oslo Holmenkollen\, Norvège
+DESCRIPTION:Ski de fond · Ski de fond · Coupe du monde FIS\nÉpreuve : 50
+  km classique mass start\nDiffusion : Eurosport/Max (payant)\nFiabilité :
+  probable\nHoraire : non publié\nRegarder : https://www.eurosport.fr/\nSo
+ urce : wikipedia 2026-27 FIS Cross-Country World Cup + fis-ski.com
+CATEGORIES:Ski de fond
+URL:https://www.eurosport.fr/
+END:VEVENT
+BEGIN:VEVENT
+UID:evt-0140@sport-alertes
+DTSTAMP:20261129T115612Z
+DTSTART;VALUE=DATE:20270316
+DTEND;VALUE=DATE:20270317
+TRANSP:TRANSPARENT
+SUMMARY:⛷️ Sprint classique · Drammen — Eurosport/Max 💳
+LOCATION:Drammen\, Norvège
+DESCRIPTION:Ski de fond · Ski de fond · Coupe du monde FIS\nÉpreuve : Sp
+ rint classique\nDiffusion : Eurosport/Max (payant)\nFiabilité : probable\
+ nHoraire : non publié\nRegarder : https://www.eurosport.fr/\nSource : wik
+ ipedia 2026-27 FIS Cross-Country World Cup + fis-ski.com
+CATEGORIES:Ski de fond
+URL:https://www.eurosport.fr/
+END:VEVENT
+BEGIN:VEVENT
+UID:evt-0141@sport-alertes
+DTSTAMP:20261129T115612Z
+DTSTART;TZID=Europe/Paris:20270318T163000
+DTEND;TZID=Europe/Paris:20270318T173000
+SUMMARY:🎯 Sprint 10 km · Oslo Holmenkollen (H) — L'Équipe + Eurospor
+ t/Max 🆓
+LOCATION:Oslo Holmenkollen\, Norvège
+DESCRIPTION:Biathlon · Biathlon · Coupe du monde IBU\nÉpreuve : Sprint 1
+ 0 km\nDiffusion : L'Équipe + Eurosport/Max (gratuit)\nFiabilité : probab
+ le (droits L'Équipe jusqu'en 2030)\nRegarder : https://www.lequipe.fr/tv/
+ \nSource : proxcskiing.com + wikipedia 2026-27 Biathlon World Cup
+CATEGORIES:Biathlon
+URL:https://www.lequipe.fr/tv/
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:🎯 Sprint 10 km · Oslo Holmenkollen (H) — L'Équipe + Euro
+ sport/Max 🆓
+TRIGGER:-PT30M
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:🎯 Sprint 10 km · Oslo Holmenkollen (H) — L'Équipe + Euro
+ sport/Max 🆓
+TRIGGER:-PT15M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:evt-0142@sport-alertes
+DTSTAMP:20261129T115612Z
+DTSTART;VALUE=DATE:20270318
+DTEND;VALUE=DATE:20270322
+TRANSP:TRANSPARENT
+SUMMARY:⛰️ Chianti by UTMB · Toscane — UTMB Live (live.utmb.world) +
+  YouTube UTMB 🆓
+LOCATION:Toscane\, Italie
+DESCRIPTION:Trail · Trail / ultra · UTMB World Series\nÉpreuve : Chianti
+  by UTMB\nDiffusion : UTMB Live (live.utmb.world) + YouTube UTMB (gratuit 
+ (streaming))\nFiabilité : probable\nHoraire : non publié\nRegarder : htt
+ ps://live.utmb.world\nSource : utmb.world\, wser.org\, hardrock100.com\, g
+ randraid-reunion.com\, festivaldestempliers.com
+CATEGORIES:Trail
+URL:https://live.utmb.world
+END:VEVENT
+BEGIN:VEVENT
+UID:evt-0143@sport-alertes
+DTSTAMP:20261129T115612Z
+DTSTART;TZID=Europe/Paris:20270319T163000
+DTEND;TZID=Europe/Paris:20270319T173000
+SUMMARY:🎯 Sprint 7\,5 km · Oslo Holmenkollen (F) — L'Équipe + Eurosp
+ ort/Max 🆓
+LOCATION:Oslo Holmenkollen\, Norvège
+DESCRIPTION:Biathlon · Biathlon · Coupe du monde IBU\nÉpreuve : Sprint 7
+ \,5 km\nDiffusion : L'Équipe + Eurosport/Max (gratuit)\nFiabilité : prob
+ able (droits L'Équipe jusqu'en 2030)\nRegarder : https://www.lequipe.fr/t
+ v/\nSource : proxcskiing.com + wikipedia 2026-27 Biathlon World Cup
+CATEGORIES:Biathlon
+URL:https://www.lequipe.fr/tv/
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:🎯 Sprint 7\,5 km · Oslo Holmenkollen (F) — L'Équipe + Eu
+ rosport/Max 🆓
+TRIGGER:-PT30M
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:🎯 Sprint 7\,5 km · Oslo Holmenkollen (F) — L'Équipe + Eu
+ rosport/Max 🆓
+TRIGGER:-PT15M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:evt-0144@sport-alertes
+DTSTAMP:20261129T115612Z
+DTSTART;VALUE=DATE:20270319
+DTEND;VALUE=DATE:20270320
+TRANSP:TRANSPARENT
+SUMMARY:⛷️ 10 km libre (finales) · Ulricehamn — Eurosport/Max 💳
+LOCATION:Ulricehamn\, Suède
+DESCRIPTION:Ski de fond · Ski de fond · Coupe du monde FIS\nÉpreuve : 10
+  km libre (finales)\nDiffusion : Eurosport/Max (payant)\nFiabilité : prob
+ able\nHoraire : non publié\nRegarder : https://www.eurosport.fr/\nSource 
+ : wikipedia 2026-27 FIS Cross-Country World Cup + fis-ski.com
+CATEGORIES:Ski de fond
+URL:https://www.eurosport.fr/
+END:VEVENT
+BEGIN:VEVENT
+UID:evt-0145@sport-alertes
+DTSTAMP:20261129T115612Z
+DTSTART;TZID=Europe/Paris:20270320T144500
+DTEND;TZID=Europe/Paris:20270320T154500
+SUMMARY:🎯 Poursuite 12\,5 km · Oslo Holmenkollen (H) — L'Équipe + Eu
+ rosport/Max 🆓
+LOCATION:Oslo Holmenkollen\, Norvège
+DESCRIPTION:Biathlon · Biathlon · Coupe du monde IBU\nÉpreuve : Poursuit
+ e 12\,5 km\nDiffusion : L'Équipe + Eurosport/Max (gratuit)\nFiabilité : 
+ probable (droits L'Équipe jusqu'en 2030)\nRegarder : https://www.lequipe.
+ fr/tv/\nSource : proxcskiing.com + wikipedia 2026-27 Biathlon World Cup
+CATEGORIES:Biathlon
+URL:https://www.lequipe.fr/tv/
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:🎯 Poursuite 12\,5 km · Oslo Holmenkollen (H) — L'Équipe 
+ + Eurosport/Max 🆓
+TRIGGER:-PT30M
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:🎯 Poursuite 12\,5 km · Oslo Holmenkollen (H) — L'Équipe 
+ + Eurosport/Max 🆓
+TRIGGER:-PT15M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:evt-0146@sport-alertes
+DTSTAMP:20261129T115612Z
+DTSTART;TZID=Europe/Paris:20270320T170000
+DTEND;TZID=Europe/Paris:20270320T180000
+SUMMARY:🎯 Poursuite 10 km · Oslo Holmenkollen (F) — L'Équipe + Euros
+ port/Max 🆓
+LOCATION:Oslo Holmenkollen\, Norvège
+DESCRIPTION:Biathlon · Biathlon · Coupe du monde IBU\nÉpreuve : Poursuit
+ e 10 km\nDiffusion : L'Équipe + Eurosport/Max (gratuit)\nFiabilité : pro
+ bable (droits L'Équipe jusqu'en 2030)\nRegarder : https://www.lequipe.fr/
+ tv/\nSource : proxcskiing.com + wikipedia 2026-27 Biathlon World Cup
+CATEGORIES:Biathlon
+URL:https://www.lequipe.fr/tv/
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:🎯 Poursuite 10 km · Oslo Holmenkollen (F) — L'Équipe + E
+ urosport/Max 🆓
+TRIGGER:-PT30M
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:🎯 Poursuite 10 km · Oslo Holmenkollen (F) — L'Équipe + E
+ urosport/Max 🆓
+TRIGGER:-PT15M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:evt-0147@sport-alertes
+DTSTAMP:20261129T115612Z
+DTSTART;VALUE=DATE:20270320
+DTEND;VALUE=DATE:20270321
+TRANSP:TRANSPARENT
+SUMMARY:🚴 Milan–San Remo (monument) (H) — Eurosport/Max 💳
+LOCATION:Milan–San Remo\, Italie
+DESCRIPTION:Cyclisme · Route · UCI WorldTour\nÉpreuve : Milan–San Remo
+  (monument)\nDiffusion : Eurosport/Max (payant)\nFiabilité : probable\nHo
+ raire : non publié\nRegarder : https://www.eurosport.fr/\nSource : wikipe
+ dia 2027 UCI World Tour
+CATEGORIES:Cyclisme
+URL:https://www.eurosport.fr/
+END:VEVENT
+BEGIN:VEVENT
+UID:evt-0148@sport-alertes
+DTSTAMP:20261129T115612Z
+DTSTART;VALUE=DATE:20270320
+DTEND;VALUE=DATE:20270321
+TRANSP:TRANSPARENT
+SUMMARY:🚴 Milan-San Remo Women (classique) (F) — Eurosport/Max 💳
+LOCATION:Milan-San Remo Women\, Italie
+DESCRIPTION:Cyclisme · Route · UCI Women's WorldTour\nÉpreuve : Milan-Sa
+ n Remo Women (classique)\nDiffusion : Eurosport/Max (payant)\nFiabilité :
+  probable\nHoraire : non publié\nRegarder : https://www.eurosport.fr/\nSo
+ urce : cyclingnews.com 06/06/2026
+CATEGORIES:Cyclisme
+URL:https://www.eurosport.fr/
+END:VEVENT
+BEGIN:VEVENT
+UID:evt-0149@sport-alertes
+DTSTAMP:20261129T115612Z
+DTSTART;VALUE=DATE:20270320
+DTEND;VALUE=DATE:20270321
+TRANSP:TRANSPARENT
+SUMMARY:⛷️ Sprint libre (finales) · Ulricehamn — Eurosport/Max 💳
+LOCATION:Ulricehamn\, Suède
+DESCRIPTION:Ski de fond · Ski de fond · Coupe du monde FIS\nÉpreuve : Sp
+ rint libre (finales)\nDiffusion : Eurosport/Max (payant)\nFiabilité : pro
+ bable\nHoraire : non publié\nRegarder : https://www.eurosport.fr/\nSource
+  : wikipedia 2026-27 FIS Cross-Country World Cup + fis-ski.com
+CATEGORIES:Ski de fond
+URL:https://www.eurosport.fr/
+END:VEVENT
+BEGIN:VEVENT
+UID:evt-0150@sport-alertes
+DTSTAMP:20261129T115612Z
+DTSTART;TZID=Europe/Paris:20270321T133000
+DTEND;TZID=Europe/Paris:20270321T143000
+SUMMARY:🎯 Mass start 15 km · Oslo Holmenkollen (H) — L'Équipe + Euro
+ sport/Max 🆓
+LOCATION:Oslo Holmenkollen\, Norvège
+DESCRIPTION:Biathlon · Biathlon · Coupe du monde IBU\nÉpreuve : Mass sta
+ rt 15 km\nDiffusion : L'Équipe + Eurosport/Max (gratuit)\nFiabilité : pr
+ obable (droits L'Équipe jusqu'en 2030)\nRegarder : https://www.lequipe.fr
+ /tv/\nSource : proxcskiing.com + wikipedia 2026-27 Biathlon World Cup
+CATEGORIES:Biathlon
+URL:https://www.lequipe.fr/tv/
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:🎯 Mass start 15 km · Oslo Holmenkollen (H) — L'Équipe + 
+ Eurosport/Max 🆓
+TRIGGER:-PT30M
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:🎯 Mass start 15 km · Oslo Holmenkollen (H) — L'Équipe + 
+ Eurosport/Max 🆓
+TRIGGER:-PT15M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:evt-0151@sport-alertes
+DTSTAMP:20261129T115612Z
+DTSTART;TZID=Europe/Paris:20270321T160000
+DTEND;TZID=Europe/Paris:20270321T170000
+SUMMARY:🎯 Mass start 12\,5 km · Oslo Holmenkollen (F) — L'Équipe + E
+ urosport/Max 🆓
+LOCATION:Oslo Holmenkollen\, Norvège
+DESCRIPTION:Biathlon · Biathlon · Coupe du monde IBU\nÉpreuve : Mass sta
+ rt 12\,5 km\nDiffusion : L'Équipe + Eurosport/Max (gratuit)\nFiabilité :
+  probable (droits L'Équipe jusqu'en 2030)\nRegarder : https://www.lequipe
+ .fr/tv/\nSource : proxcskiing.com + wikipedia 2026-27 Biathlon World Cup
+CATEGORIES:Biathlon
+URL:https://www.lequipe.fr/tv/
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:🎯 Mass start 12\,5 km · Oslo Holmenkollen (F) — L'Équipe
+  + Eurosport/Max 🆓
+TRIGGER:-PT30M
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:🎯 Mass start 12\,5 km · Oslo Holmenkollen (F) — L'Équipe
+  + Eurosport/Max 🆓
+TRIGGER:-PT15M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:evt-0152@sport-alertes
+DTSTAMP:20261129T115612Z
+DTSTART;VALUE=DATE:20270321
+DTEND;VALUE=DATE:20270322
+TRANSP:TRANSPARENT
+SUMMARY:⛷️ 20 km classique mass start (finales) · Ulricehamn — Euros
+ port/Max 💳
+LOCATION:Ulricehamn\, Suède
+DESCRIPTION:Ski de fond · Ski de fond · Coupe du monde FIS\nÉpreuve : 20
+  km classique mass start (finales)\nDiffusion : Eurosport/Max (payant)\nFi
+ abilité : probable\nHoraire : non publié\nRegarder : https://www.eurospo
+ rt.fr/\nSource : wikipedia 2026-27 FIS Cross-Country World Cup + fis-ski.c
+ om
+CATEGORIES:Ski de fond
+URL:https://www.eurosport.fr/
+END:VEVENT
+BEGIN:VEVENT
+UID:evt-0153@sport-alertes
+DTSTAMP:20261129T115612Z
+DTSTART;VALUE=DATE:20270322
+DTEND;VALUE=DATE:20270329
+TRANSP:TRANSPARENT
+SUMMARY:🚴 Tour de Catalogne (course par étapes) (H) — Eurosport/Max 
+ 💳
+LOCATION:Tour de Catalogne\, Espagne
+DESCRIPTION:Cyclisme · Route · UCI WorldTour\nÉpreuve : Tour de Catalogn
+ e (course par étapes)\nDiffusion : Eurosport/Max (payant)\nFiabilité : p
+ robable\nHoraire : non publié\nRegarder : https://www.eurosport.fr/\nSour
+ ce : wikipedia 2027 UCI World Tour
+CATEGORIES:Cyclisme
+URL:https://www.eurosport.fr/
+END:VEVENT
+BEGIN:VEVENT
+UID:evt-0154@sport-alertes
+DTSTAMP:20261129T115612Z
+DTSTART;VALUE=DATE:20270324
+DTEND;VALUE=DATE:20270325
+TRANSP:TRANSPARENT
+SUMMARY:🚴 Classic Brugge–De Panne (classique) (H) — Eurosport/Max 
+ 💳
+LOCATION:Classic Brugge–De Panne\, Belgique
+DESCRIPTION:Cyclisme · Route · UCI WorldTour\nÉpreuve : Classic Brugge
+ –De Panne (classique)\nDiffusion : Eurosport/Max (payant)\nFiabilité : 
+ probable\nHoraire : non publié\nRegarder : https://www.eurosport.fr/\nSou
+ rce : wikipedia 2027 UCI World Tour
+CATEGORIES:Cyclisme
+URL:https://www.eurosport.fr/
+END:VEVENT
+BEGIN:VEVENT
+UID:evt-0155@sport-alertes
+DTSTAMP:20261129T115612Z
+DTSTART;VALUE=DATE:20270325
+DTEND;VALUE=DATE:20270326
+TRANSP:TRANSPARENT
+SUMMARY:🚴 Ronde van Brugge (F) (classique) — Eurosport/Max 💳
+LOCATION:Ronde van Brugge (F)\, Belgique
+DESCRIPTION:Cyclisme · Route · UCI Women's WorldTour\nÉpreuve : Ronde va
+ n Brugge (F) (classique)\nDiffusion : Eurosport/Max (payant)\nFiabilité :
+  probable\nHoraire : non publié\nRegarder : https://www.eurosport.fr/\nSo
+ urce : cyclingnews.com 06/06/2026
+CATEGORIES:Cyclisme
+URL:https://www.eurosport.fr/
+END:VEVENT
+BEGIN:VEVENT
+UID:evt-0156@sport-alertes
+DTSTAMP:20261129T115612Z
+DTSTART;VALUE=DATE:20270326
+DTEND;VALUE=DATE:20270327
+TRANSP:TRANSPARENT
+SUMMARY:🚴 E3 Saxo Classic (classique) (H) — Eurosport/Max 💳
+LOCATION:E3 Saxo Classic\, Belgique
+DESCRIPTION:Cyclisme · Route · UCI WorldTour\nÉpreuve : E3 Saxo Classic 
+ (classique)\nDiffusion : Eurosport/Max (payant)\nFiabilité : probable\nHo
+ raire : non publié\nRegarder : https://www.eurosport.fr/\nSource : wikipe
+ dia 2027 UCI World Tour
+CATEGORIES:Cyclisme
+URL:https://www.eurosport.fr/
+END:VEVENT
+BEGIN:VEVENT
+UID:evt-0157@sport-alertes
+DTSTAMP:20261129T115612Z
+DTSTART;VALUE=DATE:20270328
+DTEND;VALUE=DATE:20270329
+TRANSP:TRANSPARENT
+SUMMARY:🚴 Gand–Wevelgem (classique) (H) — Eurosport/Max 💳
+LOCATION:Gand–Wevelgem\, Belgique
+DESCRIPTION:Cyclisme · Route · UCI WorldTour\nÉpreuve : Gand–Wevelgem 
+ (classique)\nDiffusion : Eurosport/Max (payant)\nFiabilité : probable\nHo
+ raire : non publié\nRegarder : https://www.eurosport.fr/\nSource : wikipe
+ dia 2027 UCI World Tour
+CATEGORIES:Cyclisme
+URL:https://www.eurosport.fr/
+END:VEVENT
+BEGIN:VEVENT
+UID:evt-0158@sport-alertes
+DTSTAMP:20261129T115612Z
+DTSTART;VALUE=DATE:20270328
+DTEND;VALUE=DATE:20270329
+TRANSP:TRANSPARENT
+SUMMARY:🚴 Gand-Wevelgem (F) (classique) — Eurosport/Max 💳
+LOCATION:Gand-Wevelgem (F)\, Belgique
+DESCRIPTION:Cyclisme · Route · UCI Women's WorldTour\nÉpreuve : Gand-Wev
+ elgem (F) (classique)\nDiffusion : Eurosport/Max (payant)\nFiabilité : pr
+ obable\nHoraire : non publié\nRegarder : https://www.eurosport.fr/\nSourc
+ e : cyclingnews.com 06/06/2026
+CATEGORIES:Cyclisme
+URL:https://www.eurosport.fr/
+END:VEVENT
+BEGIN:VEVENT
+UID:evt-0159@sport-alertes
+DTSTAMP:20261129T115612Z
+DTSTART;VALUE=DATE:20270331
+DTEND;VALUE=DATE:20270401
+TRANSP:TRANSPARENT
+SUMMARY:🚴 À travers la Flandre (classique) (H) — Eurosport/Max 💳
+LOCATION:À travers la Flandre\, Belgique
+DESCRIPTION:Cyclisme · Route · UCI WorldTour\nÉpreuve : À travers la Fl
+ andre (classique)\nDiffusion : Eurosport/Max (payant)\nFiabilité : probab
+ le\nHoraire : non publié\nRegarder : https://www.eurosport.fr/\nSource : 
+ wikipedia 2027 UCI World Tour
+CATEGORIES:Cyclisme
+URL:https://www.eurosport.fr/
+END:VEVENT
+BEGIN:VEVENT
+UID:evt-0160@sport-alertes
+DTSTAMP:20261129T115612Z
+DTSTART;VALUE=DATE:20270331
+DTEND;VALUE=DATE:20270401
+TRANSP:TRANSPARENT
+SUMMARY:🚴 À travers la Flandre (F) (classique) — Eurosport/Max 💳
+LOCATION:À travers la Flandre (F)\, Belgique
+DESCRIPTION:Cyclisme · Route · UCI Women's WorldTour\nÉpreuve : À trave
+ rs la Flandre (F) (classique)\nDiffusion : Eurosport/Max (payant)\nFiabili
+ té : probable\nHoraire : non publié\nRegarder : https://www.eurosport.fr
+ /\nSource : cyclingnews.com 06/06/2026
+CATEGORIES:Cyclisme
+URL:https://www.eurosport.fr/
+END:VEVENT
+BEGIN:VEVENT
+UID:evt-0161@sport-alertes
+DTSTAMP:20261129T115612Z
+DTSTART;VALUE=DATE:20270401
+DTEND;VALUE=DATE:20270405
+TRANSP:TRANSPARENT
+SUMMARY:⛰️ Istria by UTMB · Istrie — UTMB Live (live.utmb.world) + Y
+ ouTube UTMB 🆓
+LOCATION:Istrie\, Croatie
+DESCRIPTION:Trail · Trail / ultra · UTMB World Series\nÉpreuve : Istria 
+ by UTMB\nDiffusion : UTMB Live (live.utmb.world) + YouTube UTMB (gratuit (
+ streaming))\nFiabilité : probable\nHoraire : non publié\nRegarder : http
+ s://live.utmb.world\nSource : utmb.world\, wser.org\, hardrock100.com\, gr
+ andraid-reunion.com\, festivaldestempliers.com
+CATEGORIES:Trail
+URL:https://live.utmb.world
+END:VEVENT
+BEGIN:VEVENT
+UID:evt-0162@sport-alertes
+DTSTAMP:20261129T115612Z
+DTSTART;VALUE=DATE:20270404
+DTEND;VALUE=DATE:20270405
+TRANSP:TRANSPARENT
+SUMMARY:🚴 Tour des Flandres (monument) (H) — Eurosport/Max 💳
+LOCATION:Tour des Flandres\, Belgique
+DESCRIPTION:Cyclisme · Route · UCI WorldTour\nÉpreuve : Tour des Flandre
+ s (monument)\nDiffusion : Eurosport/Max (payant)\nFiabilité : probable\nH
+ oraire : non publié\nRegarder : https://www.eurosport.fr/\nSource : wikip
+ edia 2027 UCI World Tour
+CATEGORIES:Cyclisme
+URL:https://www.eurosport.fr/
+END:VEVENT
+BEGIN:VEVENT
+UID:evt-0163@sport-alertes
+DTSTAMP:20261129T115612Z
+DTSTART;VALUE=DATE:20270404
+DTEND;VALUE=DATE:20270405
+TRANSP:TRANSPARENT
+SUMMARY:🚴 Tour des Flandres (F) (classique) — Eurosport/Max 💳
+LOCATION:Tour des Flandres (F)\, Belgique
+DESCRIPTION:Cyclisme · Route · UCI Women's WorldTour\nÉpreuve : Tour des
+  Flandres (F) (classique)\nDiffusion : Eurosport/Max (payant)\nFiabilité 
+ : probable\nHoraire : non publié\nRegarder : https://www.eurosport.fr/\nS
+ ource : cyclingnews.com 06/06/2026
+CATEGORIES:Cyclisme
+URL:https://www.eurosport.fr/
+END:VEVENT
+BEGIN:VEVENT
+UID:evt-0164@sport-alertes
+DTSTAMP:20261129T115612Z
+DTSTART;VALUE=DATE:20270405
+DTEND;VALUE=DATE:20270411
+TRANSP:TRANSPARENT
+SUMMARY:🚴 Tour du Pays basque (course par étapes) (H) — Eurosport/Max
+  💳
+LOCATION:Tour du Pays basque\, Espagne
+DESCRIPTION:Cyclisme · Route · UCI WorldTour\nÉpreuve : Tour du Pays bas
+ que (course par étapes)\nDiffusion : Eurosport/Max (payant)\nFiabilité :
+  probable\nHoraire : non publié\nRegarder : https://www.eurosport.fr/\nSo
+ urce : wikipedia 2027 UCI World Tour
+CATEGORIES:Cyclisme
+URL:https://www.eurosport.fr/
+END:VEVENT
+BEGIN:VEVENT
+UID:evt-0165@sport-alertes
+DTSTAMP:20261129T115612Z
+DTSTART;VALUE=DATE:20270411
+DTEND;VALUE=DATE:20270412
+TRANSP:TRANSPARENT
+SUMMARY:🚴 Paris–Roubaix (monument) (H) — France TV + Eurosport/Max 
+ 🆓
+LOCATION:Paris–Roubaix\, France
+DESCRIPTION:Cyclisme · Route · UCI WorldTour\nÉpreuve : Paris–Roubaix 
+ (monument)\nDiffusion : France TV + Eurosport/Max (gratuit)\nFiabilité : 
+ probable (accord France TV–ASO 2026-2030)\nHoraire : non publié\nRegard
+ er : https://www.france.tv/sport/\nSource : wikipedia 2027 UCI World Tour
+CATEGORIES:Cyclisme
+URL:https://www.france.tv/sport/
+END:VEVENT
+BEGIN:VEVENT
+UID:evt-0166@sport-alertes
+DTSTAMP:20261129T115612Z
+DTSTART;VALUE=DATE:20270411
+DTEND;VALUE=DATE:20270412
+TRANSP:TRANSPARENT
+SUMMARY:🚴 Paris-Roubaix Femmes (classique) (F) — France TV + Eurosport
+ /Max 🆓
+LOCATION:Paris-Roubaix Femmes\, France
+DESCRIPTION:Cyclisme · Route · UCI Women's WorldTour\nÉpreuve : Paris-Ro
+ ubaix Femmes (classique)\nDiffusion : France TV + Eurosport/Max (gratuit)\
+ nFiabilité : probable\nHoraire : non publié\nRegarder : https://www.fran
+ ce.tv/sport/\nSource : cyclingnews.com 06/06/2026
+CATEGORIES:Cyclisme
+URL:https://www.france.tv/sport/
+END:VEVENT
+BEGIN:VEVENT
+UID:evt-0167@sport-alertes
+DTSTAMP:20261129T115612Z
+DTSTART;VALUE=DATE:20270418
+DTEND;VALUE=DATE:20270419
+TRANSP:TRANSPARENT
+SUMMARY:🚴 Amstel Gold Race (classique) (H) — Eurosport/Max 💳
+LOCATION:Amstel Gold Race\, Pays-Bas
+DESCRIPTION:Cyclisme · Route · UCI WorldTour\nÉpreuve : Amstel Gold Race
+  (classique)\nDiffusion : Eurosport/Max (payant)\nFiabilité : probable\nH
+ oraire : non publié\nRegarder : https://www.eurosport.fr/\nSource : wikip
+ edia 2027 UCI World Tour
+CATEGORIES:Cyclisme
+URL:https://www.eurosport.fr/
+END:VEVENT
+BEGIN:VEVENT
+UID:evt-0168@sport-alertes
+DTSTAMP:20261129T115612Z
+DTSTART;VALUE=DATE:20270418
+DTEND;VALUE=DATE:20270419
+TRANSP:TRANSPARENT
+SUMMARY:🚴 Amstel Gold Race (F) (classique) — Eurosport/Max 💳
+LOCATION:Amstel Gold Race (F)\, Pays-Bas
+DESCRIPTION:Cyclisme · Route · UCI Women's WorldTour\nÉpreuve : Amstel G
+ old Race (F) (classique)\nDiffusion : Eurosport/Max (payant)\nFiabilité :
+  probable\nHoraire : non publié\nRegarder : https://www.eurosport.fr/\nSo
+ urce : cyclingnews.com 06/06/2026
+CATEGORIES:Cyclisme
+URL:https://www.eurosport.fr/
+END:VEVENT
+BEGIN:VEVENT
+UID:evt-0169@sport-alertes
+DTSTAMP:20261129T115612Z
+DTSTART;VALUE=DATE:20270421
+DTEND;VALUE=DATE:20270422
+TRANSP:TRANSPARENT
+SUMMARY:🚴 La Flèche Wallonne (classique) (H) — France TV + Eurosport/
+ Max 🆓
+LOCATION:La Flèche Wallonne\, Belgique
+DESCRIPTION:Cyclisme · Route · UCI WorldTour\nÉpreuve : La Flèche Wallo
+ nne (classique)\nDiffusion : France TV + Eurosport/Max (gratuit)\nFiabilit
+ é : probable (accord France TV–ASO 2026-2030)\nHoraire : non publié\nR
+ egarder : https://www.france.tv/sport/\nSource : wikipedia 2027 UCI World 
+ Tour
+CATEGORIES:Cyclisme
+URL:https://www.france.tv/sport/
+END:VEVENT
+BEGIN:VEVENT
+UID:evt-0170@sport-alertes
+DTSTAMP:20261129T115612Z
+DTSTART;VALUE=DATE:20270421
+DTEND;VALUE=DATE:20270422
+TRANSP:TRANSPARENT
+SUMMARY:🚴 Flèche Wallonne Femmes (classique) (F) — France TV + Eurosp
+ ort/Max 🆓
+LOCATION:Flèche Wallonne Femmes\, Belgique
+DESCRIPTION:Cyclisme · Route · UCI Women's WorldTour\nÉpreuve : Flèche 
+ Wallonne Femmes (classique)\nDiffusion : France TV + Eurosport/Max (gratui
+ t)\nFiabilité : probable\nHoraire : non publié\nRegarder : https://www.f
+ rance.tv/sport/\nSource : cyclingnews.com 06/06/2026
+CATEGORIES:Cyclisme
+URL:https://www.france.tv/sport/
+END:VEVENT
+BEGIN:VEVENT
+UID:evt-0171@sport-alertes
+DTSTAMP:20261129T115612Z
+DTSTART;VALUE=DATE:20270422
+DTEND;VALUE=DATE:20270426
+TRANSP:TRANSPARENT
+SUMMARY:⛰️ Canyons Endurance Runs by UTMB · Auburn (Californie) — UT
+ MB Live (live.utmb.world) + YouTube UTMB 🆓
+LOCATION:Auburn (Californie)\, États-Unis
+DESCRIPTION:Trail · Trail / ultra · UTMB Major\nÉpreuve : Canyons Endura
+ nce Runs by UTMB\nDiffusion : UTMB Live (live.utmb.world) + YouTube UTMB (
+ gratuit (streaming))\nFiabilité : probable\nHoraire : non publié\nRegard
+ er : https://live.utmb.world\nSource : utmb.world\, wser.org\, hardrock100
+ .com\, grandraid-reunion.com\, festivaldestempliers.com
+CATEGORIES:Trail
+URL:https://live.utmb.world
+END:VEVENT
+BEGIN:VEVENT
+UID:evt-0172@sport-alertes
+DTSTAMP:20261129T115612Z
+DTSTART;VALUE=DATE:20270423
+DTEND;VALUE=DATE:20270426
+TRANSP:TRANSPARENT
+SUMMARY:⛰️ Ventoux by UTMB · Mont Ventoux — UTMB Live (live.utmb.wor
+ ld) + YouTube UTMB 🆓
+LOCATION:Mont Ventoux\, France
+DESCRIPTION:Trail · Trail / ultra · UTMB World Series\nÉpreuve : Ventoux
+  by UTMB\nDiffusion : UTMB Live (live.utmb.world) + YouTube UTMB (gratuit 
+ (streaming))\nFiabilité : probable\nHoraire : non publié\nRegarder : htt
+ ps://live.utmb.world\nSource : utmb.world\, wser.org\, hardrock100.com\, g
+ randraid-reunion.com\, festivaldestempliers.com
+CATEGORIES:Trail
+URL:https://live.utmb.world
+END:VEVENT
+BEGIN:VEVENT
+UID:evt-0173@sport-alertes
+DTSTAMP:20261129T115612Z
+DTSTART;VALUE=DATE:20270425
+DTEND;VALUE=DATE:20270426
+TRANSP:TRANSPARENT
+SUMMARY:🚴 Liège–Bastogne–Liège (monument) (H) — France TV + Euro
+ sport/Max 🆓
+LOCATION:Liège–Bastogne–Liège\, Belgique
+DESCRIPTION:Cyclisme · Route · UCI WorldTour\nÉpreuve : Liège–Bastogn
+ e–Liège (monument)\nDiffusion : France TV + Eurosport/Max (gratuit)\nFi
+ abilité : probable (accord France TV–ASO 2026-2030)\nHoraire : non publ
+ ié\nRegarder : https://www.france.tv/sport/\nSource : wikipedia 2027 UCI 
+ World Tour
+CATEGORIES:Cyclisme
+URL:https://www.france.tv/sport/
+END:VEVENT
+BEGIN:VEVENT
+UID:evt-0174@sport-alertes
+DTSTAMP:20261129T115612Z
+DTSTART;VALUE=DATE:20270425
+DTEND;VALUE=DATE:20270426
+TRANSP:TRANSPARENT
+SUMMARY:🚴 Liège-Bastogne-Liège Femmes (classique) (F) — France TV + 
+ Eurosport/Max 🆓
+LOCATION:Liège-Bastogne-Liège Femmes\, Belgique
+DESCRIPTION:Cyclisme · Route · UCI Women's WorldTour\nÉpreuve : Liège-B
+ astogne-Liège Femmes (classique)\nDiffusion : France TV + Eurosport/Max (
+ gratuit)\nFiabilité : probable\nHoraire : non publié\nRegarder : https:/
+ /www.france.tv/sport/\nSource : cyclingnews.com 06/06/2026
+CATEGORIES:Cyclisme
+URL:https://www.france.tv/sport/
+END:VEVENT
+BEGIN:VEVENT
+UID:evt-0175@sport-alertes
+DTSTAMP:20261129T115612Z
+DTSTART;VALUE=DATE:20270427
+DTEND;VALUE=DATE:20270503
+TRANSP:TRANSPARENT
+SUMMARY:🚴 Tour de Romandie (course par étapes) (H) — Eurosport/Max 
+ 💳
+LOCATION:Tour de Romandie\, Suisse
+DESCRIPTION:Cyclisme · Route · UCI WorldTour\nÉpreuve : Tour de Romandie
+  (course par étapes)\nDiffusion : Eurosport/Max (payant)\nFiabilité : pr
+ obable\nHoraire : non publié\nRegarder : https://www.eurosport.fr/\nSourc
+ e : wikipedia 2027 UCI World Tour
+CATEGORIES:Cyclisme
+URL:https://www.eurosport.fr/
+END:VEVENT
+BEGIN:VEVENT
+UID:evt-0176@sport-alertes
+DTSTAMP:20261129T115612Z
+DTSTART;VALUE=DATE:20270501
+DTEND;VALUE=DATE:20270502
+TRANSP:TRANSPARENT
+SUMMARY:🚴 Eschborn–Francfort (classique) (H) — Eurosport/Max 💳
+LOCATION:Eschborn–Francfort\, Allemagne
+DESCRIPTION:Cyclisme · Route · UCI WorldTour\nÉpreuve : Eschborn–Franc
+ fort (classique)\nDiffusion : Eurosport/Max (payant)\nFiabilité : probabl
+ e\nHoraire : non publié\nRegarder : https://www.eurosport.fr/\nSource : w
+ ikipedia 2027 UCI World Tour
+CATEGORIES:Cyclisme
+URL:https://www.eurosport.fr/
+END:VEVENT
+BEGIN:VEVENT
+UID:evt-0178@sport-alertes
+DTSTAMP:20261129T115612Z
+DTSTART;VALUE=DATE:20270507
+DTEND;VALUE=DATE:20270508
+TRANSP:TRANSPARENT
+SUMMARY:🏃 Meeting de Doha — La Chaîne L'Équipe + L'Équipe Live 🆓
+LOCATION:Doha\, Qatar
+DESCRIPTION:Athlétisme · Athlétisme · Diamond League\nÉpreuve : Meetin
+ g de Doha\nDiffusion : La Chaîne L'Équipe + L'Équipe Live (gratuit)\nFi
+ abilité : probable (droits L'Équipe jusqu'en 2028)\nHoraire : non publi
+ é\nRegarder : https://www.lequipe.fr/tv/\nSource : diamondleague.com/cale
+ ndar
+CATEGORIES:Athlétisme
+URL:https://www.lequipe.fr/tv/
+END:VEVENT
+BEGIN:VEVENT
+UID:evt-0179@sport-alertes
+DTSTAMP:20261129T115612Z
+DTSTART;VALUE=DATE:20270508
+DTEND;VALUE=DATE:20270531
+TRANSP:TRANSPARENT
+SUMMARY:🚴 Giro d'Italia (grand tour) (H) — Eurosport/Max 💳
+LOCATION:Giro d'Italia\, Italie
+DESCRIPTION:Cyclisme · Route · UCI WorldTour\nÉpreuve : Giro d'Italia (g
+ rand tour)\nDiffusion : Eurosport/Max (payant)\nFiabilité : probable\nHor
+ aire : non publié\nRegarder : https://www.eurosport.fr/\nSource : wikiped
+ ia 2027 UCI World Tour
+CATEGORIES:Cyclisme
+URL:https://www.eurosport.fr/
+END:VEVENT
+BEGIN:VEVENT
+UID:evt-0180@sport-alertes
+DTSTAMP:20261129T115612Z
+DTSTART;VALUE=DATE:20270513
+DTEND;VALUE=DATE:20270517
+TRANSP:TRANSPARENT
+SUMMARY:⛰️ Ultra-Trail Australia by UTMB · Blue Mountains — UTMB Liv
+ e (live.utmb.world) + YouTube UTMB 🆓
+LOCATION:Blue Mountains\, Australie
+DESCRIPTION:Trail · Trail / ultra · UTMB Major\nÉpreuve : Ultra-Trail Au
+ stralia by UTMB\nDiffusion : UTMB Live (live.utmb.world) + YouTube UTMB (g
+ ratuit (streaming))\nFiabilité : probable\nHoraire : non publié\nRegarde
+ r : https://live.utmb.world\nSource : utmb.world\, wser.org\, hardrock100.
+ com\, grandraid-reunion.com\, festivaldestempliers.com
+CATEGORIES:Trail
+URL:https://live.utmb.world
+END:VEVENT
+BEGIN:VEVENT
+UID:evt-0181@sport-alertes
+DTSTAMP:20261129T115612Z
+DTSTART;VALUE=DATE:20270514
+DTEND;VALUE=DATE:20270517
+TRANSP:TRANSPARENT
+SUMMARY:🚴 Itzulia Women (course par étapes) (F) — Eurosport/Max 💳
+LOCATION:Itzulia Women\, Espagne
+DESCRIPTION:Cyclisme · Route · UCI Women's WorldTour\nÉpreuve : Itzulia 
+ Women (course par étapes)\nDiffusion : Eurosport/Max (payant)\nFiabilité
+  : probable\nHoraire : non publié\nRegarder : https://www.eurosport.fr/\n
+ Source : cyclingnews.com 06/06/2026
+CATEGORIES:Cyclisme
+URL:https://www.eurosport.fr/
+END:VEVENT
+BEGIN:VEVENT
+UID:evt-0182@sport-alertes
+DTSTAMP:20261129T115612Z
+DTSTART;VALUE=DATE:20270515
+DTEND;VALUE=DATE:20270516
+TRANSP:TRANSPARENT
+SUMMARY:🏃 Meeting de Shanghai/Keqiao — La Chaîne L'Équipe + L'Équip
+ e Live 🆓
+LOCATION:Shanghai/Keqiao\, Chine
+DESCRIPTION:Athlétisme · Athlétisme · Diamond League\nÉpreuve : Meetin
+ g de Shanghai/Keqiao\nDiffusion : La Chaîne L'Équipe + L'Équipe Live (g
+ ratuit)\nFiabilité : probable (droits L'Équipe jusqu'en 2028)\nHoraire :
+  non publié\nRegarder : https://www.lequipe.fr/tv/\nSource : diamondleagu
+ e.com/calendar
+CATEGORIES:Athlétisme
+URL:https://www.lequipe.fr/tv/
+END:VEVENT
+BEGIN:VEVENT
+UID:evt-0183@sport-alertes
+DTSTAMP:20261129T115612Z
+DTSTART;VALUE=DATE:20270520
+DTEND;VALUE=DATE:20270524
+TRANSP:TRANSPARENT
+SUMMARY:🚴 Vuelta a Burgos Féminas (course par étapes) (F) — Eurospor
+ t/Max 💳
+LOCATION:Vuelta a Burgos Féminas\, Espagne
+DESCRIPTION:Cyclisme · Route · UCI Women's WorldTour\nÉpreuve : Vuelta a
+  Burgos Féminas (course par étapes)\nDiffusion : Eurosport/Max (payant)\
+ nFiabilité : probable\nHoraire : non publié\nRegarder : https://www.euro
+ sport.fr/\nSource : cyclingnews.com 06/06/2026
+CATEGORIES:Cyclisme
+URL:https://www.eurosport.fr/
+END:VEVENT
+BEGIN:VEVENT
+UID:evt-0184@sport-alertes
+DTSTAMP:20261129T115612Z
+DTSTART;VALUE=DATE:20270521
+DTEND;VALUE=DATE:20270524
+TRANSP:TRANSPARENT
+SUMMARY:🚵 Coupe du monde XC · Nové Město na Moravě — Max/Eurosport
+  (juniors DH sur YouTube) 💳
+LOCATION:Nové Město na Moravě\, Tchéquie
+DESCRIPTION:Cyclisme · VTT · UCI MTB World Series\nÉpreuve : Coupe du mo
+ nde XC\nDiffusion : Max/Eurosport (juniors DH sur YouTube) (payant)\nFiabi
+ lité : probable\nHoraire : non publié\nRegarder : https://www.eurosport.
+ fr/\nSource : ucimtbworldseries.com calendrier 2027
+CATEGORIES:Cyclisme
+URL:https://www.eurosport.fr/
+END:VEVENT
+BEGIN:VEVENT
+UID:evt-0185@sport-alertes
+DTSTAMP:20261129T115612Z
+DTSTART;VALUE=DATE:20270522
+DTEND;VALUE=DATE:20270523
+TRANSP:TRANSPARENT
+SUMMARY:🏃 Meeting de Xiamen — La Chaîne L'Équipe + L'Équipe Live 
+ 🆓
+LOCATION:Xiamen\, Chine
+DESCRIPTION:Athlétisme · Athlétisme · Diamond League\nÉpreuve : Meetin
+ g de Xiamen\nDiffusion : La Chaîne L'Équipe + L'Équipe Live (gratuit)\n
+ Fiabilité : probable (droits L'Équipe jusqu'en 2028)\nHoraire : non publ
+ ié\nRegarder : https://www.lequipe.fr/tv/\nSource : diamondleague.com/cal
+ endar
+CATEGORIES:Athlétisme
+URL:https://www.lequipe.fr/tv/
+END:VEVENT
+BEGIN:VEVENT
+UID:evt-0186@sport-alertes
+DTSTAMP:20261129T115612Z
+DTSTART;VALUE=DATE:20270527
+DTEND;VALUE=DATE:20270528
+TRANSP:TRANSPARENT
+SUMMARY:🏃 Meeting de Rome — La Chaîne L'Équipe + L'Équipe Live 🆓
+LOCATION:Rome\, Italie
+DESCRIPTION:Athlétisme · Athlétisme · Diamond League\nÉpreuve : Meetin
+ g de Rome\nDiffusion : La Chaîne L'Équipe + L'Équipe Live (gratuit)\nFi
+ abilité : probable (droits L'Équipe jusqu'en 2028)\nHoraire : non publi
+ é\nRegarder : https://www.lequipe.fr/tv/\nSource : diamondleague.com/cale
+ ndar
+CATEGORIES:Athlétisme
+URL:https://www.lequipe.fr/tv/
+END:VEVENT
+BEGIN:VEVENT
+UID:evt-0187@sport-alertes
+DTSTAMP:20261129T115612Z
+DTSTART;VALUE=DATE:20270529
+DTEND;VALUE=DATE:20270607
+TRANSP:TRANSPARENT
+SUMMARY:🚴 Giro d'Italia Women (grand tour) (F) — Eurosport/Max 💳
+LOCATION:Giro d'Italia Women\, Italie
+DESCRIPTION:Cyclisme · Route · UCI Women's WorldTour\nÉpreuve : Giro d'I
+ talia Women (grand tour)\nDiffusion : Eurosport/Max (payant)\nFiabilité :
+  probable\nHoraire : non publié\nRegarder : https://www.eurosport.fr/\nSo
+ urce : cyclingnews.com 06/06/2026
+CATEGORIES:Cyclisme
+URL:https://www.eurosport.fr/
+END:VEVENT
+BEGIN:VEVENT
+UID:evt-0188@sport-alertes
+DTSTAMP:20261129T115612Z
+DTSTART;VALUE=DATE:20270529
+DTEND;VALUE=DATE:20270531
+TRANSP:TRANSPARENT
+SUMMARY:🚵 Coupe du monde DH · Loudenvielle-Peyragudes — Max/Eurosport
+  (juniors DH sur YouTube) 💳
+LOCATION:Loudenvielle-Peyragudes\, France
+DESCRIPTION:Cyclisme · VTT · UCI MTB World Series\nÉpreuve : Coupe du mo
+ nde DH\nDiffusion : Max/Eurosport (juniors DH sur YouTube) (payant)\nFiabi
+ lité : probable\nHoraire : non publié\nRegarder : https://www.eurosport.
+ fr/\nSource : ucimtbworldseries.com calendrier 2027
+CATEGORIES:Cyclisme
+URL:https://www.eurosport.fr/
+END:VEVENT
+BEGIN:VEVENT
+UID:evt-0189@sport-alertes
+DTSTAMP:20261129T115612Z
+DTSTART;VALUE=DATE:20270530
+DTEND;VALUE=DATE:20270531
+TRANSP:TRANSPARENT
+SUMMARY:🏃 Meeting de Rabat — La Chaîne L'Équipe + L'Équipe Live 
+ 🆓
+LOCATION:Rabat\, Maroc
+DESCRIPTION:Athlétisme · Athlétisme · Diamond League\nÉpreuve : Meetin
+ g de Rabat\nDiffusion : La Chaîne L'Équipe + L'Équipe Live (gratuit)\nF
+ iabilité : probable (droits L'Équipe jusqu'en 2028)\nHoraire : non publi
+ é\nRegarder : https://www.lequipe.fr/tv/\nSource : diamondleague.com/cale
+ ndar
+CATEGORIES:Athlétisme
+URL:https://www.lequipe.fr/tv/
+END:VEVENT
+BEGIN:VEVENT
+UID:evt-0190@sport-alertes
+DTSTAMP:20261129T115612Z
+DTSTART;VALUE=DATE:20270603
+DTEND;VALUE=DATE:20270604
+TRANSP:TRANSPARENT
+SUMMARY:🏃 Meeting de Oslo — La Chaîne L'Équipe + L'Équipe Live 🆓
+LOCATION:Oslo\, Norvège
+DESCRIPTION:Athlétisme · Athlétisme · Diamond League\nÉpreuve : Meetin
+ g de Oslo\nDiffusion : La Chaîne L'Équipe + L'Équipe Live (gratuit)\nFi
+ abilité : probable (droits L'Équipe jusqu'en 2028)\nHoraire : non publi
+ é\nRegarder : https://www.lequipe.fr/tv/\nSource : diamondleague.com/cale
+ ndar
+CATEGORIES:Athlétisme
+URL:https://www.lequipe.fr/tv/
+END:VEVENT
+BEGIN:VEVENT
+UID:evt-0191@sport-alertes
+DTSTAMP:20261129T115612Z
+DTSTART;VALUE=DATE:20270606
+DTEND;VALUE=DATE:20270607
+TRANSP:TRANSPARENT
+SUMMARY:🏃 Meeting de Stockholm — La Chaîne L'Équipe + L'Équipe Live
+  🆓
+LOCATION:Stockholm\, Suède
+DESCRIPTION:Athlétisme · Athlétisme · Diamond League\nÉpreuve : Meetin
+ g de Stockholm\nDiffusion : La Chaîne L'Équipe + L'Équipe Live (gratuit
+ )\nFiabilité : probable (droits L'Équipe jusqu'en 2028)\nHoraire : non p
+ ublié\nRegarder : https://www.lequipe.fr/tv/\nSource : diamondleague.com/
+ calendar
+CATEGORIES:Athlétisme
+URL:https://www.lequipe.fr/tv/
+END:VEVENT
+BEGIN:VEVENT
+UID:evt-0192@sport-alertes
+DTSTAMP:20261129T115612Z
+DTSTART;VALUE=DATE:20270606
+DTEND;VALUE=DATE:20270614
+TRANSP:TRANSPARENT
+SUMMARY:🚴 Tour Auvergne-Rhône-Alpes (course par étapes) (H) — France
+  TV + Eurosport/Max 🆓
+LOCATION:Tour Auvergne-Rhône-Alpes\, France
+DESCRIPTION:Cyclisme · Route · UCI WorldTour\nÉpreuve : Tour Auvergne-Rh
+ ône-Alpes (course par étapes)\nDiffusion : France TV + Eurosport/Max (gr
+ atuit)\nFiabilité : probable (accord France TV–ASO 2026-2030)\nHoraire 
+ : non publié\nRegarder : https://www.france.tv/sport/\nSource : wikipedia
+  2027 UCI World Tour
+CATEGORIES:Cyclisme
+URL:https://www.france.tv/sport/
+END:VEVENT
+BEGIN:VEVENT
+UID:evt-0193@sport-alertes
+DTSTAMP:20261129T115612Z
+DTSTART;VALUE=DATE:20270611
+DTEND;VALUE=DATE:20270614
+TRANSP:TRANSPARENT
+SUMMARY:🚵 Coupe du monde XC + DH · Saalfelden Leogang — Max/Eurosport
+  (juniors DH sur YouTube) 💳
+LOCATION:Saalfelden Leogang\, Autriche
+DESCRIPTION:Cyclisme · VTT · UCI MTB World Series\nÉpreuve : Coupe du mo
+ nde XC + DH\nDiffusion : Max/Eurosport (juniors DH sur YouTube) (payant)\n
+ Fiabilité : probable\nHoraire : non publié\nRegarder : https://www.euros
+ port.fr/\nSource : ucimtbworldseries.com calendrier 2027
+CATEGORIES:Cyclisme
+URL:https://www.eurosport.fr/
+END:VEVENT
+BEGIN:VEVENT
+UID:evt-0194@sport-alertes
+DTSTAMP:20261129T115612Z
+DTSTART;VALUE=DATE:20270612
+DTEND;VALUE=DATE:20270613
+TRANSP:TRANSPARENT
+SUMMARY:🚴 Copenhagen Sprint (F) (classique) — Eurosport/Max 💳
+LOCATION:Copenhagen Sprint (F)\, Danemark
+DESCRIPTION:Cyclisme · Route · UCI Women's WorldTour\nÉpreuve : Copenhag
+ en Sprint (F) (classique)\nDiffusion : Eurosport/Max (payant)\nFiabilité 
+ : probable\nHoraire : non publié\nRegarder : https://www.eurosport.fr/\nS
+ ource : cyclingnews.com 06/06/2026
+CATEGORIES:Cyclisme
+URL:https://www.eurosport.fr/
+END:VEVENT
+BEGIN:VEVENT
+UID:evt-0195@sport-alertes
+DTSTAMP:20261129T115612Z
+DTSTART;VALUE=DATE:20270613
+DTEND;VALUE=DATE:20270614
+TRANSP:TRANSPARENT
+SUMMARY:🚴 Copenhagen Sprint (classique) (H) — Eurosport/Max 💳
+LOCATION:Copenhagen Sprint\, Danemark
+DESCRIPTION:Cyclisme · Route · UCI WorldTour\nÉpreuve : Copenhagen Sprin
+ t (classique)\nDiffusion : Eurosport/Max (payant)\nFiabilité : probable\n
+ Horaire : non publié\nRegarder : https://www.eurosport.fr/\nSource : wiki
+ pedia 2027 UCI World Tour
+CATEGORIES:Cyclisme
+URL:https://www.eurosport.fr/
+END:VEVENT
+BEGIN:VEVENT
+UID:evt-0196@sport-alertes
+DTSTAMP:20261129T115612Z
+DTSTART;VALUE=DATE:20270616
+DTEND;VALUE=DATE:20270621
+TRANSP:TRANSPARENT
+SUMMARY:🚴 Tour de Suisse (course par étapes) (H) — Eurosport/Max 💳
+LOCATION:Tour de Suisse\, Suisse
+DESCRIPTION:Cyclisme · Route · UCI WorldTour\nÉpreuve : Tour de Suisse (
+ course par étapes)\nDiffusion : Eurosport/Max (payant)\nFiabilité : prob
+ able\nHoraire : non publié\nRegarder : https://www.eurosport.fr/\nSource 
+ : wikipedia 2027 UCI World Tour
+CATEGORIES:Cyclisme
+URL:https://www.eurosport.fr/
+END:VEVENT
+BEGIN:VEVENT
+UID:evt-0197@sport-alertes
+DTSTAMP:20261129T115612Z
+DTSTART;VALUE=DATE:20270616
+DTEND;VALUE=DATE:20270621
+TRANSP:TRANSPARENT
+SUMMARY:🚴 Tour de Suisse Women (course par étapes) (F) — Eurosport/Ma
+ x 💳
+LOCATION:Tour de Suisse Women\, Suisse
+DESCRIPTION:Cyclisme · Route · UCI Women's WorldTour\nÉpreuve : Tour de 
+ Suisse Women (course par étapes)\nDiffusion : Eurosport/Max (payant)\nFia
+ bilité : probable\nHoraire : non publié\nRegarder : https://www.eurospor
+ t.fr/\nSource : cyclingnews.com 06/06/2026
+CATEGORIES:Cyclisme
+URL:https://www.eurosport.fr/
+END:VEVENT
+BEGIN:VEVENT
+UID:evt-0198@sport-alertes
+DTSTAMP:20261129T115612Z
+DTSTART;VALUE=DATE:20270618
+DTEND;VALUE=DATE:20270621
+TRANSP:TRANSPARENT
+SUMMARY:🚵 Coupe du monde XC + DH · Les Gets — Max/Eurosport (juniors 
+ DH sur YouTube) 💳
+LOCATION:Les Gets\, France
+DESCRIPTION:Cyclisme · VTT · UCI MTB World Series\nÉpreuve : Coupe du mo
+ nde XC + DH\nDiffusion : Max/Eurosport (juniors DH sur YouTube) (payant)\n
+ Fiabilité : probable\nHoraire : non publié\nRegarder : https://www.euros
+ port.fr/\nSource : ucimtbworldseries.com calendrier 2027
+CATEGORIES:Cyclisme
+URL:https://www.eurosport.fr/
+END:VEVENT
+BEGIN:VEVENT
+UID:evt-0199@sport-alertes
+DTSTAMP:20261129T115612Z
+DTSTART;VALUE=DATE:20270623
+DTEND;VALUE=DATE:20270628
+TRANSP:TRANSPARENT
+SUMMARY:⛰️ Lavaredo Ultra Trail by UTMB · Cortina d'Ampezzo — UTMB L
+ ive (live.utmb.world) + YouTube UTMB 🆓
+LOCATION:Cortina d'Ampezzo\, Italie
+DESCRIPTION:Trail · Trail / ultra · UTMB World Series\nÉpreuve : Lavared
+ o Ultra Trail by UTMB\nDiffusion : UTMB Live (live.utmb.world) + YouTube U
+ TMB (gratuit (streaming))\nFiabilité : probable\nHoraire : non publié\nR
+ egarder : https://live.utmb.world\nSource : utmb.world\, wser.org\, hardro
+ ck100.com\, grandraid-reunion.com\, festivaldestempliers.com
+CATEGORIES:Trail
+URL:https://live.utmb.world
+END:VEVENT
+BEGIN:VEVENT
+UID:evt-0200@sport-alertes
+DTSTAMP:20261129T115612Z
+DTSTART;VALUE=DATE:20270625
+DTEND;VALUE=DATE:20270626
+TRANSP:TRANSPARENT
+SUMMARY:🏃 Meeting de Paris — La Chaîne L'Équipe + L'Équipe Live 
+ 🆓
+LOCATION:Paris\, France
+DESCRIPTION:Athlétisme · Athlétisme · Diamond League\nÉpreuve : Meetin
+ g de Paris\nDiffusion : La Chaîne L'Équipe + L'Équipe Live (gratuit)\nF
+ iabilité : probable (droits L'Équipe jusqu'en 2028)\nHoraire : non publi
+ é\nRegarder : https://www.lequipe.fr/tv/\nSource : diamondleague.com/cale
+ ndar
+CATEGORIES:Athlétisme
+URL:https://www.lequipe.fr/tv/
+END:VEVENT
+BEGIN:VEVENT
+UID:evt-0201@sport-alertes
+DTSTAMP:20261129T115612Z
+DTSTART;VALUE=DATE:20270626
+DTEND;VALUE=DATE:20270628
+TRANSP:TRANSPARENT
+SUMMARY:⛰️ Western States 100 · Olympic Valley → Auburn — Webcast 
+ WSER (wser.org) + YouTube 🆓
+LOCATION:Olympic Valley → Auburn\, États-Unis
+DESCRIPTION:Trail · Trail / ultra · Indépendant\nÉpreuve : Western Stat
+ es 100\nDiffusion : Webcast WSER (wser.org) + YouTube (gratuit (streaming)
+ )\nFiabilité : probable\nHoraire : non publié\nRegarder : https://www.ws
+ er.org/webcast/\nSource : utmb.world\, wser.org\, hardrock100.com\, grandr
+ aid-reunion.com\, festivaldestempliers.com
+CATEGORIES:Trail
+URL:https://www.wser.org/webcast/
+END:VEVENT
+BEGIN:VEVENT
+UID:evt-0202@sport-alertes
+DTSTAMP:20261129T115612Z
+DTSTART;VALUE=DATE:20270702
+DTEND;VALUE=DATE:20270726
+TRANSP:TRANSPARENT
+SUMMARY:🚴 Tour de France (grand tour) (H) — France TV + Eurosport/Max 
+ 🆓
+LOCATION:Tour de France\, France
+DESCRIPTION:Cyclisme · Route · UCI WorldTour\nÉpreuve : Tour de France (
+ grand tour)\nDiffusion : France TV + Eurosport/Max (gratuit)\nFiabilité :
+  probable (accord France TV–ASO 2026-2030)\nHoraire : non publié\nRegar
+ der : https://www.france.tv/sport/\nSource : wikipedia 2027 UCI World Tour
+CATEGORIES:Cyclisme
+URL:https://www.france.tv/sport/
+END:VEVENT
+BEGIN:VEVENT
+UID:evt-0203@sport-alertes
+DTSTAMP:20261129T115612Z
+DTSTART;VALUE=DATE:20270702
+DTEND;VALUE=DATE:20270705
+TRANSP:TRANSPARENT
+SUMMARY:🚵 Coupe du monde XC + DH · La Thuile — Max/Eurosport (juniors
+  DH sur YouTube) 💳
+LOCATION:La Thuile\, Italie
+DESCRIPTION:Cyclisme · VTT · UCI MTB World Series\nÉpreuve : Coupe du mo
+ nde XC + DH\nDiffusion : Max/Eurosport (juniors DH sur YouTube) (payant)\n
+ Fiabilité : probable\nHoraire : non publié\nRegarder : https://www.euros
+ port.fr/\nSource : ucimtbworldseries.com calendrier 2027
+CATEGORIES:Cyclisme
+URL:https://www.eurosport.fr/
+END:VEVENT
+BEGIN:VEVENT
+UID:evt-0204@sport-alertes
+DTSTAMP:20261129T115612Z
+DTSTART;VALUE=DATE:20270703
+DTEND;VALUE=DATE:20270704
+TRANSP:TRANSPARENT
+SUMMARY:🏃 Meeting de Eugene — La Chaîne L'Équipe + L'Équipe Live 
+ 🆓
+LOCATION:Eugene\, États-Unis
+DESCRIPTION:Athlétisme · Athlétisme · Diamond League\nÉpreuve : Meetin
+ g de Eugene\nDiffusion : La Chaîne L'Équipe + L'Équipe Live (gratuit)\n
+ Fiabilité : probable (droits L'Équipe jusqu'en 2028)\nHoraire : non publ
+ ié\nRegarder : https://www.lequipe.fr/tv/\nSource : diamondleague.com/cal
+ endar
+CATEGORIES:Athlétisme
+URL:https://www.lequipe.fr/tv/
+END:VEVENT
+BEGIN:VEVENT
+UID:evt-0205@sport-alertes
+DTSTAMP:20261129T115612Z
+DTSTART;VALUE=DATE:20270707
+DTEND;VALUE=DATE:20270712
+TRANSP:TRANSPARENT
+SUMMARY:⛰️ Val d'Aran by UTMB · Vielha — UTMB Live (live.utmb.world)
+  + YouTube UTMB 🆓
+LOCATION:Vielha\, Espagne
+DESCRIPTION:Trail · Trail / ultra · UTMB Major\nÉpreuve : Val d'Aran by 
+ UTMB\nDiffusion : UTMB Live (live.utmb.world) + YouTube UTMB (gratuit (str
+ eaming))\nFiabilité : probable\nHoraire : non publié\nRegarder : https:/
+ /live.utmb.world\nSource : utmb.world\, wser.org\, hardrock100.com\, grand
+ raid-reunion.com\, festivaldestempliers.com
+CATEGORIES:Trail
+URL:https://live.utmb.world
+END:VEVENT
+BEGIN:VEVENT
+UID:evt-0206@sport-alertes
+DTSTAMP:20261129T115612Z
+DTSTART;VALUE=DATE:20270709
+DTEND;VALUE=DATE:20270710
+TRANSP:TRANSPARENT
+SUMMARY:🏃 Meeting de Monaco — La Chaîne L'Équipe + L'Équipe Live 
+ 🆓
+LOCATION:Monaco\, Monaco
+DESCRIPTION:Athlétisme · Athlétisme · Diamond League\nÉpreuve : Meetin
+ g de Monaco\nDiffusion : La Chaîne L'Équipe + L'Équipe Live (gratuit)\n
+ Fiabilité : probable (droits L'Équipe jusqu'en 2028)\nHoraire : non publ
+ ié\nRegarder : https://www.lequipe.fr/tv/\nSource : diamondleague.com/cal
+ endar
+CATEGORIES:Athlétisme
+URL:https://www.lequipe.fr/tv/
+END:VEVENT
+BEGIN:VEVENT
+UID:evt-0207@sport-alertes
+DTSTAMP:20261129T115612Z
+DTSTART;VALUE=DATE:20270709
+DTEND;VALUE=DATE:20270712
+TRANSP:TRANSPARENT
+SUMMARY:🚵 Coupe du monde XC + DH · Pal Arinsal — Max/Eurosport (junio
+ rs DH sur YouTube) 💳
+LOCATION:Pal Arinsal\, Andorre
+DESCRIPTION:Cyclisme · VTT · UCI MTB World Series\nÉpreuve : Coupe du mo
+ nde XC + DH\nDiffusion : Max/Eurosport (juniors DH sur YouTube) (payant)\n
+ Fiabilité : probable\nHoraire : non publié\nRegarder : https://www.euros
+ port.fr/\nSource : ucimtbworldseries.com calendrier 2027
+CATEGORIES:Cyclisme
+URL:https://www.eurosport.fr/
+END:VEVENT
+BEGIN:VEVENT
+UID:evt-0208@sport-alertes
+DTSTAMP:20261129T115612Z
+DTSTART;VALUE=DATE:20270709
+DTEND;VALUE=DATE:20270711
+TRANSP:TRANSPARENT
+SUMMARY:⛰️ Hardrock 100 · Silverton (Colorado) — Suivi live (hardroc
+ k100.com) 🆓
+LOCATION:Silverton (Colorado)\, États-Unis
+DESCRIPTION:Trail · Trail / ultra · Indépendant\nÉpreuve : Hardrock 100
+ \nDiffusion : Suivi live (hardrock100.com) (gratuit (streaming))\nFiabilit
+ é : à confirmer\nHoraire : non publié\nSource : utmb.world\, wser.org\,
+  hardrock100.com\, grandraid-reunion.com\, festivaldestempliers.com
+CATEGORIES:Trail
+END:VEVENT
+BEGIN:VEVENT
+UID:evt-0209@sport-alertes
+DTSTAMP:20261129T115612Z
+DTSTART;VALUE=DATE:20270713
+DTEND;VALUE=DATE:20270714
+TRANSP:TRANSPARENT
+SUMMARY:🏃 Meeting de Lausanne — La Chaîne L'Équipe + L'Équipe Live 
+ 🆓
+LOCATION:Lausanne\, Suisse
+DESCRIPTION:Athlétisme · Athlétisme · Diamond League\nÉpreuve : Meetin
+ g de Lausanne\nDiffusion : La Chaîne L'Équipe + L'Équipe Live (gratuit)
+ \nFiabilité : probable (droits L'Équipe jusqu'en 2028)\nHoraire : non pu
+ blié\nRegarder : https://www.lequipe.fr/tv/\nSource : diamondleague.com/c
+ alendar
+CATEGORIES:Athlétisme
+URL:https://www.lequipe.fr/tv/
+END:VEVENT
+BEGIN:VEVENT
+UID:evt-0210@sport-alertes
+DTSTAMP:20261129T115612Z
+DTSTART;VALUE=DATE:20270714
+DTEND;VALUE=DATE:20270719
+TRANSP:TRANSPARENT
+SUMMARY:⛰️ Eiger Ultra Trail by UTMB · Grindelwald — UTMB Live (live
+ .utmb.world) + YouTube UTMB 🆓
+LOCATION:Grindelwald\, Suisse
+DESCRIPTION:Trail · Trail / ultra · UTMB World Series\nÉpreuve : Eiger U
+ ltra Trail by UTMB\nDiffusion : UTMB Live (live.utmb.world) + YouTube UTMB
+  (gratuit (streaming))\nFiabilité : probable\nHoraire : non publié\nRega
+ rder : https://live.utmb.world\nSource : utmb.world\, wser.org\, hardrock1
+ 00.com\, grandraid-reunion.com\, festivaldestempliers.com
+CATEGORIES:Trail
+URL:https://live.utmb.world
+END:VEVENT
+BEGIN:VEVENT
+UID:evt-0211@sport-alertes
+DTSTAMP:20261129T115612Z
+DTSTART;VALUE=DATE:20270717
+DTEND;VALUE=DATE:20270718
+TRANSP:TRANSPARENT
+SUMMARY:🏃 Meeting de Londres — La Chaîne L'Équipe + L'Équipe Live 
+ 🆓
+LOCATION:Londres\, Royaume-Uni
+DESCRIPTION:Athlétisme · Athlétisme · Diamond League\nÉpreuve : Meetin
+ g de Londres\nDiffusion : La Chaîne L'Équipe + L'Équipe Live (gratuit)\
+ nFiabilité : probable (droits L'Équipe jusqu'en 2028)\nHoraire : non pub
+ lié\nRegarder : https://www.lequipe.fr/tv/\nSource : diamondleague.com/ca
+ lendar
+CATEGORIES:Athlétisme
+URL:https://www.lequipe.fr/tv/
+END:VEVENT
+BEGIN:VEVENT
+UID:evt-0212@sport-alertes
+DTSTAMP:20261129T115612Z
+DTSTART;VALUE=DATE:20270730
+DTEND;VALUE=DATE:20270808
+TRANSP:TRANSPARENT
+SUMMARY:🚴 Tour de France Femmes (grand tour) (F) — France TV + Eurospo
+ rt/Max 🆓
+LOCATION:Tour de France Femmes\, France
+DESCRIPTION:Cyclisme · Route · UCI Women's WorldTour\nÉpreuve : Tour de 
+ France Femmes (grand tour)\nDiffusion : France TV + Eurosport/Max (gratuit
+ )\nFiabilité : probable\nHoraire : non publié\nRegarder : https://www.fr
+ ance.tv/sport/\nSource : cyclingnews.com 06/06/2026
+CATEGORIES:Cyclisme
+URL:https://www.france.tv/sport/
+END:VEVENT
+BEGIN:VEVENT
+UID:evt-0213@sport-alertes
+DTSTAMP:20261129T115612Z
+DTSTART;VALUE=DATE:20270731
+DTEND;VALUE=DATE:20270801
+TRANSP:TRANSPARENT
+SUMMARY:🚴 Clásica San Sebastián (classique) (H) — Eurosport/Max 💳
+LOCATION:Clásica San Sebastián\, Espagne
+DESCRIPTION:Cyclisme · Route · UCI WorldTour\nÉpreuve : Clásica San Seb
+ astián (classique)\nDiffusion : Eurosport/Max (payant)\nFiabilité : prob
+ able\nHoraire : non publié\nRegarder : https://www.eurosport.fr/\nSource 
+ : wikipedia 2027 UCI World Tour
+CATEGORIES:Cyclisme
+URL:https://www.eurosport.fr/
+END:VEVENT
+BEGIN:VEVENT
+UID:evt-0214@sport-alertes
+DTSTAMP:20261129T115612Z
+DTSTART;VALUE=DATE:20270802
+DTEND;VALUE=DATE:20270809
+TRANSP:TRANSPARENT
+SUMMARY:🚴 Tour de Pologne (course par étapes) (H) — Eurosport/Max 
+ 💳
+LOCATION:Tour de Pologne\, Pologne
+DESCRIPTION:Cyclisme · Route · UCI WorldTour\nÉpreuve : Tour de Pologne 
+ (course par étapes)\nDiffusion : Eurosport/Max (payant)\nFiabilité : pro
+ bable\nHoraire : non publié\nRegarder : https://www.eurosport.fr/\nSource
+  : wikipedia 2027 UCI World Tour
+CATEGORIES:Cyclisme
+URL:https://www.eurosport.fr/
+END:VEVENT
+BEGIN:VEVENT
+UID:evt-0215@sport-alertes
+DTSTAMP:20261129T115612Z
+DTSTART;VALUE=DATE:20270811
+DTEND;VALUE=DATE:20270816
+TRANSP:TRANSPARENT
+SUMMARY:🚴 Tour of Britain Women (course par étapes) (F) — Eurosport/M
+ ax 💳
+LOCATION:Tour of Britain Women\, Royaume-Uni
+DESCRIPTION:Cyclisme · Route · UCI Women's WorldTour\nÉpreuve : Tour of 
+ Britain Women (course par étapes)\nDiffusion : Eurosport/Max (payant)\nFi
+ abilité : probable\nHoraire : non publié\nRegarder : https://www.eurospo
+ rt.fr/\nSource : cyclingnews.com 06/06/2026
+CATEGORIES:Cyclisme
+URL:https://www.eurosport.fr/
+END:VEVENT
+BEGIN:VEVENT
+UID:evt-0216@sport-alertes
+DTSTAMP:20261129T115612Z
+DTSTART;VALUE=DATE:20270815
+DTEND;VALUE=DATE:20270816
+TRANSP:TRANSPARENT
+SUMMARY:🏃 Meeting de Silésie — La Chaîne L'Équipe + L'Équipe Live 
+ 🆓
+LOCATION:Silésie\, Pologne
+DESCRIPTION:Athlétisme · Athlétisme · Diamond League\nÉpreuve : Meetin
+ g de Silésie\nDiffusion : La Chaîne L'Équipe + L'Équipe Live (gratuit)
+ \nFiabilité : probable (droits L'Équipe jusqu'en 2028)\nHoraire : non pu
+ blié\nRegarder : https://www.lequipe.fr/tv/\nSource : diamondleague.com/c
+ alendar
+CATEGORIES:Athlétisme
+URL:https://www.lequipe.fr/tv/
+END:VEVENT
+BEGIN:VEVENT
+UID:evt-0217@sport-alertes
+DTSTAMP:20261129T115612Z
+DTSTART;VALUE=DATE:20270815
+DTEND;VALUE=DATE:20270816
+TRANSP:TRANSPARENT
+SUMMARY:🚴 Hamburg Cyclassics (classique) (H) — Eurosport/Max 💳
+LOCATION:Hamburg Cyclassics\, Allemagne
+DESCRIPTION:Cyclisme · Route · UCI WorldTour\nÉpreuve : Hamburg Cyclassi
+ cs (classique)\nDiffusion : Eurosport/Max (payant)\nFiabilité : probable\
+ nHoraire : non publié\nRegarder : https://www.eurosport.fr/\nSource : wik
+ ipedia 2027 UCI World Tour
+CATEGORIES:Cyclisme
+URL:https://www.eurosport.fr/
+END:VEVENT
+BEGIN:VEVENT
+UID:evt-0218@sport-alertes
+DTSTAMP:20261129T115612Z
+DTSTART;VALUE=DATE:20270818
+DTEND;VALUE=DATE:20270823
+TRANSP:TRANSPARENT
+SUMMARY:🚴 Renewi Tour (course par étapes) (H) — Eurosport/Max 💳
+LOCATION:Renewi Tour\, Belgique/Pays-Bas
+DESCRIPTION:Cyclisme · Route · UCI WorldTour\nÉpreuve : Renewi Tour (cou
+ rse par étapes)\nDiffusion : Eurosport/Max (payant)\nFiabilité : probabl
+ e\nHoraire : non publié\nRegarder : https://www.eurosport.fr/\nSource : w
+ ikipedia 2027 UCI World Tour
+CATEGORIES:Cyclisme
+URL:https://www.eurosport.fr/
+END:VEVENT
+BEGIN:VEVENT
+UID:evt-0219@sport-alertes
+DTSTAMP:20261129T115612Z
+DTSTART;VALUE=DATE:20270820
+DTEND;VALUE=DATE:20270821
+TRANSP:TRANSPARENT
+SUMMARY:🏃 Meeting de Bruxelles — La Chaîne L'Équipe + L'Équipe Live
+  🆓
+LOCATION:Bruxelles\, Belgique
+DESCRIPTION:Athlétisme · Athlétisme · Diamond League\nÉpreuve : Meetin
+ g de Bruxelles\nDiffusion : La Chaîne L'Équipe + L'Équipe Live (gratuit
+ )\nFiabilité : probable (droits L'Équipe jusqu'en 2028)\nHoraire : non p
+ ublié\nRegarder : https://www.lequipe.fr/tv/\nSource : diamondleague.com/
+ calendar
+CATEGORIES:Athlétisme
+URL:https://www.lequipe.fr/tv/
+END:VEVENT
+BEGIN:VEVENT
+UID:evt-0220@sport-alertes
+DTSTAMP:20261129T115612Z
+DTSTART;VALUE=DATE:20270820
+DTEND;VALUE=DATE:20270823
+TRANSP:TRANSPARENT
+SUMMARY:🚵 Coupe du monde XC + DH · Lenzerheide — Max/Eurosport (junio
+ rs DH sur YouTube) 💳
+LOCATION:Lenzerheide\, Suisse
+DESCRIPTION:Cyclisme · VTT · UCI MTB World Series\nÉpreuve : Coupe du mo
+ nde XC + DH\nDiffusion : Max/Eurosport (juniors DH sur YouTube) (payant)\n
+ Fiabilité : probable\nHoraire : non publié\nRegarder : https://www.euros
+ port.fr/\nSource : ucimtbworldseries.com calendrier 2027
+CATEGORIES:Cyclisme
+URL:https://www.eurosport.fr/
+END:VEVENT
+BEGIN:VEVENT
+UID:evt-0221@sport-alertes
+DTSTAMP:20261129T115612Z
+DTSTART;VALUE=DATE:20270821
+DTEND;VALUE=DATE:20270822
+TRANSP:TRANSPARENT
+SUMMARY:🚴 Classic Lorient Agglomération (classique) (F) — Eurosport/M
+ ax 💳
+LOCATION:Classic Lorient Agglomération\, France
+DESCRIPTION:Cyclisme · Route · UCI Women's WorldTour\nÉpreuve : Classic 
+ Lorient Agglomération (classique)\nDiffusion : Eurosport/Max (payant)\nFi
+ abilité : probable\nHoraire : non publié\nRegarder : https://www.eurospo
+ rt.fr/\nSource : cyclingnews.com 06/06/2026
+CATEGORIES:Cyclisme
+URL:https://www.eurosport.fr/
+END:VEVENT
+BEGIN:VEVENT
+UID:evt-0222@sport-alertes
+DTSTAMP:20261129T115612Z
+DTSTART;VALUE=DATE:20270822
+DTEND;VALUE=DATE:20270823
+TRANSP:TRANSPARENT
+SUMMARY:🚴 Bretagne Classic (classique) (H) — Eurosport/Max 💳
+LOCATION:Bretagne Classic\, France
+DESCRIPTION:Cyclisme · Route · UCI WorldTour\nÉpreuve : Bretagne Classic
+  (classique)\nDiffusion : Eurosport/Max (payant)\nFiabilité : probable\nH
+ oraire : non publié\nRegarder : https://www.eurosport.fr/\nSource : wikip
+ edia 2027 UCI World Tour
+CATEGORIES:Cyclisme
+URL:https://www.eurosport.fr/
+END:VEVENT
+BEGIN:VEVENT
+UID:evt-0223@sport-alertes
+DTSTAMP:20261129T115612Z
+DTSTART;VALUE=DATE:20270822
+DTEND;VALUE=DATE:20270829
+TRANSP:TRANSPARENT
+SUMMARY:⛰️ UTMB Mont-Blanc (finales) · Chamonix — UTMB Live (live.ut
+ mb.world) + YouTube UTMB 🆓
+LOCATION:Chamonix\, France
+DESCRIPTION:Trail · Trail / ultra · UTMB World Series Finals\nÉpreuve : 
+ UTMB Mont-Blanc (finales)\nDiffusion : UTMB Live (live.utmb.world) + YouTu
+ be UTMB (gratuit (streaming))\nFiabilité : probable\nHoraire : non publi
+ é\nRegarder : https://live.utmb.world\nSource : utmb.world\, wser.org\, h
+ ardrock100.com\, grandraid-reunion.com\, festivaldestempliers.com
+CATEGORIES:Trail
+URL:https://live.utmb.world
+END:VEVENT
+BEGIN:VEVENT
+UID:evt-0224@sport-alertes
+DTSTAMP:20261129T115612Z
+DTSTART;VALUE=DATE:20270825
+DTEND;VALUE=DATE:20270827
+TRANSP:TRANSPARENT
+SUMMARY:🏃 Weltklasse Zurich (dernier meeting listé\, finale non annonc
+ ée) — La Chaîne L'Équipe + L'Équipe Live 🆓
+LOCATION:Zurich\, Suisse
+DESCRIPTION:Athlétisme · Athlétisme · Diamond League\nÉpreuve : Weltkl
+ asse Zurich (dernier meeting listé\, finale non annoncée)\nDiffusion : L
+ a Chaîne L'Équipe + L'Équipe Live (gratuit)\nFiabilité : probable\nHor
+ aire : non publié\nRegarder : https://www.lequipe.fr/tv/\nSource : diamon
+ dleague.com/calendar
+CATEGORIES:Athlétisme
+URL:https://www.lequipe.fr/tv/
+END:VEVENT
+BEGIN:VEVENT
+UID:evt-0225@sport-alertes
+DTSTAMP:20261129T115612Z
+DTSTART;VALUE=DATE:20270826
+DTEND;VALUE=DATE:20270828
+TRANSP:TRANSPARENT
+SUMMARY:🚴 Mondiaux gravel · Châtel-Portes du Soleil — France TV (int
+ égralité) 🆓
+LOCATION:Châtel-Portes du Soleil\, France
+DESCRIPTION:Cyclisme · Gravel · Championnats du monde UCI\nÉpreuve : Mon
+ diaux gravel\nDiffusion : France TV (intégralité) (gratuit)\nFiabilité 
+ : confirmé\nHoraire : non publié\nRegarder : https://www.france.tv/sport
+ /\nSource : uci.org communiqué calendrier Mondiaux 2027
+CATEGORIES:Cyclisme
+URL:https://www.france.tv/sport/
+END:VEVENT
+BEGIN:VEVENT
+UID:evt-0226@sport-alertes
+DTSTAMP:20261129T115612Z
+DTSTART;VALUE=DATE:20270827
+DTEND;VALUE=DATE:20270829
+TRANSP:TRANSPARENT
+SUMMARY:🚵 Mondiaux descente (DH) · Les Gets — France TV (intégralit
+ é) 🆓
+LOCATION:Les Gets\, France
+DESCRIPTION:Cyclisme · VTT · Championnats du monde UCI\nÉpreuve : Mondia
+ ux descente (DH)\nDiffusion : France TV (intégralité) (gratuit)\nFiabili
+ té : confirmé\nHoraire : non publié\nRegarder : https://www.france.tv/s
+ port/\nSource : uci.org communiqué calendrier Mondiaux 2027
+CATEGORIES:Cyclisme
+URL:https://www.france.tv/sport/
+END:VEVENT
+BEGIN:VEVENT
+UID:evt-0227@sport-alertes
+DTSTAMP:20261129T115612Z
+DTSTART;VALUE=DATE:20270829
+DTEND;VALUE=DATE:20270830
+TRANSP:TRANSPARENT
+SUMMARY:🚴 Mondiaux course en ligne élite · Sallanches-Domancy (H) — 
+ France TV (intégralité) 🆓
+LOCATION:Sallanches-Domancy\, France
+DESCRIPTION:Cyclisme · Route · Championnats du monde UCI\nÉpreuve : Mond
+ iaux course en ligne élite\nDiffusion : France TV (intégralité) (gratui
+ t)\nFiabilité : confirmé\nHoraire : non publié\nRegarder : https://www.
+ france.tv/sport/\nSource : uci.org communiqué calendrier Mondiaux 2027
+CATEGORIES:Cyclisme
+URL:https://www.france.tv/sport/
+END:VEVENT
+BEGIN:VEVENT
+UID:evt-0228@sport-alertes
+DTSTAMP:20261129T115612Z
+DTSTART;VALUE=DATE:20270901
+DTEND;VALUE=DATE:20270902
+TRANSP:TRANSPARENT
+SUMMARY:🚴 Mondiaux contre-la-montre élite · Lac d'Annecy — France TV
+  (intégralité) 🆓
+LOCATION:Lac d'Annecy\, France
+DESCRIPTION:Cyclisme · Route · Championnats du monde UCI\nÉpreuve : Mond
+ iaux contre-la-montre élite\nDiffusion : France TV (intégralité) (gratu
+ it)\nFiabilité : confirmé\nHoraire : non publié\nRegarder : https://www
+ .france.tv/sport/\nSource : uci.org communiqué calendrier Mondiaux 2027
+CATEGORIES:Cyclisme
+URL:https://www.france.tv/sport/
+END:VEVENT
+BEGIN:VEVENT
+UID:evt-0229@sport-alertes
+DTSTAMP:20261129T115612Z
+DTSTART;VALUE=DATE:20270902
+DTEND;VALUE=DATE:20270905
+TRANSP:TRANSPARENT
+SUMMARY:🚵 Mondiaux cross-country (XCO) · Les Gets — France TV (intég
+ ralité) 🆓
+LOCATION:Les Gets\, France
+DESCRIPTION:Cyclisme · VTT · Championnats du monde UCI\nÉpreuve : Mondia
+ ux cross-country (XCO)\nDiffusion : France TV (intégralité) (gratuit)\nF
+ iabilité : confirmé\nHoraire : non publié\nRegarder : https://www.franc
+ e.tv/sport/\nSource : uci.org communiqué calendrier Mondiaux 2027
+CATEGORIES:Cyclisme
+URL:https://www.france.tv/sport/
+END:VEVENT
+BEGIN:VEVENT
+UID:evt-0230@sport-alertes
+DTSTAMP:20261129T115612Z
+DTSTART;VALUE=DATE:20270904
+DTEND;VALUE=DATE:20270925
+TRANSP:TRANSPARENT
+SUMMARY:🚴 Vuelta a España (grand tour) (H) — Eurosport/Max 💳
+LOCATION:Vuelta a España\, Espagne
+DESCRIPTION:Cyclisme · Route · UCI WorldTour\nÉpreuve : Vuelta a España
+  (grand tour)\nDiffusion : Eurosport/Max (payant)\nFiabilité : probable\n
+ Horaire : non publié\nRegarder : https://www.eurosport.fr/\nSource : wiki
+ pedia 2027 UCI World Tour
+CATEGORIES:Cyclisme
+URL:https://www.eurosport.fr/
+END:VEVENT
+BEGIN:VEVENT
+UID:evt-0231@sport-alertes
+DTSTAMP:20261129T115612Z
+DTSTART;VALUE=DATE:20270905
+DTEND;VALUE=DATE:20270906
+TRANSP:TRANSPARENT
+SUMMARY:🚴 Mondiaux course en ligne élite · Sallanches-Domancy (F) — 
+ France TV (intégralité) 🆓
+LOCATION:Sallanches-Domancy\, France
+DESCRIPTION:Cyclisme · Route · Championnats du monde UCI\nÉpreuve : Mond
+ iaux course en ligne élite\nDiffusion : France TV (intégralité) (gratui
+ t)\nFiabilité : confirmé\nHoraire : non publié\nRegarder : https://www.
+ france.tv/sport/\nSource : uci.org communiqué calendrier Mondiaux 2027
+CATEGORIES:Cyclisme
+URL:https://www.france.tv/sport/
+END:VEVENT
+BEGIN:VEVENT
+UID:evt-0232@sport-alertes
+DTSTAMP:20261129T115612Z
+DTSTART;VALUE=DATE:20270909
+DTEND;VALUE=DATE:20270913
+TRANSP:TRANSPARENT
+SUMMARY:⛰️ Wildstrubel by UTMB · Crans-Montana — UTMB Live (live.utm
+ b.world) + YouTube UTMB 🆓
+LOCATION:Crans-Montana\, Suisse
+DESCRIPTION:Trail · Trail / ultra · UTMB Major\nÉpreuve : Wildstrubel by
+  UTMB\nDiffusion : UTMB Live (live.utmb.world) + YouTube UTMB (gratuit (st
+ reaming))\nFiabilité : probable\nHoraire : non publié\nRegarder : https:
+ //live.utmb.world\nSource : utmb.world\, wser.org\, hardrock100.com\, gran
+ draid-reunion.com\, festivaldestempliers.com
+CATEGORIES:Trail
+URL:https://live.utmb.world
+END:VEVENT
+BEGIN:VEVENT
+UID:evt-0233@sport-alertes
+DTSTAMP:20261129T115612Z
+DTSTART;VALUE=DATE:20270910
+DTEND;VALUE=DATE:20270920
+TRANSP:TRANSPARENT
+SUMMARY:🏃 Championnats du monde d'athlétisme · Pékin — France TV + 
+ Eurosport/Max 🆓
+LOCATION:Pékin\, Chine
+DESCRIPTION:Athlétisme · Athlétisme · Championnats du monde\nÉpreuve :
+  Championnats du monde d'athlétisme\nDiffusion : France TV + Eurosport/Ma
+ x (gratuit)\nFiabilité : probable\nHoraire : non publié\nRegarder : http
+ s://www.france.tv/sport/\nSource : wikipedia 2027 World Athletics Champion
+ ships
+CATEGORIES:Athlétisme
+URL:https://www.france.tv/sport/
+END:VEVENT
+BEGIN:VEVENT
+UID:evt-0234@sport-alertes
+DTSTAMP:20261129T115612Z
+DTSTART;VALUE=DATE:20270910
+DTEND;VALUE=DATE:20270911
+TRANSP:TRANSPARENT
+SUMMARY:🚴 GP de Québec (classique) (H) — Eurosport/Max 💳
+LOCATION:GP de Québec\, Canada
+DESCRIPTION:Cyclisme · Route · UCI WorldTour\nÉpreuve : GP de Québec (c
+ lassique)\nDiffusion : Eurosport/Max (payant)\nFiabilité : probable\nHora
+ ire : non publié\nRegarder : https://www.eurosport.fr/\nSource : wikipedi
+ a 2027 UCI World Tour
+CATEGORIES:Cyclisme
+URL:https://www.eurosport.fr/
+END:VEVENT
+BEGIN:VEVENT
+UID:evt-0235@sport-alertes
+DTSTAMP:20261129T115612Z
+DTSTART;VALUE=DATE:20270910
+DTEND;VALUE=DATE:20270913
+TRANSP:TRANSPARENT
+SUMMARY:🚴 Tour de Romandie Féminin (course par étapes) (F) — Eurospo
+ rt/Max 💳
+LOCATION:Tour de Romandie Féminin\, Suisse
+DESCRIPTION:Cyclisme · Route · UCI Women's WorldTour\nÉpreuve : Tour de 
+ Romandie Féminin (course par étapes)\nDiffusion : Eurosport/Max (payant)
+ \nFiabilité : probable\nHoraire : non publié\nRegarder : https://www.eur
+ osport.fr/\nSource : cyclingnews.com 06/06/2026
+CATEGORIES:Cyclisme
+URL:https://www.eurosport.fr/
+END:VEVENT
+BEGIN:VEVENT
+UID:evt-0236@sport-alertes
+DTSTAMP:20261129T115612Z
+DTSTART;VALUE=DATE:20270910
+DTEND;VALUE=DATE:20270913
+TRANSP:TRANSPARENT
+SUMMARY:🚵 Coupe du monde XC + DH · Val di Sole — Max/Eurosport (junio
+ rs DH sur YouTube) 💳
+LOCATION:Val di Sole\, Italie
+DESCRIPTION:Cyclisme · VTT · UCI MTB World Series\nÉpreuve : Coupe du mo
+ nde XC + DH\nDiffusion : Max/Eurosport (juniors DH sur YouTube) (payant)\n
+ Fiabilité : probable\nHoraire : non publié\nRegarder : https://www.euros
+ port.fr/\nSource : ucimtbworldseries.com calendrier 2027
+CATEGORIES:Cyclisme
+URL:https://www.eurosport.fr/
+END:VEVENT
+BEGIN:VEVENT
+UID:evt-0237@sport-alertes
+DTSTAMP:20261129T115612Z
+DTSTART;VALUE=DATE:20270912
+DTEND;VALUE=DATE:20270913
+TRANSP:TRANSPARENT
+SUMMARY:🚴 GP de Montréal (classique) (H) — Eurosport/Max 💳
+LOCATION:GP de Montréal\, Canada
+DESCRIPTION:Cyclisme · Route · UCI WorldTour\nÉpreuve : GP de Montréal 
+ (classique)\nDiffusion : Eurosport/Max (payant)\nFiabilité : probable\nHo
+ raire : non publié\nRegarder : https://www.eurosport.fr/\nSource : wikipe
+ dia 2027 UCI World Tour
+CATEGORIES:Cyclisme
+URL:https://www.eurosport.fr/
+END:VEVENT
+BEGIN:VEVENT
+UID:evt-0238@sport-alertes
+DTSTAMP:20261129T115612Z
+DTSTART;VALUE=DATE:20270925
+DTEND;VALUE=DATE:20270927
+TRANSP:TRANSPARENT
+SUMMARY:🚵 Coupe du monde XC · Soldier Hollow (Utah) — Max/Eurosport (
+ juniors DH sur YouTube) 💳
+LOCATION:Soldier Hollow (Utah)\, États-Unis
+DESCRIPTION:Cyclisme · VTT · UCI MTB World Series\nÉpreuve : Coupe du mo
+ nde XC\nDiffusion : Max/Eurosport (juniors DH sur YouTube) (payant)\nFiabi
+ lité : probable\nHoraire : non publié\nRegarder : https://www.eurosport.
+ fr/\nSource : ucimtbworldseries.com calendrier 2027
+CATEGORIES:Cyclisme
+URL:https://www.eurosport.fr/
+END:VEVENT
+BEGIN:VEVENT
+UID:evt-0239@sport-alertes
+DTSTAMP:20261129T115612Z
+DTSTART;VALUE=DATE:20271002
+DTEND;VALUE=DATE:20271004
+TRANSP:TRANSPARENT
+SUMMARY:🚵 Coupe du monde DH · Whistler — Max/Eurosport (juniors DH su
+ r YouTube) 💳
+LOCATION:Whistler\, Canada
+DESCRIPTION:Cyclisme · VTT · UCI MTB World Series\nÉpreuve : Coupe du mo
+ nde DH\nDiffusion : Max/Eurosport (juniors DH sur YouTube) (payant)\nFiabi
+ lité : probable\nHoraire : non publié\nRegarder : https://www.eurosport.
+ fr/\nSource : ucimtbworldseries.com calendrier 2027
+CATEGORIES:Cyclisme
+URL:https://www.eurosport.fr/
+END:VEVENT
+BEGIN:VEVENT
+UID:evt-0240@sport-alertes
+DTSTAMP:20261129T115612Z
+DTSTART;VALUE=DATE:20271006
+DTEND;VALUE=DATE:20271011
+TRANSP:TRANSPARENT
+SUMMARY:⛰️ Championnats du monde de trail · Le Cap — À confirmer 
+ ❔
+LOCATION:Le Cap\, Afrique du Sud
+DESCRIPTION:Trail · Trail / ultra · World Athletics (WMTRC)\nÉpreuve : C
+ hampionnats du monde de trail\nDiffusion : À confirmer (à confirmer)\nFi
+ abilité : à confirmer\nHoraire : non publié\nSource : utmb.world\, wser
+ .org\, hardrock100.com\, grandraid-reunion.com\, festivaldestempliers.com
+CATEGORIES:Trail
+END:VEVENT
+BEGIN:VEVENT
+UID:evt-0241@sport-alertes
+DTSTAMP:20261129T115612Z
+DTSTART;VALUE=DATE:20271007
+DTEND;VALUE=DATE:20271011
+TRANSP:TRANSPARENT
+SUMMARY:⛰️ Kodiak Ultra Marathons by UTMB · Big Bear Lake (Californie)
+  — UTMB Live (live.utmb.world) + YouTube UTMB 🆓
+LOCATION:Big Bear Lake (Californie)\, États-Unis
+DESCRIPTION:Trail · Trail / ultra · UTMB Major\nÉpreuve : Kodiak Ultra M
+ arathons by UTMB\nDiffusion : UTMB Live (live.utmb.world) + YouTube UTMB (
+ gratuit (streaming))\nFiabilité : probable\nHoraire : non publié\nRegard
+ er : https://live.utmb.world\nSource : utmb.world\, wser.org\, hardrock100
+ .com\, grandraid-reunion.com\, festivaldestempliers.com
+CATEGORIES:Trail
+URL:https://live.utmb.world
+END:VEVENT
+BEGIN:VEVENT
+UID:evt-0242@sport-alertes
+DTSTAMP:20261129T115612Z
+DTSTART;VALUE=DATE:20271009
+DTEND;VALUE=DATE:20271010
+TRANSP:TRANSPARENT
+SUMMARY:🚴 Il Lombardia (monument) (H) — Eurosport/Max 💳
+LOCATION:Il Lombardia\, Italie
+DESCRIPTION:Cyclisme · Route · UCI WorldTour\nÉpreuve : Il Lombardia (mo
+ nument)\nDiffusion : Eurosport/Max (payant)\nFiabilité : probable\nHorair
+ e : non publié\nRegarder : https://www.eurosport.fr/\nSource : wikipedia 
+ 2027 UCI World Tour
+CATEGORIES:Cyclisme
+URL:https://www.eurosport.fr/
+END:VEVENT
+BEGIN:VEVENT
+UID:evt-0243@sport-alertes
+DTSTAMP:20261129T115612Z
+DTSTART;VALUE=DATE:20271012
+DTEND;VALUE=DATE:20271018
+TRANSP:TRANSPARENT
+SUMMARY:🚴 Tour du Guangxi (course par étapes) (H) — Eurosport/Max 
+ 💳
+LOCATION:Tour du Guangxi\, Chine
+DESCRIPTION:Cyclisme · Route · UCI WorldTour\nÉpreuve : Tour du Guangxi 
+ (course par étapes)\nDiffusion : Eurosport/Max (payant)\nFiabilité : pro
+ bable\nHoraire : non publié\nRegarder : https://www.eurosport.fr/\nSource
+  : wikipedia 2027 UCI World Tour
+CATEGORIES:Cyclisme
+URL:https://www.eurosport.fr/
+END:VEVENT
+BEGIN:VEVENT
+UID:evt-0244@sport-alertes
+DTSTAMP:20261129T115612Z
+DTSTART;VALUE=DATE:20271012
+DTEND;VALUE=DATE:20271015
+TRANSP:TRANSPARENT
+SUMMARY:🚴 Tour of Chongming Island (course par étapes) (F) — Eurospor
+ t/Max 💳
+LOCATION:Tour of Chongming Island\, Chine
+DESCRIPTION:Cyclisme · Route · UCI Women's WorldTour\nÉpreuve : Tour of 
+ Chongming Island (course par étapes)\nDiffusion : Eurosport/Max (payant)\
+ nFiabilité : probable\nHoraire : non publié\nRegarder : https://www.euro
+ sport.fr/\nSource : cyclingnews.com 06/06/2026
+CATEGORIES:Cyclisme
+URL:https://www.eurosport.fr/
+END:VEVENT
+BEGIN:VEVENT
+UID:evt-0245@sport-alertes
+DTSTAMP:20261129T115612Z
+DTSTART;VALUE=DATE:20271014
+DTEND;VALUE=DATE:20271018
+TRANSP:TRANSPARENT
+SUMMARY:⛰️ Grand Raid – Diagonale des Fous · La Réunion — WebTV G
+ rand Raid (YouTube) + LiveTrail 🆓
+LOCATION:La Réunion\, France
+DESCRIPTION:Trail · Trail / ultra · Indépendant\nÉpreuve : Grand Raid 
+ – Diagonale des Fous\nDiffusion : WebTV Grand Raid (YouTube) + LiveTrail
+  (gratuit (streaming))\nFiabilité : probable\nHoraire : non publié\nRega
+ rder : https://www.grandraid-reunion.com/\nSource : utmb.world\, wser.org\
+ , hardrock100.com\, grandraid-reunion.com\, festivaldestempliers.com
+CATEGORIES:Trail
+URL:https://www.grandraid-reunion.com/
+END:VEVENT
+BEGIN:VEVENT
+UID:evt-0246@sport-alertes
+DTSTAMP:20261129T115612Z
+DTSTART;VALUE=DATE:20271014
+DTEND;VALUE=DATE:20271018
+TRANSP:TRANSPARENT
+SUMMARY:⛰️ Mont-Saint-Michel by UTMB — UTMB Live (live.utmb.world) + 
+ YouTube UTMB 🆓
+LOCATION:Mont-Saint-Michel\, France
+DESCRIPTION:Trail · Trail / ultra · UTMB World Series\nÉpreuve : Mont-Sa
+ int-Michel by UTMB\nDiffusion : UTMB Live (live.utmb.world) + YouTube UTMB
+  (gratuit (streaming))\nFiabilité : probable\nHoraire : non publié\nRega
+ rder : https://live.utmb.world\nSource : utmb.world\, wser.org\, hardrock1
+ 00.com\, grandraid-reunion.com\, festivaldestempliers.com
+CATEGORIES:Trail
+URL:https://live.utmb.world
+END:VEVENT
+BEGIN:VEVENT
+UID:evt-0247@sport-alertes
+DTSTAMP:20261129T115612Z
+DTSTART;VALUE=DATE:20271021
+DTEND;VALUE=DATE:20271025
+TRANSP:TRANSPARENT
+SUMMARY:⛰️ Festival des Templiers · Millau — Suivi LiveTrail (direct
+  vidéo à confirmer) 🆓
+LOCATION:Millau\, France
+DESCRIPTION:Trail · Trail / ultra · Indépendant\nÉpreuve : Festival des
+  Templiers\nDiffusion : Suivi LiveTrail (direct vidéo à confirmer) (grat
+ uit (streaming))\nFiabilité : à confirmer\nHoraire : non publié\nSource
+  : utmb.world\, wser.org\, hardrock100.com\, grandraid-reunion.com\, festi
+ valdestempliers.com
+CATEGORIES:Trail
+END:VEVENT
+END:VCALENDAR

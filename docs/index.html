@@ -1,0 +1,277 @@
+<!doctype html>
+<html lang="fr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<style>body{margin:0}[hidden]{display:none!important}</style>
+</head>
+<body>
+<title>Grille Endurance</title>
+<meta name="claude:viewport-fit-sides" content="cover">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Barlow+Condensed:wght@600;700&family=Barlow:wght@400;500;600&family=JetBrains+Mono:wght@500&display=swap">
+<style>
+/* Layout : une colonne « grille TV » — bandeau de filtres collant, puis les jours en liste, heure à gauche, sport en liseré. */
+:root {
+  --bg: #F2F5F8; --surface: #FFFFFF; --ink: #14202B; --muted: #5A6A78; --line: #DCE3EA;
+  --accent: #E4572E; --accent-ink: #FFFFFF;
+  --ok: #1E8E5A; --warn: #B7791F;
+  --s-biathlon: #D7263D; --s-ski: #1F72D6; --s-velo: #12907F; --s-trail: #8A6439; --s-athle: #6B48B8;
+  --f-display: "Barlow Condensed", "Arial Narrow", system-ui, sans-serif;
+  --f-body: "Barlow", system-ui, -apple-system, "Segoe UI", sans-serif;
+  --f-mono: "JetBrains Mono", ui-monospace, "SF Mono", Menlo, monospace;
+}
+@media (prefers-color-scheme: dark) { :root:not([data-theme="light"]) {
+  --bg: #0D141B; --surface: #151F29; --ink: #E5ECF2; --muted: #93A3B2; --line: #253341;
+  --accent: #FF7A50; --accent-ink: #1A0C06; --ok: #45C08A; --warn: #E7B04F;
+  --s-biathlon: #FF5C6E; --s-ski: #5AA2FF; --s-velo: #3CC7B2; --s-trail: #C99A64; --s-athle: #A487F0;
+  color-scheme: dark; } }
+:root[data-theme="dark"] {
+  --bg: #0D141B; --surface: #151F29; --ink: #E5ECF2; --muted: #93A3B2; --line: #253341;
+  --accent: #FF7A50; --accent-ink: #1A0C06; --ok: #45C08A; --warn: #E7B04F;
+  --s-biathlon: #FF5C6E; --s-ski: #5AA2FF; --s-velo: #3CC7B2; --s-trail: #C99A64; --s-athle: #A487F0;
+  color-scheme: dark; }
+
+* { box-sizing: border-box; }
+body { background: var(--bg); color: var(--ink); font: 400 15px/1.45 var(--f-body); }
+body::before { content: ""; position: fixed; inset: 0 0 auto; height: env(safe-area-inset-top, 0px); z-index: 10; background: var(--surface); }
+.wrap { max-width: 920px; margin: 0 auto; padding-left: max(16px, env(safe-area-inset-left, 0px)); padding-right: max(16px, env(safe-area-inset-right, 0px)); }
+header.top { padding-block: 28px 18px; display: flex; flex-wrap: wrap; gap: 12px 24px; align-items: end; justify-content: space-between; }
+h1 { font: 700 clamp(30px, 6vw, 44px)/0.95 var(--f-display); text-transform: uppercase; letter-spacing: .01em; margin: 0; text-wrap: balance; }
+h1 span { color: var(--accent); }
+.lede { margin: 6px 0 0; color: var(--muted); max-width: 52ch; }
+.stats { display: flex; gap: 18px; font-family: var(--f-mono); font-size: 12px; color: var(--muted); font-variant-numeric: tabular-nums; }
+.stats b { display: block; font: 700 24px/1 var(--f-display); color: var(--ink); }
+
+.bar { position: sticky; top: env(safe-area-inset-top, 0px); z-index: 5; background: var(--surface); border-block: 1px solid var(--line); }
+.bar .wrap { padding-block: 10px; display: flex; flex-wrap: wrap; gap: 8px; align-items: center; }
+.chip { border: 1px solid var(--line); background: transparent; color: var(--ink); border-radius: 999px; padding: 6px 12px 6px 10px; font: 600 13px/1 var(--f-body); cursor: pointer; display: inline-flex; align-items: center; gap: 7px; }
+.chip .dot { width: 9px; height: 9px; border-radius: 50%; background: var(--c, var(--muted)); }
+.chip .n { font: 500 11px var(--f-mono); color: var(--muted); }
+.chip[aria-pressed="false"] { opacity: .45; }
+.chip[aria-pressed="false"] .dot { background: transparent; box-shadow: inset 0 0 0 1.5px var(--c); }
+.chip:focus-visible, button:focus-visible, a:focus-visible { outline: 2px solid var(--accent); outline-offset: 2px; }
+.sep { width: 1px; height: 22px; background: var(--line); margin-inline: 4px; }
+.toggle[aria-pressed="true"] { background: var(--ink); color: var(--bg); border-color: var(--ink); opacity: 1; }
+.today-btn { margin-left: auto; background: var(--accent); color: var(--accent-ink); border-color: var(--accent); }
+
+main { padding-block: 8px 40px; }
+.month { font: 700 13px/1 var(--f-display); letter-spacing: .14em; text-transform: uppercase; color: var(--muted); margin: 34px 0 6px; display: flex; align-items: center; gap: 10px; }
+.month::after { content: ""; flex: 1; height: 1px; background: var(--line); }
+.day { display: grid; grid-template-columns: 84px minmax(0, 1fr); gap: 0 14px; padding-block: 12px; border-bottom: 1px solid var(--line); scroll-margin-top: 80px; }
+.day-label { font: 700 15px/1.05 var(--f-display); text-transform: uppercase; padding-top: 4px; }
+.day-label small { display: block; font: 700 30px/1 var(--f-display); }
+.day.is-today .day-label { color: var(--accent); }
+.day.is-today .day-label::after { content: "Aujourd'hui"; display: block; font: 600 10px/1.6 var(--f-mono); letter-spacing: .06em; text-transform: uppercase; }
+.events { display: flex; flex-direction: column; gap: 6px; min-width: 0; }
+.ev { display: grid; grid-template-columns: 52px 4px minmax(0, 1fr); gap: 0 12px; align-items: start; background: var(--surface); border: 1px solid var(--line); border-radius: 8px; padding: 10px 12px 10px 10px; }
+.ev time { font: 500 13px/1.5 var(--f-mono); font-variant-numeric: tabular-nums; color: var(--ink); }
+.ev time.none { color: var(--muted); font-size: 11px; }
+.ev .stripe { align-self: stretch; border-radius: 2px; background: var(--c); }
+.ev h3 { margin: 0; font: 600 15px/1.3 var(--f-body); overflow-wrap: anywhere; }
+.ev .meta { color: var(--muted); font-size: 13px; margin-top: 2px; }
+.ev .tv { margin-top: 7px; display: flex; flex-wrap: wrap; gap: 6px; align-items: center; font-size: 13px; }
+.tv a { color: var(--ink); text-decoration-color: var(--accent); text-underline-offset: 3px; font-weight: 600; }
+.pill { font: 600 11px/1 var(--f-mono); padding: 4px 7px; border-radius: 4px; letter-spacing: .02em; white-space: nowrap; }
+.pill.free { background: color-mix(in srgb, var(--ok) 16%, transparent); color: var(--ok); }
+.pill.paid { background: color-mix(in srgb, var(--muted) 16%, transparent); color: var(--muted); }
+.pill.r-ok { color: var(--ok); border: 1px solid var(--ok); }
+.pill.r-prob { color: var(--muted); border: 1px solid var(--line); }
+.pill.r-tbc { color: var(--warn); border: 1px dashed var(--warn); }
+.empty { padding: 40px 0; color: var(--muted); }
+
+.subscribe { margin-top: 48px; background: var(--surface); border: 1px solid var(--line); border-radius: 10px; padding: 18px; }
+.subscribe h2 { margin: 0 0 4px; font: 700 22px/1.1 var(--f-display); text-transform: uppercase; }
+.subscribe p { margin: 0 0 14px; color: var(--muted); max-width: 62ch; }
+.feeds { display: grid; grid-template-columns: repeat(auto-fill, minmax(240px, 1fr)); gap: 8px; }
+.feed { display: flex; align-items: center; justify-content: space-between; gap: 10px; border: 1px solid var(--line); border-radius: 8px; padding: 9px 10px; min-width: 0; }
+.feed span { font-weight: 600; display: flex; align-items: center; gap: 8px; }
+.feed button { border: 1px solid var(--line); background: var(--bg); color: var(--ink); border-radius: 6px; padding: 5px 9px; font: 600 12px var(--f-body); cursor: pointer; }
+.url { margin-top: 12px; font: 500 12px/1.5 var(--f-mono); color: var(--muted); overflow-wrap: anywhere; }
+
+@media (max-width: 560px) {
+  .day { grid-template-columns: minmax(0, 1fr); }
+  .day-label { display: flex; gap: 8px; align-items: baseline; padding: 0 0 8px; }
+  .day-label small { font-size: 22px; display: inline; }
+  .day.is-today .day-label::after { display: inline; }
+  .today-btn { margin-left: 0; }
+  .sep { display: none; }
+}
+@media (prefers-reduced-motion: no-preference) { html { scroll-behavior: smooth; } }
+</style>
+
+<header class="wrap top">
+  <div>
+    <h1>Grille <span>Endurance</span></h1>
+    <p class="lede">Biathlon, ski de fond, cyclisme, trail et athlétisme : quand ça se court, et où le regarder en France.</p>
+  </div>
+  <div class="stats" id="stats"></div>
+</header>
+
+<nav class="bar" aria-label="Filtres">
+  <div class="wrap" id="filters"></div>
+</nav>
+
+<main class="wrap">
+  <div id="list"><p class="empty">Chargement du programme…</p></div>
+
+  <section class="subscribe" aria-labelledby="sub-title">
+    <h2 id="sub-title">S'abonner dans ton agenda</h2>
+    <p>Dans Google Agenda sur le web : « Autres agendas » → « À partir de l'URL », puis colle l'adresse. Un flux par sport permet de leur donner une couleur chacun.</p>
+    <div class="feeds" id="feeds"></div>
+    <div class="url" id="url-note"></div>
+  </section>
+</main>
+
+<script>
+const SPORTS = [
+  { key: "Biathlon", label: "Biathlon", c: "--s-biathlon", feed: "calendar-biathlon.ics" },
+  { key: "Ski de fond", label: "Ski de fond", c: "--s-ski", feed: "calendar-ski-de-fond.ics" },
+  { key: "Cyclisme", label: "Cyclisme", c: "--s-velo", feed: "calendar-cyclisme.ics" },
+  { key: "Trail", label: "Trail", c: "--s-trail", feed: "calendar-trail.ics" },
+  { key: "Athlétisme", label: "Athlétisme", c: "--s-athle", feed: "calendar-athletisme.ics" },
+];
+const JOURS = ["dim.", "lun.", "mar.", "mer.", "jeu.", "ven.", "sam."];
+const MOIS = ["janvier","février","mars","avril","mai","juin","juillet","août","septembre","octobre","novembre","décembre"];
+const LINKS = [["France TV","https://www.france.tv/sport/"],["L'Équipe","https://www.lequipe.fr/tv/"],["UTMB","https://live.utmb.world"],["WSER","https://www.wser.org/webcast/"],["Grand Raid","https://www.grandraid-reunion.com/"],["Eurovision","https://eurovisionsport.com/"],["Eurosport","https://www.eurosport.fr/"],["Max","https://www.hbomax.com/fr/fr"],["Sporza","https://sporza.be/"]];
+
+const store = {
+  get(k, d) { try { const v = localStorage.getItem(k); return v ? JSON.parse(v) : d; } catch { return d; } },
+  set(k, v) { try { localStorage.setItem(k, JSON.stringify(v)); } catch {} },
+};
+const state = {
+  sports: new Set(store.get("ge-sports", SPORTS.map(s => s.key))),
+  freeOnly: store.get("ge-free", false),
+  disc: store.get("ge-disc", "all"),
+};
+
+const esc = s => String(s).replace(/[&<>"]/g, c => ({ "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;" }[c]));
+const iso = d => `${d.getFullYear()}-${String(d.getMonth() + 1).padStart(2, "0")}-${String(d.getDate()).padStart(2, "0")}`;
+const sportOf = k => SPORTS.find(s => s.key === k) || SPORTS[0];
+const link = e => (LINKS.find(([k]) => e.diffuseur_fr.includes(k)) || [])[1] || "";
+const gender = g => ({ H: "Hommes", F: "Femmes", Mixte: "Mixte", "H+F": "Hommes et femmes" }[g] || g);
+function title(e) {
+  if (e.discipline === "Cyclo-cross" && e.epreuve === "Course élite") return `${e.circuit} · ${e.lieu}`;
+  return e.lieu && e.epreuve.includes(e.lieu) ? e.epreuve : `${e.epreuve} · ${e.lieu}`;
+}
+function reliability(e) {
+  const f = e.fiabilite_diffuseur;
+  if (f.startsWith("confirmé")) return '<span class="pill r-ok">✓ confirmé</span>';
+  if (f.startsWith("à confirmer")) return '<span class="pill r-tbc">à confirmer</span>';
+  return '<span class="pill r-prob">probable</span>';
+}
+
+let EVENTS = [];
+
+function visible(e) {
+  if (!state.sports.has(e.sport)) return false;
+  if (state.freeOnly && !e.acces.startsWith("gratuit")) return false;
+  if (e.sport === "Cyclisme" && state.disc !== "all" && e.discipline !== state.disc) return false;
+  return true;
+}
+
+function renderFilters() {
+  const counts = {};
+  EVENTS.forEach(e => counts[e.sport] = (counts[e.sport] || 0) + 1);
+  const chips = SPORTS.map(s => `<button class="chip" style="--c:var(${s.c})" data-sport="${esc(s.key)}" aria-pressed="${state.sports.has(s.key)}"><span class="dot"></span>${s.label}<span class="n">${counts[s.key] || 0}</span></button>`).join("");
+  const discs = ["all", "Route", "Cyclo-cross", "VTT"].map(d => `<button class="chip toggle" data-disc="${d}" aria-pressed="${state.disc === d}">${d === "all" ? "Tout le vélo" : d}</button>`).join("");
+  document.getElementById("filters").innerHTML = chips +
+    `<span class="sep"></span>${state.sports.has("Cyclisme") ? discs + '<span class="sep"></span>' : ""}` +
+    `<button class="chip toggle" id="free" aria-pressed="${state.freeOnly}">🆓 En clair seulement</button>` +
+    `<button class="chip today-btn" id="today">Aujourd'hui ↓</button>`;
+}
+
+function renderList() {
+  const today = iso(new Date());
+  const days = new Map();
+  EVENTS.filter(visible).forEach(e => {
+    let d = new Date(e.debut + "T12:00:00");
+    const end = new Date(e.fin + "T12:00:00");
+    // Les épreuves sur plusieurs jours apparaissent chaque jour (max 10 pour les grands tours).
+    let n = 0;
+    while (d <= end && n < 31) {
+      const k = iso(d);
+      if (k >= today || e.fin >= today) {
+        if (!days.has(k)) days.set(k, []);
+        days.get(k).push({ e, multi: e.debut !== e.fin, first: k === e.debut, dayN: n + 1 });
+      }
+      d.setDate(d.getDate() + 1); n++;
+    }
+  });
+  const keys = [...days.keys()].filter(k => k >= today).sort();
+  const el = document.getElementById("list");
+  if (!keys.length) { el.innerHTML = '<p class="empty">Aucune épreuve avec ces filtres. Réactive un sport en haut de page.</p>'; return; }
+  let html = "", month = "";
+  for (const k of keys) {
+    const d = new Date(k + "T12:00:00");
+    const m = `${MOIS[d.getMonth()]} ${d.getFullYear()}`;
+    if (m !== month) { html += `<h2 class="month">${m}</h2>`; month = m; }
+    const items = days.get(k).sort((a, b) => (a.e.heure_fr || "99").localeCompare(b.e.heure_fr || "99"));
+    // Les grands tours n'apparaissent en entier que le premier jour ; ensuite une ligne courte.
+    html += `<section class="day${k === today ? " is-today" : ""}" id="d-${k}"><div class="day-label">${JOURS[d.getDay()]}<small>${d.getDate()}</small></div><div class="events">` +
+      items.map(({ e, multi, first, dayN }) => {
+        const s = sportOf(e.sport);
+        const url = link(e);
+        const time = e.heure_fr && first ? `<time>${e.heure_fr}</time>` : `<time class="none">${multi ? "J" + dayN : "—"}</time>`;
+        const span = multi ? ` · du ${e.debut.slice(8)}/${e.debut.slice(5, 7)} au ${e.fin.slice(8)}/${e.fin.slice(5, 7)}` : "";
+        const tvName = esc(e.diffuseur_fr.replace(" (clair)", ""));
+        return `<article class="ev" style="--c:var(${s.c})">${time}<span class="stripe"></span><div>
+          <h3>${esc(title(e))}</h3>
+          <div class="meta">${esc(e.circuit)} · ${gender(e.genre)} · ${esc(e.pays)}${span}</div>
+          <div class="tv">📺 ${url ? `<a href="${url}" target="_blank" rel="noopener">${tvName}</a>` : tvName}
+            <span class="pill ${e.acces.startsWith("gratuit") ? "free" : "paid"}">${e.acces.startsWith("gratuit") ? "en clair" : e.acces}</span>${reliability(e)}</div>
+        </div></article>`;
+      }).join("") + `</div></section>`;
+  }
+  el.innerHTML = html;
+}
+
+function renderStats() {
+  const today = iso(new Date());
+  const up = EVENTS.filter(e => e.fin >= today);
+  const week = new Date(); week.setDate(week.getDate() + 7);
+  const thisWeek = up.filter(e => e.debut <= iso(week)).length;
+  const free = up.filter(e => e.acces.startsWith("gratuit")).length;
+  document.getElementById("stats").innerHTML = `<div><b>${up.length}</b>épreuves</div><div><b>${thisWeek}</b>sur 7 jours</div><div><b>${free}</b>en clair</div>`;
+}
+
+function renderFeeds() {
+  const onPages = location.hostname.endsWith("github.io");
+  const base = onPages ? new URL(".", location.href).href : "https://driplo.github.io/sport-alertes/";
+  const all = [{ label: "Tous les sports", c: "--accent", feed: "calendar.ics" }, ...SPORTS];
+  document.getElementById("feeds").innerHTML = all.map(s => `<div class="feed"><span><span class="dot" style="width:9px;height:9px;border-radius:50%;background:var(${s.c})"></span>${s.label}</span><button data-url="${base}${s.feed}">Copier l'adresse</button></div>`).join("");
+  document.getElementById("url-note").textContent = onPages ? `Adresses de la forme ${base}calendar.ics` : `Une fois le site publié sur GitHub Pages, les adresses seront de la forme ${base}calendar.ics (remplace driplo).`;
+}
+
+document.addEventListener("click", async ev => {
+  const b = ev.target.closest("button");
+  if (!b) return;
+  if (b.dataset.sport) {
+    const k = b.dataset.sport;
+    state.sports.has(k) ? state.sports.delete(k) : state.sports.add(k);
+    if (!state.sports.size) SPORTS.forEach(s => state.sports.add(s.key));
+    store.set("ge-sports", [...state.sports]);
+  } else if (b.dataset.disc) {
+    state.disc = b.dataset.disc; store.set("ge-disc", state.disc);
+  } else if (b.id === "free") {
+    state.freeOnly = !state.freeOnly; store.set("ge-free", state.freeOnly);
+  } else if (b.id === "today") {
+    const first = document.querySelector(".day"); if (first) first.scrollIntoView(); return;
+  } else if (b.dataset.url) {
+    try { await navigator.clipboard.writeText(b.dataset.url); b.textContent = "Copiée ✓"; }
+    catch { b.textContent = b.dataset.url; }
+    setTimeout(() => b.textContent = "Copier l'adresse", 2500); return;
+  } else return;
+  renderFilters(); renderList();
+});
+
+fetch("events.json").then(r => { if (!r.ok) throw new Error(r.status); return r.json(); }).then(data => {
+  EVENTS = data; renderStats(); renderFilters(); renderList(); renderFeeds();
+}).catch(() => {
+  document.getElementById("list").innerHTML = '<p class="empty">Le programme n\'a pas pu être chargé : le fichier events.json est introuvable à côté de cette page.</p>';
+  renderFeeds();
+});
+</script>
+
+</body>
+</html>

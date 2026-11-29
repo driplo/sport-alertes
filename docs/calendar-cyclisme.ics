@@ -1,0 +1,1639 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//sport-alertes//FR
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Sport à la TV · Cyclisme
+X-WR-TIMEZONE:Europe/Paris
+REFRESH-INTERVAL;VALUE=DURATION:PT6H
+X-PUBLISHED-TTL:PT6H
+BEGIN:VTIMEZONE
+TZID:Europe/Paris
+BEGIN:DAYLIGHT
+TZOFFSETFROM:+0100
+TZOFFSETTO:+0200
+TZNAME:CEST
+DTSTART:19700329T020000
+RRULE:FREQ=YEARLY;BYMONTH=3;BYDAY=-1SU
+END:DAYLIGHT
+BEGIN:STANDARD
+TZOFFSETFROM:+0200
+TZOFFSETTO:+0100
+TZNAME:CET
+DTSTART:19701025T030000
+RRULE:FREQ=YEARLY;BYMONTH=10;BYDAY=-1SU
+END:STANDARD
+END:VTIMEZONE
+BEGIN:VEVENT
+UID:evt-0003@sport-alertes
+DTSTAMP:20261129T115612Z
+DTSTART;VALUE=DATE:20261129
+DTEND;VALUE=DATE:20261130
+TRANSP:TRANSPARENT
+SUMMARY:🚴 Coupe du monde UCI · Tábor — Max/Eurosport 💳
+LOCATION:Tábor\, Tchéquie
+DESCRIPTION:Cyclisme · Cyclo-cross · Coupe du monde UCI\nÉpreuve : Cours
+ e élite\nDiffusion : Max/Eurosport (payant)\nFiabilité : à confirmer\nH
+ oraire : non publié\nRegarder : https://www.eurosport.fr/\nSource : sporz
+ a.be calendrier 2026-27 + cyclo-cross.fr (TV France au 29/10/2026)
+CATEGORIES:Cyclisme
+URL:https://www.eurosport.fr/
+END:VEVENT
+BEGIN:VEVENT
+UID:evt-0013@sport-alertes
+DTSTAMP:20261129T115612Z
+DTSTART;VALUE=DATE:20261206
+DTEND;VALUE=DATE:20261207
+TRANSP:TRANSPARENT
+SUMMARY:🚴 Superprestige · Ruddervoorde — Eurosport 2 (Max) 💳
+LOCATION:Ruddervoorde\, Belgique
+DESCRIPTION:Cyclisme · Cyclo-cross · Superprestige\nÉpreuve : Course él
+ ite\nDiffusion : Eurosport 2 (Max) (payant)\nFiabilité : confirmé\nHorai
+ re : non publié\nRegarder : https://www.eurosport.fr/\nSource : sporza.be
+  calendrier 2026-27 + cyclo-cross.fr (TV France au 29/10/2026)
+CATEGORIES:Cyclisme
+URL:https://www.eurosport.fr/
+END:VEVENT
+BEGIN:VEVENT
+UID:evt-0020@sport-alertes
+DTSTAMP:20261129T115612Z
+DTSTART;VALUE=DATE:20261212
+DTEND;VALUE=DATE:20261214
+TRANSP:TRANSPARENT
+SUMMARY:🚴 Manches 5 et 6 · Saint-Prouant — Pas de direct annoncé (V
+ élo+TV FFC ?) ❔
+LOCATION:Saint-Prouant\, France
+DESCRIPTION:Cyclisme · Cyclo-cross · Coupe de France FFC\nÉpreuve : Manc
+ hes 5 et 6\nDiffusion : Pas de direct annoncé (Vélo+TV FFC ?) (inconnu)\
+ nFiabilité : à confirmer\nHoraire : non publié\nSource : dicodusport.fr
+  + cyclo-cross.fr
+CATEGORIES:Cyclisme
+END:VEVENT
+BEGIN:VEVENT
+UID:evt-0025@sport-alertes
+DTSTAMP:20261129T115612Z
+DTSTART;VALUE=DATE:20261213
+DTEND;VALUE=DATE:20261214
+TRANSP:TRANSPARENT
+SUMMARY:🚴 Coupe du monde UCI · Glasgow — Max/Eurosport 💳
+LOCATION:Glasgow\, Royaume-Uni
+DESCRIPTION:Cyclisme · Cyclo-cross · Coupe du monde UCI\nÉpreuve : Cours
+ e élite\nDiffusion : Max/Eurosport (payant)\nFiabilité : à confirmer\nH
+ oraire : non publié\nRegarder : https://www.eurosport.fr/\nSource : sporz
+ a.be calendrier 2026-27 + cyclo-cross.fr (TV France au 29/10/2026)
+CATEGORIES:Cyclisme
+URL:https://www.eurosport.fr/
+END:VEVENT
+BEGIN:VEVENT
+UID:evt-0027@sport-alertes
+DTSTAMP:20261129T115612Z
+DTSTART;VALUE=DATE:20261217
+DTEND;VALUE=DATE:20261218
+TRANSP:TRANSPARENT
+SUMMARY:🚴 HG Cross · Mol — Max 💳
+LOCATION:Mol\, Belgique
+DESCRIPTION:Cyclisme · Cyclo-cross · HG Cross\nÉpreuve : Course élite\n
+ Diffusion : Max (payant)\nFiabilité : à confirmer\nHoraire : non publié
+ \nRegarder : https://www.hbomax.com/fr/fr\nSource : sporza.be calendrier 2
+ 026-27 + cyclo-cross.fr (TV France au 29/10/2026)
+CATEGORIES:Cyclisme
+URL:https://www.hbomax.com/fr/fr
+END:VEVENT
+BEGIN:VEVENT
+UID:evt-0028@sport-alertes
+DTSTAMP:20261129T115612Z
+DTSTART;VALUE=DATE:20261219
+DTEND;VALUE=DATE:20261220
+TRANSP:TRANSPARENT
+SUMMARY:🚴 Coupe du monde UCI · Anvers — Max/Eurosport 💳
+LOCATION:Anvers\, Belgique
+DESCRIPTION:Cyclisme · Cyclo-cross · Coupe du monde UCI\nÉpreuve : Cours
+ e élite\nDiffusion : Max/Eurosport (payant)\nFiabilité : à confirmer\nH
+ oraire : non publié\nRegarder : https://www.eurosport.fr/\nSource : sporz
+ a.be calendrier 2026-27 + cyclo-cross.fr (TV France au 29/10/2026)
+CATEGORIES:Cyclisme
+URL:https://www.eurosport.fr/
+END:VEVENT
+BEGIN:VEVENT
+UID:evt-0029@sport-alertes
+DTSTAMP:20261129T115612Z
+DTSTART;VALUE=DATE:20261220
+DTEND;VALUE=DATE:20261221
+TRANSP:TRANSPARENT
+SUMMARY:🚴 Coupe du monde UCI · Koksijde — Max/Eurosport 💳
+LOCATION:Koksijde\, Belgique
+DESCRIPTION:Cyclisme · Cyclo-cross · Coupe du monde UCI\nÉpreuve : Cours
+ e élite\nDiffusion : Max/Eurosport (payant)\nFiabilité : à confirmer\nH
+ oraire : non publié\nRegarder : https://www.eurosport.fr/\nSource : sporz
+ a.be calendrier 2026-27 + cyclo-cross.fr (TV France au 29/10/2026)
+CATEGORIES:Cyclisme
+URL:https://www.eurosport.fr/
+END:VEVENT
+BEGIN:VEVENT
+UID:evt-0030@sport-alertes
+DTSTAMP:20261129T115612Z
+DTSTART;VALUE=DATE:20261222
+DTEND;VALUE=DATE:20261223
+TRANSP:TRANSPARENT
+SUMMARY:🚴 X²O Badkamers Trofee · Hofstade — Max 💳
+LOCATION:Hofstade\, Belgique
+DESCRIPTION:Cyclisme · Cyclo-cross · X²O Badkamers Trofee\nÉpreuve : Co
+ urse élite\nDiffusion : Max (payant)\nFiabilité : à confirmer\nHoraire 
+ : non publié\nRegarder : https://www.hbomax.com/fr/fr\nSource : sporza.be
+  calendrier 2026-27 + cyclo-cross.fr (TV France au 29/10/2026)
+CATEGORIES:Cyclisme
+URL:https://www.hbomax.com/fr/fr
+END:VEVENT
+BEGIN:VEVENT
+UID:evt-0031@sport-alertes
+DTSTAMP:20261129T115612Z
+DTSTART;VALUE=DATE:20261223
+DTEND;VALUE=DATE:20261224
+TRANSP:TRANSPARENT
+SUMMARY:🚴 X²O Badkamers Trofee · Loenhout — Max 💳
+LOCATION:Loenhout\, Belgique
+DESCRIPTION:Cyclisme · Cyclo-cross · X²O Badkamers Trofee\nÉpreuve : Co
+ urse élite\nDiffusion : Max (payant)\nFiabilité : à confirmer\nHoraire 
+ : non publié\nRegarder : https://www.hbomax.com/fr/fr\nSource : sporza.be
+  calendrier 2026-27 + cyclo-cross.fr (TV France au 29/10/2026)
+CATEGORIES:Cyclisme
+URL:https://www.hbomax.com/fr/fr
+END:VEVENT
+BEGIN:VEVENT
+UID:evt-0032@sport-alertes
+DTSTAMP:20261129T115612Z
+DTSTART;VALUE=DATE:20261225
+DTEND;VALUE=DATE:20261226
+TRANSP:TRANSPARENT
+SUMMARY:🚴 Superprestige · Heusden-Zolder — Eurosport 1 (Max) 💳
+LOCATION:Heusden-Zolder\, Belgique
+DESCRIPTION:Cyclisme · Cyclo-cross · Superprestige\nÉpreuve : Course él
+ ite\nDiffusion : Eurosport 1 (Max) (payant)\nFiabilité : confirmé\nHorai
+ re : non publié\nRegarder : https://www.eurosport.fr/\nSource : sporza.be
+  calendrier 2026-27 + cyclo-cross.fr (TV France au 29/10/2026)
+CATEGORIES:Cyclisme
+URL:https://www.eurosport.fr/
+END:VEVENT
+BEGIN:VEVENT
+UID:evt-0033@sport-alertes
+DTSTAMP:20261129T115612Z
+DTSTART;VALUE=DATE:20261226
+DTEND;VALUE=DATE:20261227
+TRANSP:TRANSPARENT
+SUMMARY:🚴 Coupe du monde UCI · Gavere — Max/Eurosport 💳
+LOCATION:Gavere\, Belgique
+DESCRIPTION:Cyclisme · Cyclo-cross · Coupe du monde UCI\nÉpreuve : Cours
+ e élite\nDiffusion : Max/Eurosport (payant)\nFiabilité : à confirmer\nH
+ oraire : non publié\nRegarder : https://www.eurosport.fr/\nSource : sporz
+ a.be calendrier 2026-27 + cyclo-cross.fr (TV France au 29/10/2026)
+CATEGORIES:Cyclisme
+URL:https://www.eurosport.fr/
+END:VEVENT
+BEGIN:VEVENT
+UID:evt-0034@sport-alertes
+DTSTAMP:20261129T115612Z
+DTSTART;VALUE=DATE:20261227
+DTEND;VALUE=DATE:20261228
+TRANSP:TRANSPARENT
+SUMMARY:🚴 Coupe du monde UCI · Namur — Max/Eurosport 💳
+LOCATION:Namur\, Belgique
+DESCRIPTION:Cyclisme · Cyclo-cross · Coupe du monde UCI\nÉpreuve : Cours
+ e élite\nDiffusion : Max/Eurosport (payant)\nFiabilité : à confirmer\nH
+ oraire : non publié\nRegarder : https://www.eurosport.fr/\nSource : sporz
+ a.be calendrier 2026-27 + cyclo-cross.fr (TV France au 29/10/2026)
+CATEGORIES:Cyclisme
+URL:https://www.eurosport.fr/
+END:VEVENT
+BEGIN:VEVENT
+UID:evt-0035@sport-alertes
+DTSTAMP:20261129T115612Z
+DTSTART;VALUE=DATE:20261229
+DTEND;VALUE=DATE:20261230
+TRANSP:TRANSPARENT
+SUMMARY:🚴 Coupe du monde UCI · Besançon — Non communiqué (clair pos
+ sible) ❔
+LOCATION:Besançon\, France
+DESCRIPTION:Cyclisme · Cyclo-cross · Coupe du monde UCI\nÉpreuve : Cours
+ e élite\nDiffusion : Non communiqué (clair possible) (inconnu)\nFiabilit
+ é : à confirmer\nHoraire : non publié\nSource : sporza.be calendrier 20
+ 26-27 + cyclo-cross.fr (TV France au 29/10/2026)
+CATEGORIES:Cyclisme
+END:VEVENT
+BEGIN:VEVENT
+UID:evt-0036@sport-alertes
+DTSTAMP:20261129T115612Z
+DTSTART;VALUE=DATE:20261230
+DTEND;VALUE=DATE:20261231
+TRANSP:TRANSPARENT
+SUMMARY:🚴 Superprestige · Diegem — Eurosport 1 (Max) 💳
+LOCATION:Diegem\, Belgique
+DESCRIPTION:Cyclisme · Cyclo-cross · Superprestige\nÉpreuve : Course él
+ ite\nDiffusion : Eurosport 1 (Max) (payant)\nFiabilité : confirmé\nHorai
+ re : non publié\nRegarder : https://www.eurosport.fr/\nSource : sporza.be
+  calendrier 2026-27 + cyclo-cross.fr (TV France au 29/10/2026)
+CATEGORIES:Cyclisme
+URL:https://www.eurosport.fr/
+END:VEVENT
+BEGIN:VEVENT
+UID:evt-0037@sport-alertes
+DTSTAMP:20261129T115612Z
+DTSTART;VALUE=DATE:20270101
+DTEND;VALUE=DATE:20270102
+TRANSP:TRANSPARENT
+SUMMARY:🚴 X²O Badkamers Trofee · Baal — Max 💳
+LOCATION:Baal\, Belgique
+DESCRIPTION:Cyclisme · Cyclo-cross · X²O Badkamers Trofee\nÉpreuve : Co
+ urse élite\nDiffusion : Max (payant)\nFiabilité : à confirmer\nHoraire 
+ : non publié\nRegarder : https://www.hbomax.com/fr/fr\nSource : sporza.be
+  calendrier 2026-27 + cyclo-cross.fr (TV France au 29/10/2026)
+CATEGORIES:Cyclisme
+URL:https://www.hbomax.com/fr/fr
+END:VEVENT
+BEGIN:VEVENT
+UID:evt-0041@sport-alertes
+DTSTAMP:20261129T115612Z
+DTSTART;VALUE=DATE:20270102
+DTEND;VALUE=DATE:20270103
+TRANSP:TRANSPARENT
+SUMMARY:🚴 Superprestige · Gullegem — Eurosport 2 (Max) 💳
+LOCATION:Gullegem\, Belgique
+DESCRIPTION:Cyclisme · Cyclo-cross · Superprestige\nÉpreuve : Course él
+ ite\nDiffusion : Eurosport 2 (Max) (payant)\nFiabilité : confirmé\nHorai
+ re : non publié\nRegarder : https://www.eurosport.fr/\nSource : sporza.be
+  calendrier 2026-27 + cyclo-cross.fr (TV France au 29/10/2026)
+CATEGORIES:Cyclisme
+URL:https://www.eurosport.fr/
+END:VEVENT
+BEGIN:VEVENT
+UID:evt-0045@sport-alertes
+DTSTAMP:20261129T115612Z
+DTSTART;VALUE=DATE:20270103
+DTEND;VALUE=DATE:20270104
+TRANSP:TRANSPARENT
+SUMMARY:🚴 Coupe du monde UCI · Zonhoven — Max/Eurosport 💳
+LOCATION:Zonhoven\, Belgique
+DESCRIPTION:Cyclisme · Cyclo-cross · Coupe du monde UCI\nÉpreuve : Cours
+ e élite\nDiffusion : Max/Eurosport (payant)\nFiabilité : à confirmer\nH
+ oraire : non publié\nRegarder : https://www.eurosport.fr/\nSource : sporz
+ a.be calendrier 2026-27 + cyclo-cross.fr (TV France au 29/10/2026)
+CATEGORIES:Cyclisme
+URL:https://www.eurosport.fr/
+END:VEVENT
+BEGIN:VEVENT
+UID:evt-0054@sport-alertes
+DTSTAMP:20261129T115612Z
+DTSTART;VALUE=DATE:20270109
+DTEND;VALUE=DATE:20270110
+TRANSP:TRANSPARENT
+SUMMARY:🚴 Championnats de Belgique · Bilzen — Sporza (géobloqué) 
+ ❔
+LOCATION:Bilzen\, Belgique
+DESCRIPTION:Cyclisme · Cyclo-cross · Championnats de Belgique\nÉpreuve :
+  Course élite\nDiffusion : Sporza (géobloqué) (inconnu)\nFiabilité : p
+ robable\nHoraire : non publié\nRegarder : https://sporza.be/nl/categorie/
+ wielrennen/veldrijden/\nSource : sporza.be calendrier 2026-27 + cyclo-cros
+ s.fr (TV France au 29/10/2026)
+CATEGORIES:Cyclisme
+URL:https://sporza.be/nl/categorie/wielrennen/veldrijden/
+END:VEVENT
+BEGIN:VEVENT
+UID:evt-0055@sport-alertes
+DTSTAMP:20261129T115612Z
+DTSTART;VALUE=DATE:20270109
+DTEND;VALUE=DATE:20270111
+TRANSP:TRANSPARENT
+SUMMARY:🚴 Championnats de France · Quelneuc — France TV (environ 70 m
+ in de direct) 🆓
+LOCATION:Quelneuc\, France
+DESCRIPTION:Cyclisme · Cyclo-cross · Championnats de France\nÉpreuve : C
+ hampionnats de France\nDiffusion : France TV (environ 70 min de direct) (g
+ ratuit)\nFiabilité : à confirmer\nHoraire : non publié\nRegarder : http
+ s://www.france.tv/sport/\nSource : dicodusport.fr + cif-ffc.fr
+CATEGORIES:Cyclisme
+URL:https://www.france.tv/sport/
+END:VEVENT
+BEGIN:VEVENT
+UID:evt-0066@sport-alertes
+DTSTAMP:20261129T115612Z
+DTSTART;VALUE=DATE:20270117
+DTEND;VALUE=DATE:20270118
+TRANSP:TRANSPARENT
+SUMMARY:🚴 Coupe du monde UCI · Benidorm — Max/Eurosport 💳
+LOCATION:Benidorm\, Espagne
+DESCRIPTION:Cyclisme · Cyclo-cross · Coupe du monde UCI\nÉpreuve : Cours
+ e élite\nDiffusion : Max/Eurosport (payant)\nFiabilité : à confirmer\nH
+ oraire : non publié\nRegarder : https://www.eurosport.fr/\nSource : sporz
+ a.be calendrier 2026-27 + cyclo-cross.fr (TV France au 29/10/2026)
+CATEGORIES:Cyclisme
+URL:https://www.eurosport.fr/
+END:VEVENT
+BEGIN:VEVENT
+UID:evt-0067@sport-alertes
+DTSTAMP:20261129T115612Z
+DTSTART;VALUE=DATE:20270119
+DTEND;VALUE=DATE:20270125
+TRANSP:TRANSPARENT
+SUMMARY:🚴 Tour Down Under (course par étapes) (H) — Eurosport/Max 
+ 💳
+LOCATION:Tour Down Under\, Australie
+DESCRIPTION:Cyclisme · Route · UCI WorldTour\nÉpreuve : Tour Down Under 
+ (course par étapes)\nDiffusion : Eurosport/Max (payant)\nFiabilité : pro
+ bable\nHoraire : non publié\nRegarder : https://www.eurosport.fr/\nSource
+  : wikipedia 2027 UCI World Tour
+CATEGORIES:Cyclisme
+URL:https://www.eurosport.fr/
+END:VEVENT
+BEGIN:VEVENT
+UID:evt-0070@sport-alertes
+DTSTAMP:20261129T115612Z
+DTSTART;VALUE=DATE:20270122
+DTEND;VALUE=DATE:20270125
+TRANSP:TRANSPARENT
+SUMMARY:🚴 Tour Down Under (F) (course par étapes) — Eurosport/Max 
+ 💳
+LOCATION:Tour Down Under (F)\, Australie
+DESCRIPTION:Cyclisme · Route · UCI Women's WorldTour\nÉpreuve : Tour Dow
+ n Under (F) (course par étapes)\nDiffusion : Eurosport/Max (payant)\nFiab
+ ilité : probable\nHoraire : non publié\nRegarder : https://www.eurosport
+ .fr/\nSource : cyclingnews.com 06/06/2026
+CATEGORIES:Cyclisme
+URL:https://www.eurosport.fr/
+END:VEVENT
+BEGIN:VEVENT
+UID:evt-0074@sport-alertes
+DTSTAMP:20261129T115612Z
+DTSTART;VALUE=DATE:20270123
+DTEND;VALUE=DATE:20270124
+TRANSP:TRANSPARENT
+SUMMARY:🚴 Coupe du monde UCI · Hamme — Max/Eurosport 💳
+LOCATION:Hamme\, Belgique
+DESCRIPTION:Cyclisme · Cyclo-cross · Coupe du monde UCI\nÉpreuve : Cours
+ e élite\nDiffusion : Max/Eurosport (payant)\nFiabilité : à confirmer\nH
+ oraire : non publié\nRegarder : https://www.eurosport.fr/\nSource : sporz
+ a.be calendrier 2026-27 + cyclo-cross.fr (TV France au 29/10/2026)
+CATEGORIES:Cyclisme
+URL:https://www.eurosport.fr/
+END:VEVENT
+BEGIN:VEVENT
+UID:evt-0078@sport-alertes
+DTSTAMP:20261129T115612Z
+DTSTART;VALUE=DATE:20270124
+DTEND;VALUE=DATE:20270125
+TRANSP:TRANSPARENT
+SUMMARY:🚴 Coupe du monde UCI · Hoogerheide — Max/Eurosport 💳
+LOCATION:Hoogerheide\, Pays-Bas
+DESCRIPTION:Cyclisme · Cyclo-cross · Coupe du monde UCI\nÉpreuve : Cours
+ e élite\nDiffusion : Max/Eurosport (payant)\nFiabilité : à confirmer\nH
+ oraire : non publié\nRegarder : https://www.eurosport.fr/\nSource : sporz
+ a.be calendrier 2026-27 + cyclo-cross.fr (TV France au 29/10/2026)
+CATEGORIES:Cyclisme
+URL:https://www.eurosport.fr/
+END:VEVENT
+BEGIN:VEVENT
+UID:evt-0080@sport-alertes
+DTSTAMP:20261129T115612Z
+DTSTART;VALUE=DATE:20270129
+DTEND;VALUE=DATE:20270201
+TRANSP:TRANSPARENT
+SUMMARY:🚴 Mondiaux (toutes catégories) · Ostende — France TV / L'Éq
+ uipe + Eurosport/Max 🆓
+LOCATION:Ostende\, Belgique
+DESCRIPTION:Cyclisme · Cyclo-cross · Championnats du monde\nÉpreuve : Mo
+ ndiaux (toutes catégories)\nDiffusion : France TV / L'Équipe + Eurosport
+ /Max (gratuit)\nFiabilité : à confirmer\nHoraire : non publié\nRegarder
+  : https://www.france.tv/sport/\nSource : sporza.be calendrier 2026-27 + c
+ yclo-cross.fr (TV France au 29/10/2026)
+CATEGORIES:Cyclisme
+URL:https://www.france.tv/sport/
+END:VEVENT
+BEGIN:VEVENT
+UID:evt-0082@sport-alertes
+DTSTAMP:20261129T115612Z
+DTSTART;VALUE=DATE:20270130
+DTEND;VALUE=DATE:20270131
+TRANSP:TRANSPARENT
+SUMMARY:🚴 Cadel Evans Great Ocean Road Race (F) (classique) — Eurospor
+ t/Max 💳
+LOCATION:Cadel Evans Great Ocean Road Race (F)\, Australie
+DESCRIPTION:Cyclisme · Route · UCI Women's WorldTour\nÉpreuve : Cadel Ev
+ ans Great Ocean Road Race (F) (classique)\nDiffusion : Eurosport/Max (paya
+ nt)\nFiabilité : probable\nHoraire : non publié\nRegarder : https://www.
+ eurosport.fr/\nSource : cyclingnews.com 06/06/2026
+CATEGORIES:Cyclisme
+URL:https://www.eurosport.fr/
+END:VEVENT
+BEGIN:VEVENT
+UID:evt-0084@sport-alertes
+DTSTAMP:20261129T115612Z
+DTSTART;VALUE=DATE:20270131
+DTEND;VALUE=DATE:20270201
+TRANSP:TRANSPARENT
+SUMMARY:🚴 Cadel Evans Great Ocean Road Race (classique) (H) — Eurospor
+ t/Max 💳
+LOCATION:Cadel Evans Great Ocean Road Race\, Australie
+DESCRIPTION:Cyclisme · Route · UCI WorldTour\nÉpreuve : Cadel Evans Grea
+ t Ocean Road Race (classique)\nDiffusion : Eurosport/Max (payant)\nFiabili
+ té : probable\nHoraire : non publié\nRegarder : https://www.eurosport.fr
+ /\nSource : wikipedia 2027 UCI World Tour
+CATEGORIES:Cyclisme
+URL:https://www.eurosport.fr/
+END:VEVENT
+BEGIN:VEVENT
+UID:evt-0086@sport-alertes
+DTSTAMP:20261129T115612Z
+DTSTART;VALUE=DATE:20270203
+DTEND;VALUE=DATE:20270204
+TRANSP:TRANSPARENT
+SUMMARY:🚴 HG Cross · Maldegem — Max 💳
+LOCATION:Maldegem\, Belgique
+DESCRIPTION:Cyclisme · Cyclo-cross · HG Cross\nÉpreuve : Course élite\n
+ Diffusion : Max (payant)\nFiabilité : à confirmer\nHoraire : non publié
+ \nRegarder : https://www.hbomax.com/fr/fr\nSource : sporza.be calendrier 2
+ 026-27 + cyclo-cross.fr (TV France au 29/10/2026)
+CATEGORIES:Cyclisme
+URL:https://www.hbomax.com/fr/fr
+END:VEVENT
+BEGIN:VEVENT
+UID:evt-0087@sport-alertes
+DTSTAMP:20261129T115612Z
+DTSTART;VALUE=DATE:20270203
+DTEND;VALUE=DATE:20270207
+TRANSP:TRANSPARENT
+SUMMARY:🚴 UAE Tour Women (course par étapes) (F) — Eurosport/Max 💳
+LOCATION:UAE Tour Women\, Émirats arabes unis
+DESCRIPTION:Cyclisme · Route · UCI Women's WorldTour\nÉpreuve : UAE Tour
+  Women (course par étapes)\nDiffusion : Eurosport/Max (payant)\nFiabilit
+ é : probable\nHoraire : non publié\nRegarder : https://www.eurosport.fr/
+ \nSource : cyclingnews.com 06/06/2026
+CATEGORIES:Cyclisme
+URL:https://www.eurosport.fr/
+END:VEVENT
+BEGIN:VEVENT
+UID:evt-0088@sport-alertes
+DTSTAMP:20261129T115612Z
+DTSTART;VALUE=DATE:20270207
+DTEND;VALUE=DATE:20270208
+TRANSP:TRANSPARENT
+SUMMARY:🚴 X²O Badkamers Trofee · Lille — Max 💳
+LOCATION:Lille\, France
+DESCRIPTION:Cyclisme · Cyclo-cross · X²O Badkamers Trofee\nÉpreuve : Co
+ urse élite\nDiffusion : Max (payant)\nFiabilité : à confirmer\nHoraire 
+ : non publié\nRegarder : https://www.hbomax.com/fr/fr\nSource : sporza.be
+  calendrier 2026-27 + cyclo-cross.fr (TV France au 29/10/2026)
+CATEGORIES:Cyclisme
+URL:https://www.hbomax.com/fr/fr
+END:VEVENT
+BEGIN:VEVENT
+UID:evt-0093@sport-alertes
+DTSTAMP:20261129T115612Z
+DTSTART;VALUE=DATE:20270213
+DTEND;VALUE=DATE:20270214
+TRANSP:TRANSPARENT
+SUMMARY:🚴 HG Cross · Sint-Niklaas — Max 💳
+LOCATION:Sint-Niklaas\, Belgique
+DESCRIPTION:Cyclisme · Cyclo-cross · HG Cross\nÉpreuve : Course élite\n
+ Diffusion : Max (payant)\nFiabilité : à confirmer\nHoraire : non publié
+ \nRegarder : https://www.hbomax.com/fr/fr\nSource : sporza.be calendrier 2
+ 026-27 + cyclo-cross.fr (TV France au 29/10/2026)
+CATEGORIES:Cyclisme
+URL:https://www.hbomax.com/fr/fr
+END:VEVENT
+BEGIN:VEVENT
+UID:evt-0098@sport-alertes
+DTSTAMP:20261129T115612Z
+DTSTART;VALUE=DATE:20270214
+DTEND;VALUE=DATE:20270215
+TRANSP:TRANSPARENT
+SUMMARY:🚴 X²O Badkamers Trofee · Bruxelles — Max 💳
+LOCATION:Bruxelles\, Belgique
+DESCRIPTION:Cyclisme · Cyclo-cross · X²O Badkamers Trofee\nÉpreuve : Co
+ urse élite\nDiffusion : Max (payant)\nFiabilité : à confirmer\nHoraire 
+ : non publié\nRegarder : https://www.hbomax.com/fr/fr\nSource : sporza.be
+  calendrier 2026-27 + cyclo-cross.fr (TV France au 29/10/2026)
+CATEGORIES:Cyclisme
+URL:https://www.hbomax.com/fr/fr
+END:VEVENT
+BEGIN:VEVENT
+UID:evt-0100@sport-alertes
+DTSTAMP:20261129T115612Z
+DTSTART;VALUE=DATE:20270215
+DTEND;VALUE=DATE:20270222
+TRANSP:TRANSPARENT
+SUMMARY:🚴 UAE Tour (course par étapes) (H) — Eurosport/Max 💳
+LOCATION:UAE Tour\, Émirats arabes unis
+DESCRIPTION:Cyclisme · Route · UCI WorldTour\nÉpreuve : UAE Tour (course
+  par étapes)\nDiffusion : Eurosport/Max (payant)\nFiabilité : probable\n
+ Horaire : non publié\nRegarder : https://www.eurosport.fr/\nSource : wiki
+ pedia 2027 UCI World Tour
+CATEGORIES:Cyclisme
+URL:https://www.eurosport.fr/
+END:VEVENT
+BEGIN:VEVENT
+UID:evt-0110@sport-alertes
+DTSTAMP:20261129T115612Z
+DTSTART;VALUE=DATE:20270227
+DTEND;VALUE=DATE:20270228
+TRANSP:TRANSPARENT
+SUMMARY:🚴 Omloop Het Nieuwsblad (classique) (H) — Eurosport/Max 💳
+LOCATION:Omloop Het Nieuwsblad\, Belgique
+DESCRIPTION:Cyclisme · Route · UCI WorldTour\nÉpreuve : Omloop Het Nieuw
+ sblad (classique)\nDiffusion : Eurosport/Max (payant)\nFiabilité : probab
+ le\nHoraire : non publié\nRegarder : https://www.eurosport.fr/\nSource : 
+ wikipedia 2027 UCI World Tour
+CATEGORIES:Cyclisme
+URL:https://www.eurosport.fr/
+END:VEVENT
+BEGIN:VEVENT
+UID:evt-0111@sport-alertes
+DTSTAMP:20261129T115612Z
+DTSTART;VALUE=DATE:20270227
+DTEND;VALUE=DATE:20270228
+TRANSP:TRANSPARENT
+SUMMARY:🚴 Omloop Nieuwsblad (F) (classique) — Eurosport/Max 💳
+LOCATION:Omloop Nieuwsblad (F)\, Belgique
+DESCRIPTION:Cyclisme · Route · UCI Women's WorldTour\nÉpreuve : Omloop N
+ ieuwsblad (F) (classique)\nDiffusion : Eurosport/Max (payant)\nFiabilité 
+ : probable\nHoraire : non publié\nRegarder : https://www.eurosport.fr/\nS
+ ource : cyclingnews.com 06/06/2026
+CATEGORIES:Cyclisme
+URL:https://www.eurosport.fr/
+END:VEVENT
+BEGIN:VEVENT
+UID:evt-0124@sport-alertes
+DTSTAMP:20261129T115612Z
+DTSTART;VALUE=DATE:20270306
+DTEND;VALUE=DATE:20270307
+TRANSP:TRANSPARENT
+SUMMARY:🚴 Strade Bianche (classique) (H) — Eurosport/Max 💳
+LOCATION:Strade Bianche\, Italie
+DESCRIPTION:Cyclisme · Route · UCI WorldTour\nÉpreuve : Strade Bianche (
+ classique)\nDiffusion : Eurosport/Max (payant)\nFiabilité : probable\nHor
+ aire : non publié\nRegarder : https://www.eurosport.fr/\nSource : wikiped
+ ia 2027 UCI World Tour
+CATEGORIES:Cyclisme
+URL:https://www.eurosport.fr/
+END:VEVENT
+BEGIN:VEVENT
+UID:evt-0125@sport-alertes
+DTSTAMP:20261129T115612Z
+DTSTART;VALUE=DATE:20270306
+DTEND;VALUE=DATE:20270307
+TRANSP:TRANSPARENT
+SUMMARY:🚴 Strade Bianche Donne (classique) (F) — Eurosport/Max 💳
+LOCATION:Strade Bianche Donne\, Italie
+DESCRIPTION:Cyclisme · Route · UCI Women's WorldTour\nÉpreuve : Strade B
+ ianche Donne (classique)\nDiffusion : Eurosport/Max (payant)\nFiabilité :
+  probable\nHoraire : non publié\nRegarder : https://www.eurosport.fr/\nSo
+ urce : cyclingnews.com 06/06/2026
+CATEGORIES:Cyclisme
+URL:https://www.eurosport.fr/
+END:VEVENT
+BEGIN:VEVENT
+UID:evt-0129@sport-alertes
+DTSTAMP:20261129T115612Z
+DTSTART;VALUE=DATE:20270307
+DTEND;VALUE=DATE:20270315
+TRANSP:TRANSPARENT
+SUMMARY:🚴 Paris–Nice (course par étapes) (H) — France TV + Eurospor
+ t/Max 🆓
+LOCATION:Paris–Nice\, France
+DESCRIPTION:Cyclisme · Route · UCI WorldTour\nÉpreuve : Paris–Nice (co
+ urse par étapes)\nDiffusion : France TV + Eurosport/Max (gratuit)\nFiabil
+ ité : probable (accord France TV–ASO 2026-2030)\nHoraire : non publié\
+ nRegarder : https://www.france.tv/sport/\nSource : wikipedia 2027 UCI Worl
+ d Tour
+CATEGORIES:Cyclisme
+URL:https://www.france.tv/sport/
+END:VEVENT
+BEGIN:VEVENT
+UID:evt-0130@sport-alertes
+DTSTAMP:20261129T115612Z
+DTSTART;VALUE=DATE:20270308
+DTEND;VALUE=DATE:20270315
+TRANSP:TRANSPARENT
+SUMMARY:🚴 Tirreno–Adriatico (course par étapes) (H) — Eurosport/Max
+  💳
+LOCATION:Tirreno–Adriatico\, Italie
+DESCRIPTION:Cyclisme · Route · UCI WorldTour\nÉpreuve : Tirreno–Adriat
+ ico (course par étapes)\nDiffusion : Eurosport/Max (payant)\nFiabilité :
+  probable\nHoraire : non publié\nRegarder : https://www.eurosport.fr/\nSo
+ urce : wikipedia 2027 UCI World Tour
+CATEGORIES:Cyclisme
+URL:https://www.eurosport.fr/
+END:VEVENT
+BEGIN:VEVENT
+UID:evt-0138@sport-alertes
+DTSTAMP:20261129T115612Z
+DTSTART;VALUE=DATE:20270314
+DTEND;VALUE=DATE:20270315
+TRANSP:TRANSPARENT
+SUMMARY:🚴 Trofeo Alfredo Binda (classique) (F) — Eurosport/Max 💳
+LOCATION:Trofeo Alfredo Binda\, Italie
+DESCRIPTION:Cyclisme · Route · UCI Women's WorldTour\nÉpreuve : Trofeo A
+ lfredo Binda (classique)\nDiffusion : Eurosport/Max (payant)\nFiabilité :
+  probable\nHoraire : non publié\nRegarder : https://www.eurosport.fr/\nSo
+ urce : cyclingnews.com 06/06/2026
+CATEGORIES:Cyclisme
+URL:https://www.eurosport.fr/
+END:VEVENT
+BEGIN:VEVENT
+UID:evt-0147@sport-alertes
+DTSTAMP:20261129T115612Z
+DTSTART;VALUE=DATE:20270320
+DTEND;VALUE=DATE:20270321
+TRANSP:TRANSPARENT
+SUMMARY:🚴 Milan–San Remo (monument) (H) — Eurosport/Max 💳
+LOCATION:Milan–San Remo\, Italie
+DESCRIPTION:Cyclisme · Route · UCI WorldTour\nÉpreuve : Milan–San Remo
+  (monument)\nDiffusion : Eurosport/Max (payant)\nFiabilité : probable\nHo
+ raire : non publié\nRegarder : https://www.eurosport.fr/\nSource : wikipe
+ dia 2027 UCI World Tour
+CATEGORIES:Cyclisme
+URL:https://www.eurosport.fr/
+END:VEVENT
+BEGIN:VEVENT
+UID:evt-0148@sport-alertes
+DTSTAMP:20261129T115612Z
+DTSTART;VALUE=DATE:20270320
+DTEND;VALUE=DATE:20270321
+TRANSP:TRANSPARENT
+SUMMARY:🚴 Milan-San Remo Women (classique) (F) — Eurosport/Max 💳
+LOCATION:Milan-San Remo Women\, Italie
+DESCRIPTION:Cyclisme · Route · UCI Women's WorldTour\nÉpreuve : Milan-Sa
+ n Remo Women (classique)\nDiffusion : Eurosport/Max (payant)\nFiabilité :
+  probable\nHoraire : non publié\nRegarder : https://www.eurosport.fr/\nSo
+ urce : cyclingnews.com 06/06/2026
+CATEGORIES:Cyclisme
+URL:https://www.eurosport.fr/
+END:VEVENT
+BEGIN:VEVENT
+UID:evt-0153@sport-alertes
+DTSTAMP:20261129T115612Z
+DTSTART;VALUE=DATE:20270322
+DTEND;VALUE=DATE:20270329
+TRANSP:TRANSPARENT
+SUMMARY:🚴 Tour de Catalogne (course par étapes) (H) — Eurosport/Max 
+ 💳
+LOCATION:Tour de Catalogne\, Espagne
+DESCRIPTION:Cyclisme · Route · UCI WorldTour\nÉpreuve : Tour de Catalogn
+ e (course par étapes)\nDiffusion : Eurosport/Max (payant)\nFiabilité : p
+ robable\nHoraire : non publié\nRegarder : https://www.eurosport.fr/\nSour
+ ce : wikipedia 2027 UCI World Tour
+CATEGORIES:Cyclisme
+URL:https://www.eurosport.fr/
+END:VEVENT
+BEGIN:VEVENT
+UID:evt-0154@sport-alertes
+DTSTAMP:20261129T115612Z
+DTSTART;VALUE=DATE:20270324
+DTEND;VALUE=DATE:20270325
+TRANSP:TRANSPARENT
+SUMMARY:🚴 Classic Brugge–De Panne (classique) (H) — Eurosport/Max 
+ 💳
+LOCATION:Classic Brugge–De Panne\, Belgique
+DESCRIPTION:Cyclisme · Route · UCI WorldTour\nÉpreuve : Classic Brugge
+ –De Panne (classique)\nDiffusion : Eurosport/Max (payant)\nFiabilité : 
+ probable\nHoraire : non publié\nRegarder : https://www.eurosport.fr/\nSou
+ rce : wikipedia 2027 UCI World Tour
+CATEGORIES:Cyclisme
+URL:https://www.eurosport.fr/
+END:VEVENT
+BEGIN:VEVENT
+UID:evt-0155@sport-alertes
+DTSTAMP:20261129T115612Z
+DTSTART;VALUE=DATE:20270325
+DTEND;VALUE=DATE:20270326
+TRANSP:TRANSPARENT
+SUMMARY:🚴 Ronde van Brugge (F) (classique) — Eurosport/Max 💳
+LOCATION:Ronde van Brugge (F)\, Belgique
+DESCRIPTION:Cyclisme · Route · UCI Women's WorldTour\nÉpreuve : Ronde va
+ n Brugge (F) (classique)\nDiffusion : Eurosport/Max (payant)\nFiabilité :
+  probable\nHoraire : non publié\nRegarder : https://www.eurosport.fr/\nSo
+ urce : cyclingnews.com 06/06/2026
+CATEGORIES:Cyclisme
+URL:https://www.eurosport.fr/
+END:VEVENT
+BEGIN:VEVENT
+UID:evt-0156@sport-alertes
+DTSTAMP:20261129T115612Z
+DTSTART;VALUE=DATE:20270326
+DTEND;VALUE=DATE:20270327
+TRANSP:TRANSPARENT
+SUMMARY:🚴 E3 Saxo Classic (classique) (H) — Eurosport/Max 💳
+LOCATION:E3 Saxo Classic\, Belgique
+DESCRIPTION:Cyclisme · Route · UCI WorldTour\nÉpreuve : E3 Saxo Classic 
+ (classique)\nDiffusion : Eurosport/Max (payant)\nFiabilité : probable\nHo
+ raire : non publié\nRegarder : https://www.eurosport.fr/\nSource : wikipe
+ dia 2027 UCI World Tour
+CATEGORIES:Cyclisme
+URL:https://www.eurosport.fr/
+END:VEVENT
+BEGIN:VEVENT
+UID:evt-0157@sport-alertes
+DTSTAMP:20261129T115612Z
+DTSTART;VALUE=DATE:20270328
+DTEND;VALUE=DATE:20270329
+TRANSP:TRANSPARENT
+SUMMARY:🚴 Gand–Wevelgem (classique) (H) — Eurosport/Max 💳
+LOCATION:Gand–Wevelgem\, Belgique
+DESCRIPTION:Cyclisme · Route · UCI WorldTour\nÉpreuve : Gand–Wevelgem 
+ (classique)\nDiffusion : Eurosport/Max (payant)\nFiabilité : probable\nHo
+ raire : non publié\nRegarder : https://www.eurosport.fr/\nSource : wikipe
+ dia 2027 UCI World Tour
+CATEGORIES:Cyclisme
+URL:https://www.eurosport.fr/
+END:VEVENT
+BEGIN:VEVENT
+UID:evt-0158@sport-alertes
+DTSTAMP:20261129T115612Z
+DTSTART;VALUE=DATE:20270328
+DTEND;VALUE=DATE:20270329
+TRANSP:TRANSPARENT
+SUMMARY:🚴 Gand-Wevelgem (F) (classique) — Eurosport/Max 💳
+LOCATION:Gand-Wevelgem (F)\, Belgique
+DESCRIPTION:Cyclisme · Route · UCI Women's WorldTour\nÉpreuve : Gand-Wev
+ elgem (F) (classique)\nDiffusion : Eurosport/Max (payant)\nFiabilité : pr
+ obable\nHoraire : non publié\nRegarder : https://www.eurosport.fr/\nSourc
+ e : cyclingnews.com 06/06/2026
+CATEGORIES:Cyclisme
+URL:https://www.eurosport.fr/
+END:VEVENT
+BEGIN:VEVENT
+UID:evt-0159@sport-alertes
+DTSTAMP:20261129T115612Z
+DTSTART;VALUE=DATE:20270331
+DTEND;VALUE=DATE:20270401
+TRANSP:TRANSPARENT
+SUMMARY:🚴 À travers la Flandre (classique) (H) — Eurosport/Max 💳
+LOCATION:À travers la Flandre\, Belgique
+DESCRIPTION:Cyclisme · Route · UCI WorldTour\nÉpreuve : À travers la Fl
+ andre (classique)\nDiffusion : Eurosport/Max (payant)\nFiabilité : probab
+ le\nHoraire : non publié\nRegarder : https://www.eurosport.fr/\nSource : 
+ wikipedia 2027 UCI World Tour
+CATEGORIES:Cyclisme
+URL:https://www.eurosport.fr/
+END:VEVENT
+BEGIN:VEVENT
+UID:evt-0160@sport-alertes
+DTSTAMP:20261129T115612Z
+DTSTART;VALUE=DATE:20270331
+DTEND;VALUE=DATE:20270401
+TRANSP:TRANSPARENT
+SUMMARY:🚴 À travers la Flandre (F) (classique) — Eurosport/Max 💳
+LOCATION:À travers la Flandre (F)\, Belgique
+DESCRIPTION:Cyclisme · Route · UCI Women's WorldTour\nÉpreuve : À trave
+ rs la Flandre (F) (classique)\nDiffusion : Eurosport/Max (payant)\nFiabili
+ té : probable\nHoraire : non publié\nRegarder : https://www.eurosport.fr
+ /\nSource : cyclingnews.com 06/06/2026
+CATEGORIES:Cyclisme
+URL:https://www.eurosport.fr/
+END:VEVENT
+BEGIN:VEVENT
+UID:evt-0162@sport-alertes
+DTSTAMP:20261129T115612Z
+DTSTART;VALUE=DATE:20270404
+DTEND;VALUE=DATE:20270405
+TRANSP:TRANSPARENT
+SUMMARY:🚴 Tour des Flandres (monument) (H) — Eurosport/Max 💳
+LOCATION:Tour des Flandres\, Belgique
+DESCRIPTION:Cyclisme · Route · UCI WorldTour\nÉpreuve : Tour des Flandre
+ s (monument)\nDiffusion : Eurosport/Max (payant)\nFiabilité : probable\nH
+ oraire : non publié\nRegarder : https://www.eurosport.fr/\nSource : wikip
+ edia 2027 UCI World Tour
+CATEGORIES:Cyclisme
+URL:https://www.eurosport.fr/
+END:VEVENT
+BEGIN:VEVENT
+UID:evt-0163@sport-alertes
+DTSTAMP:20261129T115612Z
+DTSTART;VALUE=DATE:20270404
+DTEND;VALUE=DATE:20270405
+TRANSP:TRANSPARENT
+SUMMARY:🚴 Tour des Flandres (F) (classique) — Eurosport/Max 💳
+LOCATION:Tour des Flandres (F)\, Belgique
+DESCRIPTION:Cyclisme · Route · UCI Women's WorldTour\nÉpreuve : Tour des
+  Flandres (F) (classique)\nDiffusion : Eurosport/Max (payant)\nFiabilité 
+ : probable\nHoraire : non publié\nRegarder : https://www.eurosport.fr/\nS
+ ource : cyclingnews.com 06/06/2026
+CATEGORIES:Cyclisme
+URL:https://www.eurosport.fr/
+END:VEVENT
+BEGIN:VEVENT
+UID:evt-0164@sport-alertes
+DTSTAMP:20261129T115612Z
+DTSTART;VALUE=DATE:20270405
+DTEND;VALUE=DATE:20270411
+TRANSP:TRANSPARENT
+SUMMARY:🚴 Tour du Pays basque (course par étapes) (H) — Eurosport/Max
+  💳
+LOCATION:Tour du Pays basque\, Espagne
+DESCRIPTION:Cyclisme · Route · UCI WorldTour\nÉpreuve : Tour du Pays bas
+ que (course par étapes)\nDiffusion : Eurosport/Max (payant)\nFiabilité :
+  probable\nHoraire : non publié\nRegarder : https://www.eurosport.fr/\nSo
+ urce : wikipedia 2027 UCI World Tour
+CATEGORIES:Cyclisme
+URL:https://www.eurosport.fr/
+END:VEVENT
+BEGIN:VEVENT
+UID:evt-0165@sport-alertes
+DTSTAMP:20261129T115612Z
+DTSTART;VALUE=DATE:20270411
+DTEND;VALUE=DATE:20270412
+TRANSP:TRANSPARENT
+SUMMARY:🚴 Paris–Roubaix (monument) (H) — France TV + Eurosport/Max 
+ 🆓
+LOCATION:Paris–Roubaix\, France
+DESCRIPTION:Cyclisme · Route · UCI WorldTour\nÉpreuve : Paris–Roubaix 
+ (monument)\nDiffusion : France TV + Eurosport/Max (gratuit)\nFiabilité : 
+ probable (accord France TV–ASO 2026-2030)\nHoraire : non publié\nRegard
+ er : https://www.france.tv/sport/\nSource : wikipedia 2027 UCI World Tour
+CATEGORIES:Cyclisme
+URL:https://www.france.tv/sport/
+END:VEVENT
+BEGIN:VEVENT
+UID:evt-0166@sport-alertes
+DTSTAMP:20261129T115612Z
+DTSTART;VALUE=DATE:20270411
+DTEND;VALUE=DATE:20270412
+TRANSP:TRANSPARENT
+SUMMARY:🚴 Paris-Roubaix Femmes (classique) (F) — France TV + Eurosport
+ /Max 🆓
+LOCATION:Paris-Roubaix Femmes\, France
+DESCRIPTION:Cyclisme · Route · UCI Women's WorldTour\nÉpreuve : Paris-Ro
+ ubaix Femmes (classique)\nDiffusion : France TV + Eurosport/Max (gratuit)\
+ nFiabilité : probable\nHoraire : non publié\nRegarder : https://www.fran
+ ce.tv/sport/\nSource : cyclingnews.com 06/06/2026
+CATEGORIES:Cyclisme
+URL:https://www.france.tv/sport/
+END:VEVENT
+BEGIN:VEVENT
+UID:evt-0167@sport-alertes
+DTSTAMP:20261129T115612Z
+DTSTART;VALUE=DATE:20270418
+DTEND;VALUE=DATE:20270419
+TRANSP:TRANSPARENT
+SUMMARY:🚴 Amstel Gold Race (classique) (H) — Eurosport/Max 💳
+LOCATION:Amstel Gold Race\, Pays-Bas
+DESCRIPTION:Cyclisme · Route · UCI WorldTour\nÉpreuve : Amstel Gold Race
+  (classique)\nDiffusion : Eurosport/Max (payant)\nFiabilité : probable\nH
+ oraire : non publié\nRegarder : https://www.eurosport.fr/\nSource : wikip
+ edia 2027 UCI World Tour
+CATEGORIES:Cyclisme
+URL:https://www.eurosport.fr/
+END:VEVENT
+BEGIN:VEVENT
+UID:evt-0168@sport-alertes
+DTSTAMP:20261129T115612Z
+DTSTART;VALUE=DATE:20270418
+DTEND;VALUE=DATE:20270419
+TRANSP:TRANSPARENT
+SUMMARY:🚴 Amstel Gold Race (F) (classique) — Eurosport/Max 💳
+LOCATION:Amstel Gold Race (F)\, Pays-Bas
+DESCRIPTION:Cyclisme · Route · UCI Women's WorldTour\nÉpreuve : Amstel G
+ old Race (F) (classique)\nDiffusion : Eurosport/Max (payant)\nFiabilité :
+  probable\nHoraire : non publié\nRegarder : https://www.eurosport.fr/\nSo
+ urce : cyclingnews.com 06/06/2026
+CATEGORIES:Cyclisme
+URL:https://www.eurosport.fr/
+END:VEVENT
+BEGIN:VEVENT
+UID:evt-0169@sport-alertes
+DTSTAMP:20261129T115612Z
+DTSTART;VALUE=DATE:20270421
+DTEND;VALUE=DATE:20270422
+TRANSP:TRANSPARENT
+SUMMARY:🚴 La Flèche Wallonne (classique) (H) — France TV + Eurosport/
+ Max 🆓
+LOCATION:La Flèche Wallonne\, Belgique
+DESCRIPTION:Cyclisme · Route · UCI WorldTour\nÉpreuve : La Flèche Wallo
+ nne (classique)\nDiffusion : France TV + Eurosport/Max (gratuit)\nFiabilit
+ é : probable (accord France TV–ASO 2026-2030)\nHoraire : non publié\nR
+ egarder : https://www.france.tv/sport/\nSource : wikipedia 2027 UCI World 
+ Tour
+CATEGORIES:Cyclisme
+URL:https://www.france.tv/sport/
+END:VEVENT
+BEGIN:VEVENT
+UID:evt-0170@sport-alertes
+DTSTAMP:20261129T115612Z
+DTSTART;VALUE=DATE:20270421
+DTEND;VALUE=DATE:20270422
+TRANSP:TRANSPARENT
+SUMMARY:🚴 Flèche Wallonne Femmes (classique) (F) — France TV + Eurosp
+ ort/Max 🆓
+LOCATION:Flèche Wallonne Femmes\, Belgique
+DESCRIPTION:Cyclisme · Route · UCI Women's WorldTour\nÉpreuve : Flèche 
+ Wallonne Femmes (classique)\nDiffusion : France TV + Eurosport/Max (gratui
+ t)\nFiabilité : probable\nHoraire : non publié\nRegarder : https://www.f
+ rance.tv/sport/\nSource : cyclingnews.com 06/06/2026
+CATEGORIES:Cyclisme
+URL:https://www.france.tv/sport/
+END:VEVENT
+BEGIN:VEVENT
+UID:evt-0173@sport-alertes
+DTSTAMP:20261129T115612Z
+DTSTART;VALUE=DATE:20270425
+DTEND;VALUE=DATE:20270426
+TRANSP:TRANSPARENT
+SUMMARY:🚴 Liège–Bastogne–Liège (monument) (H) — France TV + Euro
+ sport/Max 🆓
+LOCATION:Liège–Bastogne–Liège\, Belgique
+DESCRIPTION:Cyclisme · Route · UCI WorldTour\nÉpreuve : Liège–Bastogn
+ e–Liège (monument)\nDiffusion : France TV + Eurosport/Max (gratuit)\nFi
+ abilité : probable (accord France TV–ASO 2026-2030)\nHoraire : non publ
+ ié\nRegarder : https://www.france.tv/sport/\nSource : wikipedia 2027 UCI 
+ World Tour
+CATEGORIES:Cyclisme
+URL:https://www.france.tv/sport/
+END:VEVENT
+BEGIN:VEVENT
+UID:evt-0174@sport-alertes
+DTSTAMP:20261129T115612Z
+DTSTART;VALUE=DATE:20270425
+DTEND;VALUE=DATE:20270426
+TRANSP:TRANSPARENT
+SUMMARY:🚴 Liège-Bastogne-Liège Femmes (classique) (F) — France TV + 
+ Eurosport/Max 🆓
+LOCATION:Liège-Bastogne-Liège Femmes\, Belgique
+DESCRIPTION:Cyclisme · Route · UCI Women's WorldTour\nÉpreuve : Liège-B
+ astogne-Liège Femmes (classique)\nDiffusion : France TV + Eurosport/Max (
+ gratuit)\nFiabilité : probable\nHoraire : non publié\nRegarder : https:/
+ /www.france.tv/sport/\nSource : cyclingnews.com 06/06/2026
+CATEGORIES:Cyclisme
+URL:https://www.france.tv/sport/
+END:VEVENT
+BEGIN:VEVENT
+UID:evt-0175@sport-alertes
+DTSTAMP:20261129T115612Z
+DTSTART;VALUE=DATE:20270427
+DTEND;VALUE=DATE:20270503
+TRANSP:TRANSPARENT
+SUMMARY:🚴 Tour de Romandie (course par étapes) (H) — Eurosport/Max 
+ 💳
+LOCATION:Tour de Romandie\, Suisse
+DESCRIPTION:Cyclisme · Route · UCI WorldTour\nÉpreuve : Tour de Romandie
+  (course par étapes)\nDiffusion : Eurosport/Max (payant)\nFiabilité : pr
+ obable\nHoraire : non publié\nRegarder : https://www.eurosport.fr/\nSourc
+ e : wikipedia 2027 UCI World Tour
+CATEGORIES:Cyclisme
+URL:https://www.eurosport.fr/
+END:VEVENT
+BEGIN:VEVENT
+UID:evt-0176@sport-alertes
+DTSTAMP:20261129T115612Z
+DTSTART;VALUE=DATE:20270501
+DTEND;VALUE=DATE:20270502
+TRANSP:TRANSPARENT
+SUMMARY:🚴 Eschborn–Francfort (classique) (H) — Eurosport/Max 💳
+LOCATION:Eschborn–Francfort\, Allemagne
+DESCRIPTION:Cyclisme · Route · UCI WorldTour\nÉpreuve : Eschborn–Franc
+ fort (classique)\nDiffusion : Eurosport/Max (payant)\nFiabilité : probabl
+ e\nHoraire : non publié\nRegarder : https://www.eurosport.fr/\nSource : w
+ ikipedia 2027 UCI World Tour
+CATEGORIES:Cyclisme
+URL:https://www.eurosport.fr/
+END:VEVENT
+BEGIN:VEVENT
+UID:evt-0179@sport-alertes
+DTSTAMP:20261129T115612Z
+DTSTART;VALUE=DATE:20270508
+DTEND;VALUE=DATE:20270531
+TRANSP:TRANSPARENT
+SUMMARY:🚴 Giro d'Italia (grand tour) (H) — Eurosport/Max 💳
+LOCATION:Giro d'Italia\, Italie
+DESCRIPTION:Cyclisme · Route · UCI WorldTour\nÉpreuve : Giro d'Italia (g
+ rand tour)\nDiffusion : Eurosport/Max (payant)\nFiabilité : probable\nHor
+ aire : non publié\nRegarder : https://www.eurosport.fr/\nSource : wikiped
+ ia 2027 UCI World Tour
+CATEGORIES:Cyclisme
+URL:https://www.eurosport.fr/
+END:VEVENT
+BEGIN:VEVENT
+UID:evt-0181@sport-alertes
+DTSTAMP:20261129T115612Z
+DTSTART;VALUE=DATE:20270514
+DTEND;VALUE=DATE:20270517
+TRANSP:TRANSPARENT
+SUMMARY:🚴 Itzulia Women (course par étapes) (F) — Eurosport/Max 💳
+LOCATION:Itzulia Women\, Espagne
+DESCRIPTION:Cyclisme · Route · UCI Women's WorldTour\nÉpreuve : Itzulia 
+ Women (course par étapes)\nDiffusion : Eurosport/Max (payant)\nFiabilité
+  : probable\nHoraire : non publié\nRegarder : https://www.eurosport.fr/\n
+ Source : cyclingnews.com 06/06/2026
+CATEGORIES:Cyclisme
+URL:https://www.eurosport.fr/
+END:VEVENT
+BEGIN:VEVENT
+UID:evt-0183@sport-alertes
+DTSTAMP:20261129T115612Z
+DTSTART;VALUE=DATE:20270520
+DTEND;VALUE=DATE:20270524
+TRANSP:TRANSPARENT
+SUMMARY:🚴 Vuelta a Burgos Féminas (course par étapes) (F) — Eurospor
+ t/Max 💳
+LOCATION:Vuelta a Burgos Féminas\, Espagne
+DESCRIPTION:Cyclisme · Route · UCI Women's WorldTour\nÉpreuve : Vuelta a
+  Burgos Féminas (course par étapes)\nDiffusion : Eurosport/Max (payant)\
+ nFiabilité : probable\nHoraire : non publié\nRegarder : https://www.euro
+ sport.fr/\nSource : cyclingnews.com 06/06/2026
+CATEGORIES:Cyclisme
+URL:https://www.eurosport.fr/
+END:VEVENT
+BEGIN:VEVENT
+UID:evt-0184@sport-alertes
+DTSTAMP:20261129T115612Z
+DTSTART;VALUE=DATE:20270521
+DTEND;VALUE=DATE:20270524
+TRANSP:TRANSPARENT
+SUMMARY:🚵 Coupe du monde XC · Nové Město na Moravě — Max/Eurosport
+  (juniors DH sur YouTube) 💳
+LOCATION:Nové Město na Moravě\, Tchéquie
+DESCRIPTION:Cyclisme · VTT · UCI MTB World Series\nÉpreuve : Coupe du mo
+ nde XC\nDiffusion : Max/Eurosport (juniors DH sur YouTube) (payant)\nFiabi
+ lité : probable\nHoraire : non publié\nRegarder : https://www.eurosport.
+ fr/\nSource : ucimtbworldseries.com calendrier 2027
+CATEGORIES:Cyclisme
+URL:https://www.eurosport.fr/
+END:VEVENT
+BEGIN:VEVENT
+UID:evt-0187@sport-alertes
+DTSTAMP:20261129T115612Z
+DTSTART;VALUE=DATE:20270529
+DTEND;VALUE=DATE:20270607
+TRANSP:TRANSPARENT
+SUMMARY:🚴 Giro d'Italia Women (grand tour) (F) — Eurosport/Max 💳
+LOCATION:Giro d'Italia Women\, Italie
+DESCRIPTION:Cyclisme · Route · UCI Women's WorldTour\nÉpreuve : Giro d'I
+ talia Women (grand tour)\nDiffusion : Eurosport/Max (payant)\nFiabilité :
+  probable\nHoraire : non publié\nRegarder : https://www.eurosport.fr/\nSo
+ urce : cyclingnews.com 06/06/2026
+CATEGORIES:Cyclisme
+URL:https://www.eurosport.fr/
+END:VEVENT
+BEGIN:VEVENT
+UID:evt-0188@sport-alertes
+DTSTAMP:20261129T115612Z
+DTSTART;VALUE=DATE:20270529
+DTEND;VALUE=DATE:20270531
+TRANSP:TRANSPARENT
+SUMMARY:🚵 Coupe du monde DH · Loudenvielle-Peyragudes — Max/Eurosport
+  (juniors DH sur YouTube) 💳
+LOCATION:Loudenvielle-Peyragudes\, France
+DESCRIPTION:Cyclisme · VTT · UCI MTB World Series\nÉpreuve : Coupe du mo
+ nde DH\nDiffusion : Max/Eurosport (juniors DH sur YouTube) (payant)\nFiabi
+ lité : probable\nHoraire : non publié\nRegarder : https://www.eurosport.
+ fr/\nSource : ucimtbworldseries.com calendrier 2027
+CATEGORIES:Cyclisme
+URL:https://www.eurosport.fr/
+END:VEVENT
+BEGIN:VEVENT
+UID:evt-0192@sport-alertes
+DTSTAMP:20261129T115612Z
+DTSTART;VALUE=DATE:20270606
+DTEND;VALUE=DATE:20270614
+TRANSP:TRANSPARENT
+SUMMARY:🚴 Tour Auvergne-Rhône-Alpes (course par étapes) (H) — France
+  TV + Eurosport/Max 🆓
+LOCATION:Tour Auvergne-Rhône-Alpes\, France
+DESCRIPTION:Cyclisme · Route · UCI WorldTour\nÉpreuve : Tour Auvergne-Rh
+ ône-Alpes (course par étapes)\nDiffusion : France TV + Eurosport/Max (gr
+ atuit)\nFiabilité : probable (accord France TV–ASO 2026-2030)\nHoraire 
+ : non publié\nRegarder : https://www.france.tv/sport/\nSource : wikipedia
+  2027 UCI World Tour
+CATEGORIES:Cyclisme
+URL:https://www.france.tv/sport/
+END:VEVENT
+BEGIN:VEVENT
+UID:evt-0193@sport-alertes
+DTSTAMP:20261129T115612Z
+DTSTART;VALUE=DATE:20270611
+DTEND;VALUE=DATE:20270614
+TRANSP:TRANSPARENT
+SUMMARY:🚵 Coupe du monde XC + DH · Saalfelden Leogang — Max/Eurosport
+  (juniors DH sur YouTube) 💳
+LOCATION:Saalfelden Leogang\, Autriche
+DESCRIPTION:Cyclisme · VTT · UCI MTB World Series\nÉpreuve : Coupe du mo
+ nde XC + DH\nDiffusion : Max/Eurosport (juniors DH sur YouTube) (payant)\n
+ Fiabilité : probable\nHoraire : non publié\nRegarder : https://www.euros
+ port.fr/\nSource : ucimtbworldseries.com calendrier 2027
+CATEGORIES:Cyclisme
+URL:https://www.eurosport.fr/
+END:VEVENT
+BEGIN:VEVENT
+UID:evt-0194@sport-alertes
+DTSTAMP:20261129T115612Z
+DTSTART;VALUE=DATE:20270612
+DTEND;VALUE=DATE:20270613
+TRANSP:TRANSPARENT
+SUMMARY:🚴 Copenhagen Sprint (F) (classique) — Eurosport/Max 💳
+LOCATION:Copenhagen Sprint (F)\, Danemark
+DESCRIPTION:Cyclisme · Route · UCI Women's WorldTour\nÉpreuve : Copenhag
+ en Sprint (F) (classique)\nDiffusion : Eurosport/Max (payant)\nFiabilité 
+ : probable\nHoraire : non publié\nRegarder : https://www.eurosport.fr/\nS
+ ource : cyclingnews.com 06/06/2026
+CATEGORIES:Cyclisme
+URL:https://www.eurosport.fr/
+END:VEVENT
+BEGIN:VEVENT
+UID:evt-0195@sport-alertes
+DTSTAMP:20261129T115612Z
+DTSTART;VALUE=DATE:20270613
+DTEND;VALUE=DATE:20270614
+TRANSP:TRANSPARENT
+SUMMARY:🚴 Copenhagen Sprint (classique) (H) — Eurosport/Max 💳
+LOCATION:Copenhagen Sprint\, Danemark
+DESCRIPTION:Cyclisme · Route · UCI WorldTour\nÉpreuve : Copenhagen Sprin
+ t (classique)\nDiffusion : Eurosport/Max (payant)\nFiabilité : probable\n
+ Horaire : non publié\nRegarder : https://www.eurosport.fr/\nSource : wiki
+ pedia 2027 UCI World Tour
+CATEGORIES:Cyclisme
+URL:https://www.eurosport.fr/
+END:VEVENT
+BEGIN:VEVENT
+UID:evt-0196@sport-alertes
+DTSTAMP:20261129T115612Z
+DTSTART;VALUE=DATE:20270616
+DTEND;VALUE=DATE:20270621
+TRANSP:TRANSPARENT
+SUMMARY:🚴 Tour de Suisse (course par étapes) (H) — Eurosport/Max 💳
+LOCATION:Tour de Suisse\, Suisse
+DESCRIPTION:Cyclisme · Route · UCI WorldTour\nÉpreuve : Tour de Suisse (
+ course par étapes)\nDiffusion : Eurosport/Max (payant)\nFiabilité : prob
+ able\nHoraire : non publié\nRegarder : https://www.eurosport.fr/\nSource 
+ : wikipedia 2027 UCI World Tour
+CATEGORIES:Cyclisme
+URL:https://www.eurosport.fr/
+END:VEVENT
+BEGIN:VEVENT
+UID:evt-0197@sport-alertes
+DTSTAMP:20261129T115612Z
+DTSTART;VALUE=DATE:20270616
+DTEND;VALUE=DATE:20270621
+TRANSP:TRANSPARENT
+SUMMARY:🚴 Tour de Suisse Women (course par étapes) (F) — Eurosport/Ma
+ x 💳
+LOCATION:Tour de Suisse Women\, Suisse
+DESCRIPTION:Cyclisme · Route · UCI Women's WorldTour\nÉpreuve : Tour de 
+ Suisse Women (course par étapes)\nDiffusion : Eurosport/Max (payant)\nFia
+ bilité : probable\nHoraire : non publié\nRegarder : https://www.eurospor
+ t.fr/\nSource : cyclingnews.com 06/06/2026
+CATEGORIES:Cyclisme
+URL:https://www.eurosport.fr/
+END:VEVENT
+BEGIN:VEVENT
+UID:evt-0198@sport-alertes
+DTSTAMP:20261129T115612Z
+DTSTART;VALUE=DATE:20270618
+DTEND;VALUE=DATE:20270621
+TRANSP:TRANSPARENT
+SUMMARY:🚵 Coupe du monde XC + DH · Les Gets — Max/Eurosport (juniors 
+ DH sur YouTube) 💳
+LOCATION:Les Gets\, France
+DESCRIPTION:Cyclisme · VTT · UCI MTB World Series\nÉpreuve : Coupe du mo
+ nde XC + DH\nDiffusion : Max/Eurosport (juniors DH sur YouTube) (payant)\n
+ Fiabilité : probable\nHoraire : non publié\nRegarder : https://www.euros
+ port.fr/\nSource : ucimtbworldseries.com calendrier 2027
+CATEGORIES:Cyclisme
+URL:https://www.eurosport.fr/
+END:VEVENT
+BEGIN:VEVENT
+UID:evt-0202@sport-alertes
+DTSTAMP:20261129T115612Z
+DTSTART;VALUE=DATE:20270702
+DTEND;VALUE=DATE:20270726
+TRANSP:TRANSPARENT
+SUMMARY:🚴 Tour de France (grand tour) (H) — France TV + Eurosport/Max 
+ 🆓
+LOCATION:Tour de France\, France
+DESCRIPTION:Cyclisme · Route · UCI WorldTour\nÉpreuve : Tour de France (
+ grand tour)\nDiffusion : France TV + Eurosport/Max (gratuit)\nFiabilité :
+  probable (accord France TV–ASO 2026-2030)\nHoraire : non publié\nRegar
+ der : https://www.france.tv/sport/\nSource : wikipedia 2027 UCI World Tour
+CATEGORIES:Cyclisme
+URL:https://www.france.tv/sport/
+END:VEVENT
+BEGIN:VEVENT
+UID:evt-0203@sport-alertes
+DTSTAMP:20261129T115612Z
+DTSTART;VALUE=DATE:20270702
+DTEND;VALUE=DATE:20270705
+TRANSP:TRANSPARENT
+SUMMARY:🚵 Coupe du monde XC + DH · La Thuile — Max/Eurosport (juniors
+  DH sur YouTube) 💳
+LOCATION:La Thuile\, Italie
+DESCRIPTION:Cyclisme · VTT · UCI MTB World Series\nÉpreuve : Coupe du mo
+ nde XC + DH\nDiffusion : Max/Eurosport (juniors DH sur YouTube) (payant)\n
+ Fiabilité : probable\nHoraire : non publié\nRegarder : https://www.euros
+ port.fr/\nSource : ucimtbworldseries.com calendrier 2027
+CATEGORIES:Cyclisme
+URL:https://www.eurosport.fr/
+END:VEVENT
+BEGIN:VEVENT
+UID:evt-0207@sport-alertes
+DTSTAMP:20261129T115612Z
+DTSTART;VALUE=DATE:20270709
+DTEND;VALUE=DATE:20270712
+TRANSP:TRANSPARENT
+SUMMARY:🚵 Coupe du monde XC + DH · Pal Arinsal — Max/Eurosport (junio
+ rs DH sur YouTube) 💳
+LOCATION:Pal Arinsal\, Andorre
+DESCRIPTION:Cyclisme · VTT · UCI MTB World Series\nÉpreuve : Coupe du mo
+ nde XC + DH\nDiffusion : Max/Eurosport (juniors DH sur YouTube) (payant)\n
+ Fiabilité : probable\nHoraire : non publié\nRegarder : https://www.euros
+ port.fr/\nSource : ucimtbworldseries.com calendrier 2027
+CATEGORIES:Cyclisme
+URL:https://www.eurosport.fr/
+END:VEVENT
+BEGIN:VEVENT
+UID:evt-0212@sport-alertes
+DTSTAMP:20261129T115612Z
+DTSTART;VALUE=DATE:20270730
+DTEND;VALUE=DATE:20270808
+TRANSP:TRANSPARENT
+SUMMARY:🚴 Tour de France Femmes (grand tour) (F) — France TV + Eurospo
+ rt/Max 🆓
+LOCATION:Tour de France Femmes\, France
+DESCRIPTION:Cyclisme · Route · UCI Women's WorldTour\nÉpreuve : Tour de 
+ France Femmes (grand tour)\nDiffusion : France TV + Eurosport/Max (gratuit
+ )\nFiabilité : probable\nHoraire : non publié\nRegarder : https://www.fr
+ ance.tv/sport/\nSource : cyclingnews.com 06/06/2026
+CATEGORIES:Cyclisme
+URL:https://www.france.tv/sport/
+END:VEVENT
+BEGIN:VEVENT
+UID:evt-0213@sport-alertes
+DTSTAMP:20261129T115612Z
+DTSTART;VALUE=DATE:20270731
+DTEND;VALUE=DATE:20270801
+TRANSP:TRANSPARENT
+SUMMARY:🚴 Clásica San Sebastián (classique) (H) — Eurosport/Max 💳
+LOCATION:Clásica San Sebastián\, Espagne
+DESCRIPTION:Cyclisme · Route · UCI WorldTour\nÉpreuve : Clásica San Seb
+ astián (classique)\nDiffusion : Eurosport/Max (payant)\nFiabilité : prob
+ able\nHoraire : non publié\nRegarder : https://www.eurosport.fr/\nSource 
+ : wikipedia 2027 UCI World Tour
+CATEGORIES:Cyclisme
+URL:https://www.eurosport.fr/
+END:VEVENT
+BEGIN:VEVENT
+UID:evt-0214@sport-alertes
+DTSTAMP:20261129T115612Z
+DTSTART;VALUE=DATE:20270802
+DTEND;VALUE=DATE:20270809
+TRANSP:TRANSPARENT
+SUMMARY:🚴 Tour de Pologne (course par étapes) (H) — Eurosport/Max 
+ 💳
+LOCATION:Tour de Pologne\, Pologne
+DESCRIPTION:Cyclisme · Route · UCI WorldTour\nÉpreuve : Tour de Pologne 
+ (course par étapes)\nDiffusion : Eurosport/Max (payant)\nFiabilité : pro
+ bable\nHoraire : non publié\nRegarder : https://www.eurosport.fr/\nSource
+  : wikipedia 2027 UCI World Tour
+CATEGORIES:Cyclisme
+URL:https://www.eurosport.fr/
+END:VEVENT
+BEGIN:VEVENT
+UID:evt-0215@sport-alertes
+DTSTAMP:20261129T115612Z
+DTSTART;VALUE=DATE:20270811
+DTEND;VALUE=DATE:20270816
+TRANSP:TRANSPARENT
+SUMMARY:🚴 Tour of Britain Women (course par étapes) (F) — Eurosport/M
+ ax 💳
+LOCATION:Tour of Britain Women\, Royaume-Uni
+DESCRIPTION:Cyclisme · Route · UCI Women's WorldTour\nÉpreuve : Tour of 
+ Britain Women (course par étapes)\nDiffusion : Eurosport/Max (payant)\nFi
+ abilité : probable\nHoraire : non publié\nRegarder : https://www.eurospo
+ rt.fr/\nSource : cyclingnews.com 06/06/2026
+CATEGORIES:Cyclisme
+URL:https://www.eurosport.fr/
+END:VEVENT
+BEGIN:VEVENT
+UID:evt-0217@sport-alertes
+DTSTAMP:20261129T115612Z
+DTSTART;VALUE=DATE:20270815
+DTEND;VALUE=DATE:20270816
+TRANSP:TRANSPARENT
+SUMMARY:🚴 Hamburg Cyclassics (classique) (H) — Eurosport/Max 💳
+LOCATION:Hamburg Cyclassics\, Allemagne
+DESCRIPTION:Cyclisme · Route · UCI WorldTour\nÉpreuve : Hamburg Cyclassi
+ cs (classique)\nDiffusion : Eurosport/Max (payant)\nFiabilité : probable\
+ nHoraire : non publié\nRegarder : https://www.eurosport.fr/\nSource : wik
+ ipedia 2027 UCI World Tour
+CATEGORIES:Cyclisme
+URL:https://www.eurosport.fr/
+END:VEVENT
+BEGIN:VEVENT
+UID:evt-0218@sport-alertes
+DTSTAMP:20261129T115612Z
+DTSTART;VALUE=DATE:20270818
+DTEND;VALUE=DATE:20270823
+TRANSP:TRANSPARENT
+SUMMARY:🚴 Renewi Tour (course par étapes) (H) — Eurosport/Max 💳
+LOCATION:Renewi Tour\, Belgique/Pays-Bas
+DESCRIPTION:Cyclisme · Route · UCI WorldTour\nÉpreuve : Renewi Tour (cou
+ rse par étapes)\nDiffusion : Eurosport/Max (payant)\nFiabilité : probabl
+ e\nHoraire : non publié\nRegarder : https://www.eurosport.fr/\nSource : w
+ ikipedia 2027 UCI World Tour
+CATEGORIES:Cyclisme
+URL:https://www.eurosport.fr/
+END:VEVENT
+BEGIN:VEVENT
+UID:evt-0220@sport-alertes
+DTSTAMP:20261129T115612Z
+DTSTART;VALUE=DATE:20270820
+DTEND;VALUE=DATE:20270823
+TRANSP:TRANSPARENT
+SUMMARY:🚵 Coupe du monde XC + DH · Lenzerheide — Max/Eurosport (junio
+ rs DH sur YouTube) 💳
+LOCATION:Lenzerheide\, Suisse
+DESCRIPTION:Cyclisme · VTT · UCI MTB World Series\nÉpreuve : Coupe du mo
+ nde XC + DH\nDiffusion : Max/Eurosport (juniors DH sur YouTube) (payant)\n
+ Fiabilité : probable\nHoraire : non publié\nRegarder : https://www.euros
+ port.fr/\nSource : ucimtbworldseries.com calendrier 2027
+CATEGORIES:Cyclisme
+URL:https://www.eurosport.fr/
+END:VEVENT
+BEGIN:VEVENT
+UID:evt-0221@sport-alertes
+DTSTAMP:20261129T115612Z
+DTSTART;VALUE=DATE:20270821
+DTEND;VALUE=DATE:20270822
+TRANSP:TRANSPARENT
+SUMMARY:🚴 Classic Lorient Agglomération (classique) (F) — Eurosport/M
+ ax 💳
+LOCATION:Classic Lorient Agglomération\, France
+DESCRIPTION:Cyclisme · Route · UCI Women's WorldTour\nÉpreuve : Classic 
+ Lorient Agglomération (classique)\nDiffusion : Eurosport/Max (payant)\nFi
+ abilité : probable\nHoraire : non publié\nRegarder : https://www.eurospo
+ rt.fr/\nSource : cyclingnews.com 06/06/2026
+CATEGORIES:Cyclisme
+URL:https://www.eurosport.fr/
+END:VEVENT
+BEGIN:VEVENT
+UID:evt-0222@sport-alertes
+DTSTAMP:20261129T115612Z
+DTSTART;VALUE=DATE:20270822
+DTEND;VALUE=DATE:20270823
+TRANSP:TRANSPARENT
+SUMMARY:🚴 Bretagne Classic (classique) (H) — Eurosport/Max 💳
+LOCATION:Bretagne Classic\, France
+DESCRIPTION:Cyclisme · Route · UCI WorldTour\nÉpreuve : Bretagne Classic
+  (classique)\nDiffusion : Eurosport/Max (payant)\nFiabilité : probable\nH
+ oraire : non publié\nRegarder : https://www.eurosport.fr/\nSource : wikip
+ edia 2027 UCI World Tour
+CATEGORIES:Cyclisme
+URL:https://www.eurosport.fr/
+END:VEVENT
+BEGIN:VEVENT
+UID:evt-0225@sport-alertes
+DTSTAMP:20261129T115612Z
+DTSTART;VALUE=DATE:20270826
+DTEND;VALUE=DATE:20270828
+TRANSP:TRANSPARENT
+SUMMARY:🚴 Mondiaux gravel · Châtel-Portes du Soleil — France TV (int
+ égralité) 🆓
+LOCATION:Châtel-Portes du Soleil\, France
+DESCRIPTION:Cyclisme · Gravel · Championnats du monde UCI\nÉpreuve : Mon
+ diaux gravel\nDiffusion : France TV (intégralité) (gratuit)\nFiabilité 
+ : confirmé\nHoraire : non publié\nRegarder : https://www.france.tv/sport
+ /\nSource : uci.org communiqué calendrier Mondiaux 2027
+CATEGORIES:Cyclisme
+URL:https://www.france.tv/sport/
+END:VEVENT
+BEGIN:VEVENT
+UID:evt-0226@sport-alertes
+DTSTAMP:20261129T115612Z
+DTSTART;VALUE=DATE:20270827
+DTEND;VALUE=DATE:20270829
+TRANSP:TRANSPARENT
+SUMMARY:🚵 Mondiaux descente (DH) · Les Gets — France TV (intégralit
+ é) 🆓
+LOCATION:Les Gets\, France
+DESCRIPTION:Cyclisme · VTT · Championnats du monde UCI\nÉpreuve : Mondia
+ ux descente (DH)\nDiffusion : France TV (intégralité) (gratuit)\nFiabili
+ té : confirmé\nHoraire : non publié\nRegarder : https://www.france.tv/s
+ port/\nSource : uci.org communiqué calendrier Mondiaux 2027
+CATEGORIES:Cyclisme
+URL:https://www.france.tv/sport/
+END:VEVENT
+BEGIN:VEVENT
+UID:evt-0227@sport-alertes
+DTSTAMP:20261129T115612Z
+DTSTART;VALUE=DATE:20270829
+DTEND;VALUE=DATE:20270830
+TRANSP:TRANSPARENT
+SUMMARY:🚴 Mondiaux course en ligne élite · Sallanches-Domancy (H) — 
+ France TV (intégralité) 🆓
+LOCATION:Sallanches-Domancy\, France
+DESCRIPTION:Cyclisme · Route · Championnats du monde UCI\nÉpreuve : Mond
+ iaux course en ligne élite\nDiffusion : France TV (intégralité) (gratui
+ t)\nFiabilité : confirmé\nHoraire : non publié\nRegarder : https://www.
+ france.tv/sport/\nSource : uci.org communiqué calendrier Mondiaux 2027
+CATEGORIES:Cyclisme
+URL:https://www.france.tv/sport/
+END:VEVENT
+BEGIN:VEVENT
+UID:evt-0228@sport-alertes
+DTSTAMP:20261129T115612Z
+DTSTART;VALUE=DATE:20270901
+DTEND;VALUE=DATE:20270902
+TRANSP:TRANSPARENT
+SUMMARY:🚴 Mondiaux contre-la-montre élite · Lac d'Annecy — France TV
+  (intégralité) 🆓
+LOCATION:Lac d'Annecy\, France
+DESCRIPTION:Cyclisme · Route · Championnats du monde UCI\nÉpreuve : Mond
+ iaux contre-la-montre élite\nDiffusion : France TV (intégralité) (gratu
+ it)\nFiabilité : confirmé\nHoraire : non publié\nRegarder : https://www
+ .france.tv/sport/\nSource : uci.org communiqué calendrier Mondiaux 2027
+CATEGORIES:Cyclisme
+URL:https://www.france.tv/sport/
+END:VEVENT
+BEGIN:VEVENT
+UID:evt-0229@sport-alertes
+DTSTAMP:20261129T115612Z
+DTSTART;VALUE=DATE:20270902
+DTEND;VALUE=DATE:20270905
+TRANSP:TRANSPARENT
+SUMMARY:🚵 Mondiaux cross-country (XCO) · Les Gets — France TV (intég
+ ralité) 🆓
+LOCATION:Les Gets\, France
+DESCRIPTION:Cyclisme · VTT · Championnats du monde UCI\nÉpreuve : Mondia
+ ux cross-country (XCO)\nDiffusion : France TV (intégralité) (gratuit)\nF
+ iabilité : confirmé\nHoraire : non publié\nRegarder : https://www.franc
+ e.tv/sport/\nSource : uci.org communiqué calendrier Mondiaux 2027
+CATEGORIES:Cyclisme
+URL:https://www.france.tv/sport/
+END:VEVENT
+BEGIN:VEVENT
+UID:evt-0230@sport-alertes
+DTSTAMP:20261129T115612Z
+DTSTART;VALUE=DATE:20270904
+DTEND;VALUE=DATE:20270925
+TRANSP:TRANSPARENT
+SUMMARY:🚴 Vuelta a España (grand tour) (H) — Eurosport/Max 💳
+LOCATION:Vuelta a España\, Espagne
+DESCRIPTION:Cyclisme · Route · UCI WorldTour\nÉpreuve : Vuelta a España
+  (grand tour)\nDiffusion : Eurosport/Max (payant)\nFiabilité : probable\n
+ Horaire : non publié\nRegarder : https://www.eurosport.fr/\nSource : wiki
+ pedia 2027 UCI World Tour
+CATEGORIES:Cyclisme
+URL:https://www.eurosport.fr/
+END:VEVENT
+BEGIN:VEVENT
+UID:evt-0231@sport-alertes
+DTSTAMP:20261129T115612Z
+DTSTART;VALUE=DATE:20270905
+DTEND;VALUE=DATE:20270906
+TRANSP:TRANSPARENT
+SUMMARY:🚴 Mondiaux course en ligne élite · Sallanches-Domancy (F) — 
+ France TV (intégralité) 🆓
+LOCATION:Sallanches-Domancy\, France
+DESCRIPTION:Cyclisme · Route · Championnats du monde UCI\nÉpreuve : Mond
+ iaux course en ligne élite\nDiffusion : France TV (intégralité) (gratui
+ t)\nFiabilité : confirmé\nHoraire : non publié\nRegarder : https://www.
+ france.tv/sport/\nSource : uci.org communiqué calendrier Mondiaux 2027
+CATEGORIES:Cyclisme
+URL:https://www.france.tv/sport/
+END:VEVENT
+BEGIN:VEVENT
+UID:evt-0234@sport-alertes
+DTSTAMP:20261129T115612Z
+DTSTART;VALUE=DATE:20270910
+DTEND;VALUE=DATE:20270911
+TRANSP:TRANSPARENT
+SUMMARY:🚴 GP de Québec (classique) (H) — Eurosport/Max 💳
+LOCATION:GP de Québec\, Canada
+DESCRIPTION:Cyclisme · Route · UCI WorldTour\nÉpreuve : GP de Québec (c
+ lassique)\nDiffusion : Eurosport/Max (payant)\nFiabilité : probable\nHora
+ ire : non publié\nRegarder : https://www.eurosport.fr/\nSource : wikipedi
+ a 2027 UCI World Tour
+CATEGORIES:Cyclisme
+URL:https://www.eurosport.fr/
+END:VEVENT
+BEGIN:VEVENT
+UID:evt-0235@sport-alertes
+DTSTAMP:20261129T115612Z
+DTSTART;VALUE=DATE:20270910
+DTEND;VALUE=DATE:20270913
+TRANSP:TRANSPARENT
+SUMMARY:🚴 Tour de Romandie Féminin (course par étapes) (F) — Eurospo
+ rt/Max 💳
+LOCATION:Tour de Romandie Féminin\, Suisse
+DESCRIPTION:Cyclisme · Route · UCI Women's WorldTour\nÉpreuve : Tour de 
+ Romandie Féminin (course par étapes)\nDiffusion : Eurosport/Max (payant)
+ \nFiabilité : probable\nHoraire : non publié\nRegarder : https://www.eur
+ osport.fr/\nSource : cyclingnews.com 06/06/2026
+CATEGORIES:Cyclisme
+URL:https://www.eurosport.fr/
+END:VEVENT
+BEGIN:VEVENT
+UID:evt-0236@sport-alertes
+DTSTAMP:20261129T115612Z
+DTSTART;VALUE=DATE:20270910
+DTEND;VALUE=DATE:20270913
+TRANSP:TRANSPARENT
+SUMMARY:🚵 Coupe du monde XC + DH · Val di Sole — Max/Eurosport (junio
+ rs DH sur YouTube) 💳
+LOCATION:Val di Sole\, Italie
+DESCRIPTION:Cyclisme · VTT · UCI MTB World Series\nÉpreuve : Coupe du mo
+ nde XC + DH\nDiffusion : Max/Eurosport (juniors DH sur YouTube) (payant)\n
+ Fiabilité : probable\nHoraire : non publié\nRegarder : https://www.euros
+ port.fr/\nSource : ucimtbworldseries.com calendrier 2027
+CATEGORIES:Cyclisme
+URL:https://www.eurosport.fr/
+END:VEVENT
+BEGIN:VEVENT
+UID:evt-0237@sport-alertes
+DTSTAMP:20261129T115612Z
+DTSTART;VALUE=DATE:20270912
+DTEND;VALUE=DATE:20270913
+TRANSP:TRANSPARENT
+SUMMARY:🚴 GP de Montréal (classique) (H) — Eurosport/Max 💳
+LOCATION:GP de Montréal\, Canada
+DESCRIPTION:Cyclisme · Route · UCI WorldTour\nÉpreuve : GP de Montréal 
+ (classique)\nDiffusion : Eurosport/Max (payant)\nFiabilité : probable\nHo
+ raire : non publié\nRegarder : https://www.eurosport.fr/\nSource : wikipe
+ dia 2027 UCI World Tour
+CATEGORIES:Cyclisme
+URL:https://www.eurosport.fr/
+END:VEVENT
+BEGIN:VEVENT
+UID:evt-0238@sport-alertes
+DTSTAMP:20261129T115612Z
+DTSTART;VALUE=DATE:20270925
+DTEND;VALUE=DATE:20270927
+TRANSP:TRANSPARENT
+SUMMARY:🚵 Coupe du monde XC · Soldier Hollow (Utah) — Max/Eurosport (
+ juniors DH sur YouTube) 💳
+LOCATION:Soldier Hollow (Utah)\, États-Unis
+DESCRIPTION:Cyclisme · VTT · UCI MTB World Series\nÉpreuve : Coupe du mo
+ nde XC\nDiffusion : Max/Eurosport (juniors DH sur YouTube) (payant)\nFiabi
+ lité : probable\nHoraire : non publié\nRegarder : https://www.eurosport.
+ fr/\nSource : ucimtbworldseries.com calendrier 2027
+CATEGORIES:Cyclisme
+URL:https://www.eurosport.fr/
+END:VEVENT
+BEGIN:VEVENT
+UID:evt-0239@sport-alertes
+DTSTAMP:20261129T115612Z
+DTSTART;VALUE=DATE:20271002
+DTEND;VALUE=DATE:20271004
+TRANSP:TRANSPARENT
+SUMMARY:🚵 Coupe du monde DH · Whistler — Max/Eurosport (juniors DH su
+ r YouTube) 💳
+LOCATION:Whistler\, Canada
+DESCRIPTION:Cyclisme · VTT · UCI MTB World Series\nÉpreuve : Coupe du mo
+ nde DH\nDiffusion : Max/Eurosport (juniors DH sur YouTube) (payant)\nFiabi
+ lité : probable\nHoraire : non publié\nRegarder : https://www.eurosport.
+ fr/\nSource : ucimtbworldseries.com calendrier 2027
+CATEGORIES:Cyclisme
+URL:https://www.eurosport.fr/
+END:VEVENT
+BEGIN:VEVENT
+UID:evt-0242@sport-alertes
+DTSTAMP:20261129T115612Z
+DTSTART;VALUE=DATE:20271009
+DTEND;VALUE=DATE:20271010
+TRANSP:TRANSPARENT
+SUMMARY:🚴 Il Lombardia (monument) (H) — Eurosport/Max 💳
+LOCATION:Il Lombardia\, Italie
+DESCRIPTION:Cyclisme · Route · UCI WorldTour\nÉpreuve : Il Lombardia (mo
+ nument)\nDiffusion : Eurosport/Max (payant)\nFiabilité : probable\nHorair
+ e : non publié\nRegarder : https://www.eurosport.fr/\nSource : wikipedia 
+ 2027 UCI World Tour
+CATEGORIES:Cyclisme
+URL:https://www.eurosport.fr/
+END:VEVENT
+BEGIN:VEVENT
+UID:evt-0243@sport-alertes
+DTSTAMP:20261129T115612Z
+DTSTART;VALUE=DATE:20271012
+DTEND;VALUE=DATE:20271018
+TRANSP:TRANSPARENT
+SUMMARY:🚴 Tour du Guangxi (course par étapes) (H) — Eurosport/Max 
+ 💳
+LOCATION:Tour du Guangxi\, Chine
+DESCRIPTION:Cyclisme · Route · UCI WorldTour\nÉpreuve : Tour du Guangxi 
+ (course par étapes)\nDiffusion : Eurosport/Max (payant)\nFiabilité : pro
+ bable\nHoraire : non publié\nRegarder : https://www.eurosport.fr/\nSource
+  : wikipedia 2027 UCI World Tour
+CATEGORIES:Cyclisme
+URL:https://www.eurosport.fr/
+END:VEVENT
+BEGIN:VEVENT
+UID:evt-0244@sport-alertes
+DTSTAMP:20261129T115612Z
+DTSTART;VALUE=DATE:20271012
+DTEND;VALUE=DATE:20271015
+TRANSP:TRANSPARENT
+SUMMARY:🚴 Tour of Chongming Island (course par étapes) (F) — Eurospor
+ t/Max 💳
+LOCATION:Tour of Chongming Island\, Chine
+DESCRIPTION:Cyclisme · Route · UCI Women's WorldTour\nÉpreuve : Tour of 
+ Chongming Island (course par étapes)\nDiffusion : Eurosport/Max (payant)\
+ nFiabilité : probable\nHoraire : non publié\nRegarder : https://www.euro
+ sport.fr/\nSource : cyclingnews.com 06/06/2026
+CATEGORIES:Cyclisme
+URL:https://www.eurosport.fr/
+END:VEVENT
+END:VCALENDAR
