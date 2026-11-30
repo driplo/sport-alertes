@@ -42,7 +42,8 @@ button:focus-visible, a:focus-visible { outline: 2px solid var(--accent); outlin
 .bar .sub { flex-basis: 100%; display: flex; flex-wrap: wrap; gap: 4px 16px; }
 .today-btn { margin-left: auto; color: var(--accent); font-weight: 600; }
 
-.favs { margin-top: 24px; background: var(--soft); border-radius: 10px; padding: 14px 16px; }
+.maj { margin: 14px 0 0; font-size: 12px; color: var(--faint); text-align: right; min-height: 1em; }
+.favs { margin-top: 10px; background: var(--soft); border-radius: 10px; padding: 14px 16px; }
 .favs h2, .month { font-size: 12px; font-weight: 600; letter-spacing: .08em; text-transform: uppercase; color: var(--muted); margin: 0; }
 .favs ol { list-style: none; margin: 8px 0 0; padding: 0; }
 .favs li { display: grid; grid-template-columns: 150px minmax(0, 1fr) auto; gap: 12px; padding-block: 5px; align-items: baseline; }
@@ -109,6 +110,7 @@ footer { padding-block: 0 40px; color: var(--faint); font-size: 13px; }
 </nav>
 
 <main class="wrap">
+  <p class="maj" id="maj"></p>
   <section class="favs" id="favs" aria-labelledby="favs-title"></section>
   <div id="list"><p class="empty">Chargement du programme…</p></div>
 </main>
@@ -304,6 +306,15 @@ document.addEventListener("click", ev => {
   } else return;
   renderFilters(); renderList();
 });
+
+// « Dernière mise à jour : JJ/MM/AA à HH:MM » (docs/meta.json, écrit par build_ics.py).
+fetch("meta.json", { cache: "no-cache" }).then(r => r.ok ? r.json() : null).then(m => {
+  if (!m || !m.maj) return;
+  const d = new Date(m.maj);
+  const f = new Intl.DateTimeFormat("fr-FR", { timeZone: "Europe/Paris", day: "2-digit", month: "2-digit", year: "2-digit", hour: "2-digit", minute: "2-digit" }).formatToParts(d)
+    .reduce((o, x) => (o[x.type] = x.value, o), {});
+  document.getElementById("maj").textContent = `Dernière mise à jour : ${f.day}/${f.month}/${f.year} à ${f.hour}:${f.minute}`;
+}).catch(() => {});
 
 fetch("events.json").then(r => { if (!r.ok) throw new Error(r.status); return r.json(); }).then(data => {
   EVENTS = data; renderFilters(); renderFavs(); renderList();

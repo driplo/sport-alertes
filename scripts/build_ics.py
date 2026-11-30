@@ -1,11 +1,12 @@
 """Génère les flux calendrier (.ics) dans docs/ : un global + un par sport."""
 import datetime as dt
+import hashlib
 import json
 import re
 import shutil
 import unicodedata
 
-from common import ROOT, DATA, load_events, start_dt, end_dt, title, link, links, short_broadcaster
+from common import ROOT, DATA, PARIS, load_events, start_dt, end_dt, title, link, links, short_broadcaster
 
 DOCS = ROOT / "docs"
 
@@ -102,6 +103,21 @@ def calendar(events, cal_name):
     return "\r\n".join(fold(l) for l in lines) + "\r\n"
 
 
+def update_meta():
+    """docs/meta.json : date de la dernière modification réelle des épreuves.
+    L'horodatage ne change que si le contenu de data/events.json change (pas à chaque reconstruction nocturne)."""
+    digest = hashlib.sha256(DATA.read_bytes()).hexdigest()
+    path = DOCS / "meta.json"
+    try:
+        old = json.loads(path.read_text(encoding="utf-8"))
+    except (FileNotFoundError, json.JSONDecodeError):
+        old = {}
+    if old.get("sha256") == digest and old.get("maj"):
+        return
+    maj = dt.datetime.now(PARIS).isoformat(timespec="minutes")
+    path.write_text(json.dumps({"maj": maj, "sha256": digest}, indent=1) + "\n", encoding="utf-8")
+
+
 def main():
     events = load_events()
     DOCS.mkdir(exist_ok=True)
@@ -124,6 +140,7 @@ def main():
         '<style>body{margin:0}[hidden]{display:none!important}</style>\n</head>\n<body>\n'
         + page + "\n</body>\n</html>\n", encoding="utf-8")
     (DOCS / "feeds.json").write_text(json.dumps(feeds, ensure_ascii=False, indent=1), encoding="utf-8")
+    update_meta()
     for fn, n in feeds.items():
         print(f"{fn}: {n} épreuves")
 
