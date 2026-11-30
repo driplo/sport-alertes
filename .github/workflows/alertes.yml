@@ -1,34 +1,69 @@
 name: Alertes Telegram
 
+# GitHub lance très mal les tâches planifiées rapprochées (2 passages en 13 h au lieu de 78).
+# Ce workflow ne compte donc plus sur la planification : chaque exécution reste active
+# environ 5 h 30, vérifie les alertes toutes les 2 minutes, puis se relance elle-même
+# (GitHub autorise un workflow_dispatch lancé avec GITHUB_TOKEN).
+# La planification horaire ne sert que de filet de sécurité si la chaîne s'interrompt.
+
 on:
   schedule:
-    - cron: "*/10 * * * *"   # toutes les 10 min (GitHub peut décaler de quelques minutes)
+    - cron: "17 * * * *"   # filet de sécurité, toutes les heures
   workflow_dispatch:
+    inputs:
+      minutes:
+        description: "Durée de la boucle en minutes (330 par défaut ; petite valeur pour un test)"
+        required: false
+        default: "330"
 
 permissions:
-  contents: write
+  contents: write   # mémoriser state/sent.json
+  actions: write    # se relancer en fin de boucle
 
 concurrency:
   group: alertes
-  cancel-in-progress: false
+  cancel-in-progress: false   # une seule boucle à la fois ; la suivante attend son tour
 
 jobs:
   notify:
     runs-on: ubuntu-latest
+    timeout-minutes: 350
     steps:
       - uses: actions/checkout@v4
       - uses: actions/setup-python@v5
         with:
           python-version: "3.12"
-      - name: Envoyer les alertes
+
+      - name: Envoyer les alertes en boucle
         env:
           TELEGRAM_BOT_TOKEN: ${{ secrets.TELEGRAM_BOT_TOKEN }}
           TELEGRAM_CHAT_ID: ${{ secrets.TELEGRAM_CHAT_ID }}
           RECAP_HOUR: "7"
-        run: python scripts/notify.py
-      - name: Mémoriser les alertes envoyées
+          UPDATE_HOUR: "9"
+          LOOP_MINUTES: ${{ inputs.minutes || '330' }}
         run: |
           git config user.name "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
-          git add state/sent.json
-          git diff --cached --quiet || (git commit -m "Alertes envoyées" && git pull --rebase && git push)
+          end=$((SECONDS + LOOP_MINUTES * 60))
+          echo "Boucle de $LOOP_MINUTES min."
+          while :; do
+            # Dernière version des épreuves et de l'état (d'autres workflows committent aussi).
+            git pull -q --rebase origin main || echo "::warning::git pull a échoué"
+            python scripts/notify.py || echo "::warning::notify.py a échoué"
+            git add state/sent.json
+            if ! git diff --cached --quiet; then
+              git commit -q -m "Alertes envoyées"
+              for i in 1 2 3; do
+                git pull -q --rebase origin main && git push -q origin HEAD:main && break
+                sleep 5
+              done
+            fi
+            [ $SECONDS -ge $end ] && break
+            sleep 120
+          done
+
+      - name: Se relancer pour la boucle suivante
+        if: always()
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: gh workflow run alertes.yml --repo "$GITHUB_REPOSITORY" --ref main
