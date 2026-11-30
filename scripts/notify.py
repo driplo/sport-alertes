@@ -6,6 +6,7 @@ dans state/sent.json pour ne jamais envoyer deux fois la même alerte.
 Variables d'environnement :
   TELEGRAM_BOT_TOKEN, TELEGRAM_CHAT_ID  (sans elles : mode test, messages affichés)
   RECAP_HOUR  heure du récap du matin, défaut 7
+  UPDATE_HOUR heure du récap de la mise à jour hebdomadaire (lundi), défaut 9
 Option : --now 2026-12-04T11:00  pour simuler une heure (fuseau Paris).
 """
 import argparse
@@ -20,6 +21,8 @@ from common import (ROOT, PARIS, load_events, start_dt, runs_on, emoji, name,
                     short_broadcaster, access_icon, links, is_confirmed)
 
 STATE = ROOT / "state" / "sent.json"
+UPDATE_FILE = ROOT / "data" / "derniere-maj.json"
+HISTORY_URL = "https://github.com/driplo/sport-alertes/commits/main/data/events.json"
 JOURS = ["lundi", "mardi", "mercredi", "jeudi", "vendredi", "samedi", "dimanche"]
 MOIS = ["janv.", "févr.", "mars", "avr.", "mai", "juin", "juil.", "août", "sept.", "oct.", "nov.", "déc."]
 
@@ -74,6 +77,30 @@ def weekly_check(events, today):
             "Corrige-les dans data/events.json (champ diffuseur_fr + fiabilite_diffuseur).")
 
 
+def update_digest(today, path=UPDATE_FILE):
+    """Récap de la mise à jour hebdomadaire (écrite par la routine cloud dans data/derniere-maj.json).
+    None si le fichier est absent, trop ancien (pas d'hier ni d'aujourd'hui) ou vide."""
+    try:
+        maj = json.loads(path.read_text(encoding="utf-8"))
+        d = dt.date.fromisoformat(maj["date"])
+    except (FileNotFoundError, json.JSONDecodeError, KeyError, ValueError):
+        return None
+    if not (today - dt.timedelta(days=1) <= d <= today):
+        return None
+    parts = [f"🛠️ <b>Mise à jour de la semaine</b> ({fr_day(d)})"]
+    for field, label in (("modifications", "✏️ Modifié"), ("ajouts", "➕ Ajouté"), ("incertains", "❓ Laissé en suspens")):
+        items = [x for x in maj.get(field, []) if x]
+        if items:
+            rows = "\n".join(f"• {h(x)}" for x in items[:25])
+            if len(items) > 25:
+                rows += f"\n• … et {len(items) - 25} autre(s)"
+            parts.append(f"<b>{label}</b> ({len(items)})\n{rows}")
+    if len(parts) == 1:
+        return None
+    parts.append(f"🔗 Détail des changements : {HISTORY_URL}")
+    return "\n\n".join(parts)
+
+
 def send(text):
     token, chat = os.environ.get("TELEGRAM_BOT_TOKEN"), os.environ.get("TELEGRAM_CHAT_ID")
     if not token or not chat:
@@ -125,6 +152,15 @@ def main():
             msg = weekly_check(events, today)
             emit(key, msg) if msg else sent.add(key)
 
+    # Lundi à 9 h : récap de la mise à jour hebdomadaire. Tant que le fichier n'est pas
+    # à jour (routine en retard), on ne marque rien : on réessaie au passage suivant.
+    if today.weekday() == 0 and now.hour >= int(os.environ.get("UPDATE_HOUR", "9")):
+        key = f"maj:{today}"
+        if key not in sent:
+            msg = update_digest(today)
+            if msg:
+                emit(key, msg)
+
     for e in events:
         s = start_dt(e)
         if not s:
@@ -141,7 +177,7 @@ def main():
     cutoff = (today - dt.timedelta(days=7)).isoformat()
     ids_old = {e["id"] for e in events if e["fin"] < cutoff}
     sent = {k for k in sent if not (k.split(":")[0] in ids_old or
-                                    (k.split(":")[0] in ("recap", "check") and k.split(":", 1)[1] < cutoff))}
+                                    (k.split(":")[0] in ("recap", "check", "maj") and k.split(":", 1)[1] < cutoff))}
 
     if sent != before:
         with open(args.state, "w", encoding="utf-8") as f:
