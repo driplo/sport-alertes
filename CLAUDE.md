@@ -16,6 +16,9 @@ Calendrier des épreuves d'endurance diffusées en France + alertes Telegram. R�
 - Workflows : `alertes.yml` (toutes les 10 min, secrets `TELEGRAM_BOT_TOKEN`, `TELEGRAM_CHAT_ID` ; sans secrets → avertissement, rien marqué envoyé), `calendrier.yml` (sur modif des données/scripts + chaque nuit, commit de `docs/`). Les deux committent : toujours `git pull --rebase` avant de pousser.
 - Site : https://driplo.github.io/sport-alertes/ (GitHub Pages, branche main, dossier /docs).
 
+## Routine cloud hebdomadaire
+- « Fond d'Écran – mise à jour hebdo des épreuves » (https://claude.ai/code/routines/trig_01C62zDr2WG5HjTrmM31LQWL) : chaque lundi 04:00 UTC (5 h l'hiver, 6 h l'été à Paris), environnement Default, Sonnet. Revérifie J à J+21 (horaires, diffuseurs, liens), ajoute les dates des « Manquants » publiées, régénère docs/ et le CSV, met à jour la section État, et **pousse directement sur main** (choix de l'utilisateur). Pour la modifier : demander à Claude (outil RemoteTrigger) ; pour la supprimer : claude.ai/code/routines.
+
 ## État au 29/11/2026
 - 246 épreuves de fin nov. 2026 à oct. 2027. 10 diffuseurs confirmés, ~210 probables (déduits des contrats : L'Équipe biathlon jusqu'en 2030, France TV–ASO 2026-2030, L'Équipe Diamond League jusqu'en 2028), 26 à confirmer (surtout cyclo-cross).
 - Heures connues pour le biathlon, le ski de fond de Trondheim au Tour de Ski (Trondheim confirmé FIS ; Davos et Tour de Ski d'après etusuora, à revérifier ; courses séparées F/H, sprints = heure des qualifs), les Mondiaux de Falun et les 10 manches de Coupe du monde de cyclo-cross de déc.–janv. (séparées en élite femmes 13:40 / élite hommes 15:10, relevées sur cyclocross24 le 30/11, à revérifier) → les autres épreuves n'ont que le récap du matin.
