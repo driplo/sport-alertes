@@ -117,6 +117,7 @@ def main():
     (DOCS / "index.html").write_text(
         '<!doctype html>\n<html lang="fr">\n<head>\n<meta charset="utf-8">\n'
         '<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">\n'
+        '<link rel="icon" href="favicon.svg" type="image/svg+xml">\n'
         '<style>body{margin:0}[hidden]{display:none!important}</style>\n</head>\n<body>\n'
         + page + "\n</body>\n</html>\n", encoding="utf-8")
     (DOCS / "feeds.json").write_text(json.dumps(feeds, ensure_ascii=False, indent=1), encoding="utf-8")
