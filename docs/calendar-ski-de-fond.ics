@@ -26,7 +26,7 @@ END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
 UID:evt-0004@sport-alertes
-DTSTAMP:20261130T064732Z
+DTSTAMP:20261130T065201Z
 DTSTART;VALUE=DATE:20261129
 DTEND;VALUE=DATE:20261130
 TRANSP:TRANSPARENT
@@ -34,23 +34,23 @@ SUMMARY:⛷️ 20 km libre mass start · Ruka — Eurosport 💳
 LOCATION:Ruka\, Finlande
 DESCRIPTION:Ski de fond · Ski de fond · Coupe du monde FIS\nÉpreuve : 20
   km libre mass start\nDiffusion : Eurosport (payant)\nFiabilité : probabl
- e\nHoraire : non publié\nRegarder : https://www.eurosport.fr/\nSource : w
- ikipedia 2026-27 FIS Cross-Country World Cup + fis-ski.com
+ e\nHoraire : non publié\nRegarder : Eurosport https://www.eurosport.fr/\n
+ Source : wikipedia 2026-27 FIS Cross-Country World Cup + fis-ski.com
 CATEGORIES:Ski de fond
 URL:https://www.eurosport.fr/
 END:VEVENT
 BEGIN:VEVENT
 UID:evt-0007@sport-alertes
-DTSTAMP:20261130T064732Z
+DTSTAMP:20261130T065201Z
 DTSTART;TZID=Europe/Paris:20261204T093000
 DTEND;TZID=Europe/Paris:20261204T110000
 SUMMARY:⛷️ 10 km classique · Trondheim (F) — Eurosport 💳
 LOCATION:Trondheim\, Norvège
 DESCRIPTION:Ski de fond · Ski de fond · Coupe du monde FIS\nÉpreuve : 10
   km classique\nDiffusion : Eurosport (payant)\nFiabilité : probable\nRega
- rder : https://www.eurosport.fr/\nSource : wikipedia 2026-27 FIS Cross-Cou
- ntry World Cup + fis-ski.com \; horaires fis-ski.com (event 63003\, relev
- é le 30/11/2026)
+ rder : Eurosport https://www.eurosport.fr/\nSource : wikipedia 2026-27 FIS
+  Cross-Country World Cup + fis-ski.com \; horaires fis-ski.com (event 6300
+ 3\, relevé le 30/11/2026)
 CATEGORIES:Ski de fond
 URL:https://www.eurosport.fr/
 BEGIN:VALARM
@@ -66,16 +66,16 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:evt-0007-h@sport-alertes
-DTSTAMP:20261130T064732Z
+DTSTAMP:20261130T065201Z
 DTSTART;TZID=Europe/Paris:20261204T121500
 DTEND;TZID=Europe/Paris:20261204T134500
 SUMMARY:⛷️ 10 km classique · Trondheim (H) — Eurosport 💳
 LOCATION:Trondheim\, Norvège
 DESCRIPTION:Ski de fond · Ski de fond · Coupe du monde FIS\nÉpreuve : 10
   km classique\nDiffusion : Eurosport (payant)\nFiabilité : probable\nRega
- rder : https://www.eurosport.fr/\nSource : wikipedia 2026-27 FIS Cross-Cou
- ntry World Cup + fis-ski.com \; horaires fis-ski.com (event 63003\, relev
- é le 30/11/2026)
+ rder : Eurosport https://www.eurosport.fr/\nSource : wikipedia 2026-27 FIS
+  Cross-Country World Cup + fis-ski.com \; horaires fis-ski.com (event 6300
+ 3\, relevé le 30/11/2026)
 CATEGORIES:Ski de fond
 URL:https://www.eurosport.fr/
 BEGIN:VALARM
@@ -91,7 +91,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:evt-0010@sport-alertes
-DTSTAMP:20261130T064732Z
+DTSTAMP:20261130T065201Z
 DTSTART;TZID=Europe/Paris:20261205T101500
 DTEND;TZID=Europe/Paris:20261205T114500
 SUMMARY:⛷️ Sprint libre (qualif 10:15\, finales 12:45) · Trondheim —
@@ -99,9 +99,9 @@ SUMMARY:⛷️ Sprint libre (qualif 10:15\, finales 12:45) · Trondheim —
 LOCATION:Trondheim\, Norvège
 DESCRIPTION:Ski de fond · Ski de fond · Coupe du monde FIS\nÉpreuve : Sp
  rint libre (qualif 10:15\, finales 12:45)\nDiffusion : Eurosport (payant)\
- nFiabilité : probable\nRegarder : https://www.eurosport.fr/\nSource : wik
- ipedia 2026-27 FIS Cross-Country World Cup + fis-ski.com \; horaires fis-s
- ki.com (event 63003\, relevé le 30/11/2026)
+ nFiabilité : probable\nRegarder : Eurosport https://www.eurosport.fr/\nSo
+ urce : wikipedia 2026-27 FIS Cross-Country World Cup + fis-ski.com \; hora
+ ires fis-ski.com (event 63003\, relevé le 30/11/2026)
 CATEGORIES:Ski de fond
 URL:https://www.eurosport.fr/
 BEGIN:VALARM
@@ -119,16 +119,16 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:evt-0014@sport-alertes
-DTSTAMP:20261130T064732Z
+DTSTAMP:20261130T065201Z
 DTSTART;TZID=Europe/Paris:20261206T123000
 DTEND;TZID=Europe/Paris:20261206T140000
 SUMMARY:⛷️ Skiathlon 20 km · Trondheim (F) — Eurosport 💳
 LOCATION:Trondheim\, Norvège
 DESCRIPTION:Ski de fond · Ski de fond · Coupe du monde FIS\nÉpreuve : Sk
  iathlon 20 km\nDiffusion : Eurosport (payant)\nFiabilité : probable\nRega
- rder : https://www.eurosport.fr/\nSource : wikipedia 2026-27 FIS Cross-Cou
- ntry World Cup + fis-ski.com \; horaires fis-ski.com (event 63003\, relev
- é le 30/11/2026)
+ rder : Eurosport https://www.eurosport.fr/\nSource : wikipedia 2026-27 FIS
+  Cross-Country World Cup + fis-ski.com \; horaires fis-ski.com (event 6300
+ 3\, relevé le 30/11/2026)
 CATEGORIES:Ski de fond
 URL:https://www.eurosport.fr/
 BEGIN:VALARM
@@ -144,16 +144,16 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:evt-0014-h@sport-alertes
-DTSTAMP:20261130T064732Z
+DTSTAMP:20261130T065201Z
 DTSTART;TZID=Europe/Paris:20261206T103000
 DTEND;TZID=Europe/Paris:20261206T120000
 SUMMARY:⛷️ Skiathlon 20 km · Trondheim (H) — Eurosport 💳
 LOCATION:Trondheim\, Norvège
 DESCRIPTION:Ski de fond · Ski de fond · Coupe du monde FIS\nÉpreuve : Sk
  iathlon 20 km\nDiffusion : Eurosport (payant)\nFiabilité : probable\nRega
- rder : https://www.eurosport.fr/\nSource : wikipedia 2026-27 FIS Cross-Cou
- ntry World Cup + fis-ski.com \; horaires fis-ski.com (event 63003\, relev
- é le 30/11/2026)
+ rder : Eurosport https://www.eurosport.fr/\nSource : wikipedia 2026-27 FIS
+  Cross-Country World Cup + fis-ski.com \; horaires fis-ski.com (event 6300
+ 3\, relevé le 30/11/2026)
 CATEGORIES:Ski de fond
 URL:https://www.eurosport.fr/
 BEGIN:VALARM
@@ -169,7 +169,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:evt-0017@sport-alertes
-DTSTAMP:20261130T064732Z
+DTSTAMP:20261130T065201Z
 DTSTART;TZID=Europe/Paris:20261211T160000
 DTEND;TZID=Europe/Paris:20261211T173000
 SUMMARY:⛷️ Team sprint libre (finale 18:00) · Davos (F) — Eurosport 
@@ -177,10 +177,10 @@ SUMMARY:⛷️ Team sprint libre (finale 18:00) · Davos (F) — Eurosport
 LOCATION:Davos\, Suisse
 DESCRIPTION:Ski de fond · Ski de fond · Coupe du monde FIS\nÉpreuve : Te
  am sprint libre (finale 18:00)\nDiffusion : Eurosport (payant)\nFiabilité
-  : probable\nRegarder : https://www.eurosport.fr/\nSource : wikipedia 2026
- -27 FIS Cross-Country World Cup + fis-ski.com \; horaires etusuora.com (ho
- raires non confirmés par la FIS\, relevés le 30/11/2026\, à revérifier
- )
+  : probable\nRegarder : Eurosport https://www.eurosport.fr/\nSource : wiki
+ pedia 2026-27 FIS Cross-Country World Cup + fis-ski.com \; horaires etusuo
+ ra.com (horaires non confirmés par la FIS\, relevés le 30/11/2026\, à r
+ evérifier)
 CATEGORIES:Ski de fond
 URL:https://www.eurosport.fr/
 BEGIN:VALARM
@@ -198,7 +198,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:evt-0017-h@sport-alertes
-DTSTAMP:20261130T064732Z
+DTSTAMP:20261130T065201Z
 DTSTART;TZID=Europe/Paris:20261211T163000
 DTEND;TZID=Europe/Paris:20261211T180000
 SUMMARY:⛷️ Team sprint libre (finale 18:30) · Davos (H) — Eurosport 
@@ -206,10 +206,10 @@ SUMMARY:⛷️ Team sprint libre (finale 18:30) · Davos (H) — Eurosport
 LOCATION:Davos\, Suisse
 DESCRIPTION:Ski de fond · Ski de fond · Coupe du monde FIS\nÉpreuve : Te
  am sprint libre (finale 18:30)\nDiffusion : Eurosport (payant)\nFiabilité
-  : probable\nRegarder : https://www.eurosport.fr/\nSource : wikipedia 2026
- -27 FIS Cross-Country World Cup + fis-ski.com \; horaires etusuora.com (ho
- raires non confirmés par la FIS\, relevés le 30/11/2026\, à revérifier
- )
+  : probable\nRegarder : Eurosport https://www.eurosport.fr/\nSource : wiki
+ pedia 2026-27 FIS Cross-Country World Cup + fis-ski.com \; horaires etusuo
+ ra.com (horaires non confirmés par la FIS\, relevés le 30/11/2026\, à r
+ evérifier)
 CATEGORIES:Ski de fond
 URL:https://www.eurosport.fr/
 BEGIN:VALARM
@@ -227,7 +227,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:evt-0021@sport-alertes
-DTSTAMP:20261130T064732Z
+DTSTAMP:20261130T065201Z
 DTSTART;TZID=Europe/Paris:20261212T143000
 DTEND;TZID=Europe/Paris:20261212T160000
 SUMMARY:⛷️ Sprint libre (qualif 14:30\, finales 17:00) · Davos (F) —
@@ -235,10 +235,10 @@ SUMMARY:⛷️ Sprint libre (qualif 14:30\, finales 17:00) · Davos (F) —
 LOCATION:Davos\, Suisse
 DESCRIPTION:Ski de fond · Ski de fond · Coupe du monde FIS\nÉpreuve : Sp
  rint libre (qualif 14:30\, finales 17:00)\nDiffusion : Eurosport (payant)\
- nFiabilité : probable\nRegarder : https://www.eurosport.fr/\nSource : wik
- ipedia 2026-27 FIS Cross-Country World Cup + fis-ski.com \; horaires etusu
- ora.com (horaires non confirmés par la FIS\, relevés le 30/11/2026\, à 
- revérifier)
+ nFiabilité : probable\nRegarder : Eurosport https://www.eurosport.fr/\nSo
+ urce : wikipedia 2026-27 FIS Cross-Country World Cup + fis-ski.com \; hora
+ ires etusuora.com (horaires non confirmés par la FIS\, relevés le 30/11/
+ 2026\, à revérifier)
 CATEGORIES:Ski de fond
 URL:https://www.eurosport.fr/
 BEGIN:VALARM
@@ -256,7 +256,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:evt-0021-h@sport-alertes
-DTSTAMP:20261130T064732Z
+DTSTAMP:20261130T065201Z
 DTSTART;TZID=Europe/Paris:20261212T150000
 DTEND;TZID=Europe/Paris:20261212T163000
 SUMMARY:⛷️ Sprint libre (qualif 15:00\, finales 17:30) · Davos (H) —
@@ -264,10 +264,10 @@ SUMMARY:⛷️ Sprint libre (qualif 15:00\, finales 17:30) · Davos (H) —
 LOCATION:Davos\, Suisse
 DESCRIPTION:Ski de fond · Ski de fond · Coupe du monde FIS\nÉpreuve : Sp
  rint libre (qualif 15:00\, finales 17:30)\nDiffusion : Eurosport (payant)\
- nFiabilité : probable\nRegarder : https://www.eurosport.fr/\nSource : wik
- ipedia 2026-27 FIS Cross-Country World Cup + fis-ski.com \; horaires etusu
- ora.com (horaires non confirmés par la FIS\, relevés le 30/11/2026\, à 
- revérifier)
+ nFiabilité : probable\nRegarder : Eurosport https://www.eurosport.fr/\nSo
+ urce : wikipedia 2026-27 FIS Cross-Country World Cup + fis-ski.com \; hora
+ ires etusuora.com (horaires non confirmés par la FIS\, relevés le 30/11/
+ 2026\, à revérifier)
 CATEGORIES:Ski de fond
 URL:https://www.eurosport.fr/
 BEGIN:VALARM
@@ -285,16 +285,17 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:evt-0026@sport-alertes
-DTSTAMP:20261130T064732Z
+DTSTAMP:20261130T065201Z
 DTSTART;TZID=Europe/Paris:20261213T110000
 DTEND;TZID=Europe/Paris:20261213T123000
 SUMMARY:⛷️ 5 km libre (heat mass start) · Davos (F) — Eurosport 💳
 LOCATION:Davos\, Suisse
 DESCRIPTION:Ski de fond · Ski de fond · Coupe du monde FIS\nÉpreuve : 5 
  km libre (heat mass start)\nDiffusion : Eurosport (payant)\nFiabilité : p
- robable\nRegarder : https://www.eurosport.fr/\nSource : wikipedia 2026-27 
- FIS Cross-Country World Cup + fis-ski.com \; horaires etusuora.com (horair
- es non confirmés par la FIS\, relevés le 30/11/2026\, à revérifier)
+ robable\nRegarder : Eurosport https://www.eurosport.fr/\nSource : wikipedi
+ a 2026-27 FIS Cross-Country World Cup + fis-ski.com \; horaires etusuora.c
+ om (horaires non confirmés par la FIS\, relevés le 30/11/2026\, à revé
+ rifier)
 CATEGORIES:Ski de fond
 URL:https://www.eurosport.fr/
 BEGIN:VALARM
@@ -312,16 +313,17 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:evt-0026-h@sport-alertes
-DTSTAMP:20261130T064732Z
+DTSTAMP:20261130T065201Z
 DTSTART;TZID=Europe/Paris:20261213T140000
 DTEND;TZID=Europe/Paris:20261213T153000
 SUMMARY:⛷️ 5 km libre (heat mass start) · Davos (H) — Eurosport 💳
 LOCATION:Davos\, Suisse
 DESCRIPTION:Ski de fond · Ski de fond · Coupe du monde FIS\nÉpreuve : 5 
  km libre (heat mass start)\nDiffusion : Eurosport (payant)\nFiabilité : p
- robable\nRegarder : https://www.eurosport.fr/\nSource : wikipedia 2026-27 
- FIS Cross-Country World Cup + fis-ski.com \; horaires etusuora.com (horair
- es non confirmés par la FIS\, relevés le 30/11/2026\, à revérifier)
+ robable\nRegarder : Eurosport https://www.eurosport.fr/\nSource : wikipedi
+ a 2026-27 FIS Cross-Country World Cup + fis-ski.com \; horaires etusuora.c
+ om (horaires non confirmés par la FIS\, relevés le 30/11/2026\, à revé
+ rifier)
 CATEGORIES:Ski de fond
 URL:https://www.eurosport.fr/
 BEGIN:VALARM
@@ -339,7 +341,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:evt-0038@sport-alertes
-DTSTAMP:20261130T064732Z
+DTSTAMP:20261130T065201Z
 DTSTART;TZID=Europe/Paris:20270101T114500
 DTEND;TZID=Europe/Paris:20270101T131500
 SUMMARY:⛷️ Sprint classique (étape 1) (qualif 11:45\, finales 14:15) 
@@ -349,9 +351,10 @@ LOCATION:Les Rousses\, France
 DESCRIPTION:Ski de fond · Ski de fond · Tour de Ski\nÉpreuve : Sprint cl
  assique (étape 1) (qualif 11:45\, finales 14:15)\nDiffusion : Eurosport (
  + L'Équipe pour les étapes françaises ?) (payant)\nFiabilité : probabl
- e\nRegarder : https://www.lequipe.fr/tv/\nSource : wikipedia 2026-27 FIS C
- ross-Country World Cup + fis-ski.com \; horaires etusuora.com (horaires no
- n confirmés par la FIS\, relevés le 30/11/2026\, à revérifier)
+ e\nRegarder : L'Équipe https://www.lequipe.fr/tv/\nRegarder : Eurosport h
+ ttps://www.eurosport.fr/\nSource : wikipedia 2026-27 FIS Cross-Country Wor
+ ld Cup + fis-ski.com \; horaires etusuora.com (horaires non confirmés par
+  la FIS\, relevés le 30/11/2026\, à revérifier)
 CATEGORIES:Ski de fond
 URL:https://www.lequipe.fr/tv/
 BEGIN:VALARM
@@ -371,7 +374,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:evt-0042@sport-alertes
-DTSTAMP:20261130T064732Z
+DTSTAMP:20261130T065201Z
 DTSTART;TZID=Europe/Paris:20270102T101500
 DTEND;TZID=Europe/Paris:20270102T114500
 SUMMARY:⛷️ 20 km classique mass start (étape 2) · Les Rousses (F) —
@@ -379,10 +382,11 @@ SUMMARY:⛷️ 20 km classique mass start (étape 2) · Les Rousses (F) —
 LOCATION:Les Rousses\, France
 DESCRIPTION:Ski de fond · Ski de fond · Tour de Ski\nÉpreuve : 20 km cla
  ssique mass start (étape 2)\nDiffusion : Eurosport (+ L'Équipe pour les 
- étapes françaises ?) (payant)\nFiabilité : probable\nRegarder : https:/
- /www.lequipe.fr/tv/\nSource : wikipedia 2026-27 FIS Cross-Country World Cu
- p + fis-ski.com \; horaires etusuora.com (horaires non confirmés par la F
- IS\, relevés le 30/11/2026\, à revérifier)
+ étapes françaises ?) (payant)\nFiabilité : probable\nRegarder : L'Équi
+ pe https://www.lequipe.fr/tv/\nRegarder : Eurosport https://www.eurosport.
+ fr/\nSource : wikipedia 2026-27 FIS Cross-Country World Cup + fis-ski.com 
+ \; horaires etusuora.com (horaires non confirmés par la FIS\, relevés le
+  30/11/2026\, à revérifier)
 CATEGORIES:Ski de fond
 URL:https://www.lequipe.fr/tv/
 BEGIN:VALARM
@@ -400,7 +404,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:evt-0042-h@sport-alertes
-DTSTAMP:20261130T064732Z
+DTSTAMP:20261130T065201Z
 DTSTART;TZID=Europe/Paris:20270102T141500
 DTEND;TZID=Europe/Paris:20270102T154500
 SUMMARY:⛷️ 20 km classique mass start (étape 2) · Les Rousses (H) —
@@ -408,10 +412,11 @@ SUMMARY:⛷️ 20 km classique mass start (étape 2) · Les Rousses (H) —
 LOCATION:Les Rousses\, France
 DESCRIPTION:Ski de fond · Ski de fond · Tour de Ski\nÉpreuve : 20 km cla
  ssique mass start (étape 2)\nDiffusion : Eurosport (+ L'Équipe pour les 
- étapes françaises ?) (payant)\nFiabilité : probable\nRegarder : https:/
- /www.lequipe.fr/tv/\nSource : wikipedia 2026-27 FIS Cross-Country World Cu
- p + fis-ski.com \; horaires etusuora.com (horaires non confirmés par la F
- IS\, relevés le 30/11/2026\, à revérifier)
+ étapes françaises ?) (payant)\nFiabilité : probable\nRegarder : L'Équi
+ pe https://www.lequipe.fr/tv/\nRegarder : Eurosport https://www.eurosport.
+ fr/\nSource : wikipedia 2026-27 FIS Cross-Country World Cup + fis-ski.com 
+ \; horaires etusuora.com (horaires non confirmés par la FIS\, relevés le
+  30/11/2026\, à revérifier)
 CATEGORIES:Ski de fond
 URL:https://www.lequipe.fr/tv/
 BEGIN:VALARM
@@ -429,7 +434,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:evt-0046@sport-alertes
-DTSTAMP:20261130T064732Z
+DTSTAMP:20261130T065201Z
 DTSTART;TZID=Europe/Paris:20270103T131500
 DTEND;TZID=Europe/Paris:20270103T144500
 SUMMARY:⛷️ 15 km libre poursuite (étape 3) · Les Rousses (F) — Euro
@@ -437,10 +442,11 @@ SUMMARY:⛷️ 15 km libre poursuite (étape 3) · Les Rousses (F) — Euro
 LOCATION:Les Rousses\, France
 DESCRIPTION:Ski de fond · Ski de fond · Tour de Ski\nÉpreuve : 15 km lib
  re poursuite (étape 3)\nDiffusion : Eurosport (+ L'Équipe pour les étap
- es françaises ?) (payant)\nFiabilité : probable\nRegarder : https://www.
- lequipe.fr/tv/\nSource : wikipedia 2026-27 FIS Cross-Country World Cup + f
- is-ski.com \; horaires etusuora.com (horaires non confirmés par la FIS\, 
- relevés le 30/11/2026\, à revérifier)
+ es françaises ?) (payant)\nFiabilité : probable\nRegarder : L'Équipe ht
+ tps://www.lequipe.fr/tv/\nRegarder : Eurosport https://www.eurosport.fr/\n
+ Source : wikipedia 2026-27 FIS Cross-Country World Cup + fis-ski.com \; ho
+ raires etusuora.com (horaires non confirmés par la FIS\, relevés le 30/1
+ 1/2026\, à revérifier)
 CATEGORIES:Ski de fond
 URL:https://www.lequipe.fr/tv/
 BEGIN:VALARM
@@ -458,7 +464,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:evt-0046-h@sport-alertes
-DTSTAMP:20261130T064732Z
+DTSTAMP:20261130T065201Z
 DTSTART;TZID=Europe/Paris:20270103T153000
 DTEND;TZID=Europe/Paris:20270103T170000
 SUMMARY:⛷️ 15 km libre poursuite (étape 3) · Les Rousses (H) — Euro
@@ -466,10 +472,11 @@ SUMMARY:⛷️ 15 km libre poursuite (étape 3) · Les Rousses (H) — Euro
 LOCATION:Les Rousses\, France
 DESCRIPTION:Ski de fond · Ski de fond · Tour de Ski\nÉpreuve : 15 km lib
  re poursuite (étape 3)\nDiffusion : Eurosport (+ L'Équipe pour les étap
- es françaises ?) (payant)\nFiabilité : probable\nRegarder : https://www.
- lequipe.fr/tv/\nSource : wikipedia 2026-27 FIS Cross-Country World Cup + f
- is-ski.com \; horaires etusuora.com (horaires non confirmés par la FIS\, 
- relevés le 30/11/2026\, à revérifier)
+ es françaises ?) (payant)\nFiabilité : probable\nRegarder : L'Équipe ht
+ tps://www.lequipe.fr/tv/\nRegarder : Eurosport https://www.eurosport.fr/\n
+ Source : wikipedia 2026-27 FIS Cross-Country World Cup + fis-ski.com \; ho
+ raires etusuora.com (horaires non confirmés par la FIS\, relevés le 30/1
+ 1/2026\, à revérifier)
 CATEGORIES:Ski de fond
 URL:https://www.lequipe.fr/tv/
 BEGIN:VALARM
@@ -487,7 +494,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:evt-0047@sport-alertes
-DTSTAMP:20261130T064732Z
+DTSTAMP:20261130T065201Z
 DTSTART;TZID=Europe/Paris:20270105T154000
 DTEND;TZID=Europe/Paris:20270105T171000
 SUMMARY:⛷️ 15 km classique mass start (étape 4) · Oberstdorf (F) — 
@@ -495,9 +502,10 @@ SUMMARY:⛷️ 15 km classique mass start (étape 4) · Oberstdorf (F) —
 LOCATION:Oberstdorf\, Allemagne
 DESCRIPTION:Ski de fond · Ski de fond · Tour de Ski\nÉpreuve : 15 km cla
  ssique mass start (étape 4)\nDiffusion : Eurosport (payant)\nFiabilité :
-  probable\nRegarder : https://www.eurosport.fr/\nSource : wikipedia 2026-2
- 7 FIS Cross-Country World Cup + fis-ski.com \; horaires etusuora.com (hora
- ires non confirmés par la FIS\, relevés le 30/11/2026\, à revérifier)
+  probable\nRegarder : Eurosport https://www.eurosport.fr/\nSource : wikipe
+ dia 2026-27 FIS Cross-Country World Cup + fis-ski.com \; horaires etusuora
+ .com (horaires non confirmés par la FIS\, relevés le 30/11/2026\, à rev
+ érifier)
 CATEGORIES:Ski de fond
 URL:https://www.eurosport.fr/
 BEGIN:VALARM
@@ -515,7 +523,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:evt-0047-h@sport-alertes
-DTSTAMP:20261130T064732Z
+DTSTAMP:20261130T065201Z
 DTSTART;TZID=Europe/Paris:20270105T131500
 DTEND;TZID=Europe/Paris:20270105T144500
 SUMMARY:⛷️ 15 km classique mass start (étape 4) · Oberstdorf (H) — 
@@ -523,9 +531,10 @@ SUMMARY:⛷️ 15 km classique mass start (étape 4) · Oberstdorf (H) —
 LOCATION:Oberstdorf\, Allemagne
 DESCRIPTION:Ski de fond · Ski de fond · Tour de Ski\nÉpreuve : 15 km cla
  ssique mass start (étape 4)\nDiffusion : Eurosport (payant)\nFiabilité :
-  probable\nRegarder : https://www.eurosport.fr/\nSource : wikipedia 2026-2
- 7 FIS Cross-Country World Cup + fis-ski.com \; horaires etusuora.com (hora
- ires non confirmés par la FIS\, relevés le 30/11/2026\, à revérifier)
+  probable\nRegarder : Eurosport https://www.eurosport.fr/\nSource : wikipe
+ dia 2026-27 FIS Cross-Country World Cup + fis-ski.com \; horaires etusuora
+ .com (horaires non confirmés par la FIS\, relevés le 30/11/2026\, à rev
+ érifier)
 CATEGORIES:Ski de fond
 URL:https://www.eurosport.fr/
 BEGIN:VALARM
@@ -543,7 +552,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:evt-0049@sport-alertes
-DTSTAMP:20261130T064732Z
+DTSTAMP:20261130T065201Z
 DTSTART;TZID=Europe/Paris:20270106T130000
 DTEND;TZID=Europe/Paris:20270106T143000
 SUMMARY:⛷️ 5 km libre heat mass start (étape 5) · Oberstdorf (F) — 
@@ -551,9 +560,10 @@ SUMMARY:⛷️ 5 km libre heat mass start (étape 5) · Oberstdorf (F) —
 LOCATION:Oberstdorf\, Allemagne
 DESCRIPTION:Ski de fond · Ski de fond · Tour de Ski\nÉpreuve : 5 km libr
  e heat mass start (étape 5)\nDiffusion : Eurosport (payant)\nFiabilité :
-  probable\nRegarder : https://www.eurosport.fr/\nSource : wikipedia 2026-2
- 7 FIS Cross-Country World Cup + fis-ski.com \; horaires etusuora.com (hora
- ires non confirmés par la FIS\, relevés le 30/11/2026\, à revérifier)
+  probable\nRegarder : Eurosport https://www.eurosport.fr/\nSource : wikipe
+ dia 2026-27 FIS Cross-Country World Cup + fis-ski.com \; horaires etusuora
+ .com (horaires non confirmés par la FIS\, relevés le 30/11/2026\, à rev
+ érifier)
 CATEGORIES:Ski de fond
 URL:https://www.eurosport.fr/
 BEGIN:VALARM
@@ -571,7 +581,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:evt-0049-h@sport-alertes
-DTSTAMP:20261130T064732Z
+DTSTAMP:20261130T065201Z
 DTSTART;TZID=Europe/Paris:20270106T153000
 DTEND;TZID=Europe/Paris:20270106T170000
 SUMMARY:⛷️ 5 km libre heat mass start (étape 5) · Oberstdorf (H) — 
@@ -579,9 +589,10 @@ SUMMARY:⛷️ 5 km libre heat mass start (étape 5) · Oberstdorf (H) —
 LOCATION:Oberstdorf\, Allemagne
 DESCRIPTION:Ski de fond · Ski de fond · Tour de Ski\nÉpreuve : 5 km libr
  e heat mass start (étape 5)\nDiffusion : Eurosport (payant)\nFiabilité :
-  probable\nRegarder : https://www.eurosport.fr/\nSource : wikipedia 2026-2
- 7 FIS Cross-Country World Cup + fis-ski.com \; horaires etusuora.com (hora
- ires non confirmés par la FIS\, relevés le 30/11/2026\, à revérifier)
+  probable\nRegarder : Eurosport https://www.eurosport.fr/\nSource : wikipe
+ dia 2026-27 FIS Cross-Country World Cup + fis-ski.com \; horaires etusuora
+ .com (horaires non confirmés par la FIS\, relevés le 30/11/2026\, à rev
+ érifier)
 CATEGORIES:Ski de fond
 URL:https://www.eurosport.fr/
 BEGIN:VALARM
@@ -599,7 +610,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:evt-0052@sport-alertes
-DTSTAMP:20261130T064732Z
+DTSTAMP:20261130T065201Z
 DTSTART;TZID=Europe/Paris:20270108T130000
 DTEND;TZID=Europe/Paris:20270108T143000
 SUMMARY:⛷️ Skiathlon 15 km (étape 6) · Val di Fiemme (F) — Eurospor
@@ -607,9 +618,9 @@ SUMMARY:⛷️ Skiathlon 15 km (étape 6) · Val di Fiemme (F) — Eurospor
 LOCATION:Val di Fiemme\, Italie
 DESCRIPTION:Ski de fond · Ski de fond · Tour de Ski\nÉpreuve : Skiathlon
   15 km (étape 6)\nDiffusion : Eurosport (payant)\nFiabilité : probable\n
- Regarder : https://www.eurosport.fr/\nSource : wikipedia 2026-27 FIS Cross
- -Country World Cup + fis-ski.com \; horaires etusuora.com (horaires non co
- nfirmés par la FIS\, relevés le 30/11/2026\, à revérifier)
+ Regarder : Eurosport https://www.eurosport.fr/\nSource : wikipedia 2026-27
+  FIS Cross-Country World Cup + fis-ski.com \; horaires etusuora.com (horai
+ res non confirmés par la FIS\, relevés le 30/11/2026\, à revérifier)
 CATEGORIES:Ski de fond
 URL:https://www.eurosport.fr/
 BEGIN:VALARM
@@ -627,7 +638,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:evt-0052-h@sport-alertes
-DTSTAMP:20261130T064732Z
+DTSTAMP:20261130T065201Z
 DTSTART;TZID=Europe/Paris:20270108T153000
 DTEND;TZID=Europe/Paris:20270108T170000
 SUMMARY:⛷️ Skiathlon 15 km (étape 6) · Val di Fiemme (H) — Eurospor
@@ -635,9 +646,9 @@ SUMMARY:⛷️ Skiathlon 15 km (étape 6) · Val di Fiemme (H) — Eurospor
 LOCATION:Val di Fiemme\, Italie
 DESCRIPTION:Ski de fond · Ski de fond · Tour de Ski\nÉpreuve : Skiathlon
   15 km (étape 6)\nDiffusion : Eurosport (payant)\nFiabilité : probable\n
- Regarder : https://www.eurosport.fr/\nSource : wikipedia 2026-27 FIS Cross
- -Country World Cup + fis-ski.com \; horaires etusuora.com (horaires non co
- nfirmés par la FIS\, relevés le 30/11/2026\, à revérifier)
+ Regarder : Eurosport https://www.eurosport.fr/\nSource : wikipedia 2026-27
+  FIS Cross-Country World Cup + fis-ski.com \; horaires etusuora.com (horai
+ res non confirmés par la FIS\, relevés le 30/11/2026\, à revérifier)
 CATEGORIES:Ski de fond
 URL:https://www.eurosport.fr/
 BEGIN:VALARM
@@ -655,7 +666,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:evt-0056@sport-alertes
-DTSTAMP:20261130T064732Z
+DTSTAMP:20261130T065201Z
 DTSTART;TZID=Europe/Paris:20270109T123000
 DTEND;TZID=Europe/Paris:20270109T140000
 SUMMARY:⛷️ Sprint libre (étape 7) (qualif 12:30\, finales 15:00) · Va
@@ -663,10 +674,10 @@ SUMMARY:⛷️ Sprint libre (étape 7) (qualif 12:30\, finales 15:00) · Va
 LOCATION:Val di Fiemme\, Italie
 DESCRIPTION:Ski de fond · Ski de fond · Tour de Ski\nÉpreuve : Sprint li
  bre (étape 7) (qualif 12:30\, finales 15:00)\nDiffusion : Eurosport (paya
- nt)\nFiabilité : probable\nRegarder : https://www.eurosport.fr/\nSource :
-  wikipedia 2026-27 FIS Cross-Country World Cup + fis-ski.com \; horaires e
- tusuora.com (horaires non confirmés par la FIS\, relevés le 30/11/2026\,
-  à revérifier)
+ nt)\nFiabilité : probable\nRegarder : Eurosport https://www.eurosport.fr/
+ \nSource : wikipedia 2026-27 FIS Cross-Country World Cup + fis-ski.com \; 
+ horaires etusuora.com (horaires non confirmés par la FIS\, relevés le 30
+ /11/2026\, à revérifier)
 CATEGORIES:Ski de fond
 URL:https://www.eurosport.fr/
 BEGIN:VALARM
@@ -684,7 +695,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:evt-0056-h@sport-alertes
-DTSTAMP:20261130T064732Z
+DTSTAMP:20261130T065201Z
 DTSTART;TZID=Europe/Paris:20270109T130000
 DTEND;TZID=Europe/Paris:20270109T143000
 SUMMARY:⛷️ Sprint libre (étape 7) (qualif 13:00\, finales 15:30) · Va
@@ -692,10 +703,10 @@ SUMMARY:⛷️ Sprint libre (étape 7) (qualif 13:00\, finales 15:30) · Va
 LOCATION:Val di Fiemme\, Italie
 DESCRIPTION:Ski de fond · Ski de fond · Tour de Ski\nÉpreuve : Sprint li
  bre (étape 7) (qualif 13:00\, finales 15:30)\nDiffusion : Eurosport (paya
- nt)\nFiabilité : probable\nRegarder : https://www.eurosport.fr/\nSource :
-  wikipedia 2026-27 FIS Cross-Country World Cup + fis-ski.com \; horaires e
- tusuora.com (horaires non confirmés par la FIS\, relevés le 30/11/2026\,
-  à revérifier)
+ nt)\nFiabilité : probable\nRegarder : Eurosport https://www.eurosport.fr/
+ \nSource : wikipedia 2026-27 FIS Cross-Country World Cup + fis-ski.com \; 
+ horaires etusuora.com (horaires non confirmés par la FIS\, relevés le 30
+ /11/2026\, à revérifier)
 CATEGORIES:Ski de fond
 URL:https://www.eurosport.fr/
 BEGIN:VALARM
@@ -713,7 +724,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:evt-0059@sport-alertes
-DTSTAMP:20261130T064732Z
+DTSTAMP:20261130T065201Z
 DTSTART;TZID=Europe/Paris:20270110T154000
 DTEND;TZID=Europe/Paris:20270110T171000
 SUMMARY:⛷️ 10 km libre montée finale (étape 8) · Val di Fiemme (F) 
@@ -721,9 +732,10 @@ SUMMARY:⛷️ 10 km libre montée finale (étape 8) · Val di Fiemme (F)
 LOCATION:Val di Fiemme\, Italie
 DESCRIPTION:Ski de fond · Ski de fond · Tour de Ski\nÉpreuve : 10 km lib
  re montée finale (étape 8)\nDiffusion : Eurosport (payant)\nFiabilité :
-  probable\nRegarder : https://www.eurosport.fr/\nSource : wikipedia 2026-2
- 7 FIS Cross-Country World Cup + fis-ski.com \; horaires etusuora.com (hora
- ires non confirmés par la FIS\, relevés le 30/11/2026\, à revérifier)
+  probable\nRegarder : Eurosport https://www.eurosport.fr/\nSource : wikipe
+ dia 2026-27 FIS Cross-Country World Cup + fis-ski.com \; horaires etusuora
+ .com (horaires non confirmés par la FIS\, relevés le 30/11/2026\, à rev
+ érifier)
 CATEGORIES:Ski de fond
 URL:https://www.eurosport.fr/
 BEGIN:VALARM
@@ -741,7 +753,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:evt-0059-h@sport-alertes
-DTSTAMP:20261130T064732Z
+DTSTAMP:20261130T065201Z
 DTSTART;TZID=Europe/Paris:20270110T123500
 DTEND;TZID=Europe/Paris:20270110T140500
 SUMMARY:⛷️ 10 km libre montée finale (étape 8) · Val di Fiemme (H) 
@@ -749,9 +761,10 @@ SUMMARY:⛷️ 10 km libre montée finale (étape 8) · Val di Fiemme (H)
 LOCATION:Val di Fiemme\, Italie
 DESCRIPTION:Ski de fond · Ski de fond · Tour de Ski\nÉpreuve : 10 km lib
  re montée finale (étape 8)\nDiffusion : Eurosport (payant)\nFiabilité :
-  probable\nRegarder : https://www.eurosport.fr/\nSource : wikipedia 2026-2
- 7 FIS Cross-Country World Cup + fis-ski.com \; horaires etusuora.com (hora
- ires non confirmés par la FIS\, relevés le 30/11/2026\, à revérifier)
+  probable\nRegarder : Eurosport https://www.eurosport.fr/\nSource : wikipe
+ dia 2026-27 FIS Cross-Country World Cup + fis-ski.com \; horaires etusuora
+ .com (horaires non confirmés par la FIS\, relevés le 30/11/2026\, à rev
+ érifier)
 CATEGORIES:Ski de fond
 URL:https://www.eurosport.fr/
 BEGIN:VALARM
@@ -769,7 +782,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:evt-0071@sport-alertes
-DTSTAMP:20261130T064732Z
+DTSTAMP:20261130T065201Z
 DTSTART;VALUE=DATE:20270122
 DTEND;VALUE=DATE:20270123
 TRANSP:TRANSPARENT
@@ -777,14 +790,14 @@ SUMMARY:⛷️ Relais mixte 4x5 km · Engadin (mixte) — Eurosport 💳
 LOCATION:Engadin\, Suisse
 DESCRIPTION:Ski de fond · Ski de fond · Coupe du monde FIS\nÉpreuve : Re
  lais mixte 4x5 km\nDiffusion : Eurosport (payant)\nFiabilité : probable\n
- Horaire : non publié\nRegarder : https://www.eurosport.fr/\nSource : wiki
- pedia 2026-27 FIS Cross-Country World Cup + fis-ski.com
+ Horaire : non publié\nRegarder : Eurosport https://www.eurosport.fr/\nSou
+ rce : wikipedia 2026-27 FIS Cross-Country World Cup + fis-ski.com
 CATEGORIES:Ski de fond
 URL:https://www.eurosport.fr/
 END:VEVENT
 BEGIN:VEVENT
 UID:evt-0075@sport-alertes
-DTSTAMP:20261130T064732Z
+DTSTAMP:20261130T065201Z
 DTSTART;VALUE=DATE:20270123
 DTEND;VALUE=DATE:20270124
 TRANSP:TRANSPARENT
@@ -792,14 +805,14 @@ SUMMARY:⛷️ Sprint libre · Engadin — Eurosport 💳
 LOCATION:Engadin\, Suisse
 DESCRIPTION:Ski de fond · Ski de fond · Coupe du monde FIS\nÉpreuve : Sp
  rint libre\nDiffusion : Eurosport (payant)\nFiabilité : probable\nHoraire
-  : non publié\nRegarder : https://www.eurosport.fr/\nSource : wikipedia 2
- 026-27 FIS Cross-Country World Cup + fis-ski.com
+  : non publié\nRegarder : Eurosport https://www.eurosport.fr/\nSource : w
+ ikipedia 2026-27 FIS Cross-Country World Cup + fis-ski.com
 CATEGORIES:Ski de fond
 URL:https://www.eurosport.fr/
 END:VEVENT
 BEGIN:VEVENT
 UID:evt-0079@sport-alertes
-DTSTAMP:20261130T064732Z
+DTSTAMP:20261130T065201Z
 DTSTART;VALUE=DATE:20270124
 DTEND;VALUE=DATE:20270125
 TRANSP:TRANSPARENT
@@ -807,14 +820,14 @@ SUMMARY:⛷️ 20 km libre mass start · Engadin — Eurosport 💳
 LOCATION:Engadin\, Suisse
 DESCRIPTION:Ski de fond · Ski de fond · Coupe du monde FIS\nÉpreuve : 20
   km libre mass start\nDiffusion : Eurosport (payant)\nFiabilité : probabl
- e\nHoraire : non publié\nRegarder : https://www.eurosport.fr/\nSource : w
- ikipedia 2026-27 FIS Cross-Country World Cup + fis-ski.com
+ e\nHoraire : non publié\nRegarder : Eurosport https://www.eurosport.fr/\n
+ Source : wikipedia 2026-27 FIS Cross-Country World Cup + fis-ski.com
 CATEGORIES:Ski de fond
 URL:https://www.eurosport.fr/
 END:VEVENT
 BEGIN:VEVENT
 UID:evt-0081@sport-alertes
-DTSTAMP:20261130T064732Z
+DTSTAMP:20261130T065201Z
 DTSTART;VALUE=DATE:20270129
 DTEND;VALUE=DATE:20270130
 TRANSP:TRANSPARENT
@@ -822,14 +835,14 @@ SUMMARY:⛷️ 10 km libre · Toblach — Eurosport 💳
 LOCATION:Toblach\, Italie
 DESCRIPTION:Ski de fond · Ski de fond · Coupe du monde FIS\nÉpreuve : 10
   km libre\nDiffusion : Eurosport (payant)\nFiabilité : probable\nHoraire 
- : non publié\nRegarder : https://www.eurosport.fr/\nSource : wikipedia 20
- 26-27 FIS Cross-Country World Cup + fis-ski.com
+ : non publié\nRegarder : Eurosport https://www.eurosport.fr/\nSource : wi
+ kipedia 2026-27 FIS Cross-Country World Cup + fis-ski.com
 CATEGORIES:Ski de fond
 URL:https://www.eurosport.fr/
 END:VEVENT
 BEGIN:VEVENT
 UID:evt-0083@sport-alertes
-DTSTAMP:20261130T064732Z
+DTSTAMP:20261130T065201Z
 DTSTART;VALUE=DATE:20270130
 DTEND;VALUE=DATE:20270131
 TRANSP:TRANSPARENT
@@ -837,14 +850,14 @@ SUMMARY:⛷️ Sprint libre · Toblach — Eurosport 💳
 LOCATION:Toblach\, Italie
 DESCRIPTION:Ski de fond · Ski de fond · Coupe du monde FIS\nÉpreuve : Sp
  rint libre\nDiffusion : Eurosport (payant)\nFiabilité : probable\nHoraire
-  : non publié\nRegarder : https://www.eurosport.fr/\nSource : wikipedia 2
- 026-27 FIS Cross-Country World Cup + fis-ski.com
+  : non publié\nRegarder : Eurosport https://www.eurosport.fr/\nSource : w
+ ikipedia 2026-27 FIS Cross-Country World Cup + fis-ski.com
 CATEGORIES:Ski de fond
 URL:https://www.eurosport.fr/
 END:VEVENT
 BEGIN:VEVENT
 UID:evt-0085@sport-alertes
-DTSTAMP:20261130T064732Z
+DTSTAMP:20261130T065201Z
 DTSTART;VALUE=DATE:20270131
 DTEND;VALUE=DATE:20270201
 TRANSP:TRANSPARENT
@@ -852,46 +865,57 @@ SUMMARY:⛷️ 20 km classique mass start · Toblach — Eurosport 💳
 LOCATION:Toblach\, Italie
 DESCRIPTION:Ski de fond · Ski de fond · Coupe du monde FIS\nÉpreuve : 20
   km classique mass start\nDiffusion : Eurosport (payant)\nFiabilité : pro
- bable\nHoraire : non publié\nRegarder : https://www.eurosport.fr/\nSource
-  : wikipedia 2026-27 FIS Cross-Country World Cup + fis-ski.com
+ bable\nHoraire : non publié\nRegarder : Eurosport https://www.eurosport.f
+ r/\nSource : wikipedia 2026-27 FIS Cross-Country World Cup + fis-ski.com
 CATEGORIES:Ski de fond
 URL:https://www.eurosport.fr/
 END:VEVENT
 BEGIN:VEVENT
 UID:evt-0249@sport-alertes
-DTSTAMP:20261130T064732Z
+DTSTAMP:20261130T065201Z
 DTSTART;VALUE=DATE:20270131
 DTEND;VALUE=DATE:20270201
 TRANSP:TRANSPARENT
 SUMMARY:⛷️ Marcialonga 70 km classique (Ski Classics) · Val di Fiemme 
- – Val di Fassa — Non communiqué (stream Ski Classics ?) ❔
+ – Val di Fassa — Pas de chaîne française – SC Play\, YouTube Ski C
+ lassics ❔
 LOCATION:Val di Fiemme – Val di Fassa\, Italie
 DESCRIPTION:Ski de fond · Ski de fond · Courses mythiques\nÉpreuve : Mar
- cialonga 70 km classique (Ski Classics)\nDiffusion : Non communiqué (stre
- am Ski Classics ?) (à confirmer)\nFiabilité : à confirmer (aucune diffu
- sion France annoncée au 30/11/2026)\nHoraire : non publié\nSource : skic
- lassics.com + worldloppet.com (relevé le 30/11/2026)
+ cialonga 70 km classique (Ski Classics)\nDiffusion : Pas de chaîne franç
+ aise – SC Play\, YouTube Ski Classics (à confirmer)\nFiabilité : à co
+ nfirmer (aucune diffusion France annoncée au 30/11/2026)\nHoraire : non p
+ ublié\nRegarder : SC Play https://scplay.skiclassics.com/ (Plateforme vid
+ éo de Ski Classics)\nRegarder : YouTube Ski Classics https://www.youtube.
+ com/@sctheskicommunity\nSource : skiclassics.com + worldloppet.com (relev
+ é le 30/11/2026)
 CATEGORIES:Ski de fond
+URL:https://scplay.skiclassics.com/
 END:VEVENT
 BEGIN:VEVENT
 UID:evt-0250@sport-alertes
-DTSTAMP:20261130T064732Z
+DTSTAMP:20261130T065201Z
 DTSTART;VALUE=DATE:20270206
 DTEND;VALUE=DATE:20270208
 TRANSP:TRANSPARENT
 SUMMARY:⛷️ König-Ludwig-Lauf 50 km (Ski Classics) · Oberammergau — 
- Non communiqué (stream Ski Classics ?) ❔
+ Pas de chaîne française – SC Play\, YouTube Ski Classics\, YouTube Kö
+ nig-Ludwig-Lauf ❔
 LOCATION:Oberammergau\, Allemagne
 DESCRIPTION:Ski de fond · Ski de fond · Courses mythiques\nÉpreuve : Kö
- nig-Ludwig-Lauf 50 km (Ski Classics)\nDiffusion : Non communiqué (stream 
- Ski Classics ?) (à confirmer)\nFiabilité : à confirmer (aucune diffusio
- n France annoncée au 30/11/2026)\nHoraire : non publié\nSource : ammerga
- uer-alpen.de (relevé le 30/11/2026)
+ nig-Ludwig-Lauf 50 km (Ski Classics)\nDiffusion : Pas de chaîne français
+ e – SC Play\, YouTube Ski Classics\, YouTube König-Ludwig-Lauf (à conf
+ irmer)\nFiabilité : à confirmer (aucune diffusion France annoncée au 30
+ /11/2026)\nHoraire : non publié\nRegarder : SC Play https://scplay.skicla
+ ssics.com/ (Plateforme vidéo de Ski Classics)\nRegarder : YouTube Ski Cla
+ ssics https://www.youtube.com/@sctheskicommunity\nRegarder : YouTube Köni
+ g-Ludwig-Lauf https://www.youtube.com/@konigludwiglauf1800\nSource : ammer
+ gauer-alpen.de (relevé le 30/11/2026)
 CATEGORIES:Ski de fond
+URL:https://scplay.skiclassics.com/
 END:VEVENT
 BEGIN:VEVENT
 UID:evt-0091@sport-alertes
-DTSTAMP:20261130T064732Z
+DTSTAMP:20261130T065201Z
 DTSTART;VALUE=DATE:20270212
 DTEND;VALUE=DATE:20270213
 TRANSP:TRANSPARENT
@@ -899,14 +923,14 @@ SUMMARY:⛷️ Sprint classique · Lahti — Eurosport 💳
 LOCATION:Lahti\, Finlande
 DESCRIPTION:Ski de fond · Ski de fond · Coupe du monde FIS\nÉpreuve : Sp
  rint classique\nDiffusion : Eurosport (payant)\nFiabilité : probable\nHor
- aire : non publié\nRegarder : https://www.eurosport.fr/\nSource : wikiped
- ia 2026-27 FIS Cross-Country World Cup + fis-ski.com
+ aire : non publié\nRegarder : Eurosport https://www.eurosport.fr/\nSource
+  : wikipedia 2026-27 FIS Cross-Country World Cup + fis-ski.com
 CATEGORIES:Ski de fond
 URL:https://www.eurosport.fr/
 END:VEVENT
 BEGIN:VEVENT
 UID:evt-0094@sport-alertes
-DTSTAMP:20261130T064732Z
+DTSTAMP:20261130T065201Z
 DTSTART;VALUE=DATE:20270213
 DTEND;VALUE=DATE:20270214
 TRANSP:TRANSPARENT
@@ -914,30 +938,33 @@ SUMMARY:⛷️ Skiathlon 20 km · Lahti — Eurosport 💳
 LOCATION:Lahti\, Finlande
 DESCRIPTION:Ski de fond · Ski de fond · Coupe du monde FIS\nÉpreuve : Sk
  iathlon 20 km\nDiffusion : Eurosport (payant)\nFiabilité : probable\nHora
- ire : non publié\nRegarder : https://www.eurosport.fr/\nSource : wikipedi
- a 2026-27 FIS Cross-Country World Cup + fis-ski.com
+ ire : non publié\nRegarder : Eurosport https://www.eurosport.fr/\nSource 
+ : wikipedia 2026-27 FIS Cross-Country World Cup + fis-ski.com
 CATEGORIES:Ski de fond
 URL:https://www.eurosport.fr/
 END:VEVENT
 BEGIN:VEVENT
 UID:evt-0251@sport-alertes
-DTSTAMP:20261130T064732Z
+DTSTAMP:20261130T065201Z
 DTSTART;VALUE=DATE:20270213
 DTEND;VALUE=DATE:20270215
 TRANSP:TRANSPARENT
-SUMMARY:⛷️ Transjurassienne · Jura (Lamoura – Mouthe) — Non commun
- iqué (France 3 régional ?) ❔
+SUMMARY:⛷️ Transjurassienne · Jura (Lamoura – Mouthe) — Pas de cha
+ îne française – France 3 BFC ❔
 LOCATION:Jura (Lamoura – Mouthe)\, France
 DESCRIPTION:Ski de fond · Ski de fond · Courses mythiques\nÉpreuve : Tra
- nsjurassienne\nDiffusion : Non communiqué (France 3 régional ?) (à conf
- irmer)\nFiabilité : à confirmer (aucune diffusion France annoncée au 30
- /11/2026)\nHoraire : non publié\nSource : suomenurheilu.fi + worldloppet.
- com (relevé le 30/11/2026)
+ nsjurassienne\nDiffusion : Pas de chaîne française – France 3 BFC (à 
+ confirmer)\nFiabilité : à confirmer (aucune diffusion France annoncée a
+ u 30/11/2026)\nHoraire : non publié\nRegarder : France 3 BFC https://www.
+ france.tv/france-3/bourgogne-franche-comte/ (Antenne régionale France 3 B
+ ourgogne-Franche-Comté\, direct à confirmer)\nSource : suomenurheilu.fi 
+ + worldloppet.com (relevé le 30/11/2026)
 CATEGORIES:Ski de fond
+URL:https://www.france.tv/france-3/bourgogne-franche-comte/
 END:VEVENT
 BEGIN:VEVENT
 UID:evt-0099@sport-alertes
-DTSTAMP:20261130T064732Z
+DTSTAMP:20261130T065201Z
 DTSTART;VALUE=DATE:20270214
 DTEND;VALUE=DATE:20270215
 TRANSP:TRANSPARENT
@@ -945,41 +972,49 @@ SUMMARY:⛷️ 10 km classique · Lahti — Eurosport 💳
 LOCATION:Lahti\, Finlande
 DESCRIPTION:Ski de fond · Ski de fond · Coupe du monde FIS\nÉpreuve : 10
   km classique\nDiffusion : Eurosport (payant)\nFiabilité : probable\nHora
- ire : non publié\nRegarder : https://www.eurosport.fr/\nSource : wikipedi
- a 2026-27 FIS Cross-Country World Cup + fis-ski.com
+ ire : non publié\nRegarder : Eurosport https://www.eurosport.fr/\nSource 
+ : wikipedia 2026-27 FIS Cross-Country World Cup + fis-ski.com
 CATEGORIES:Ski de fond
 URL:https://www.eurosport.fr/
 END:VEVENT
 BEGIN:VEVENT
 UID:evt-0252@sport-alertes
-DTSTAMP:20261130T064732Z
+DTSTAMP:20261130T065201Z
 DTSTART;TZID=Europe/Paris:20270214T083000
 DTEND;TZID=Europe/Paris:20270214T100000
 SUMMARY:⛷️ Jizerská 50 – 50 km classique (Ski Classics) · Bedřicho
- v — Non communiqué (stream Ski Classics ?) ❔
+ v — Pas de chaîne française – ČT sport\, SC Play\, YouTube Jizersk
+ á 50 ❔
 LOCATION:Bedřichov\, Tchéquie
 DESCRIPTION:Ski de fond · Ski de fond · Courses mythiques\nÉpreuve : Jiz
- erská 50 – 50 km classique (Ski Classics)\nDiffusion : Non communiqué 
- (stream Ski Classics ?) (à confirmer)\nFiabilité : à confirmer (aucune 
- diffusion France annoncée au 30/11/2026)\nSource : jiz50.cz + skiclassics
- .com (relevé le 30/11/2026)
+ erská 50 – 50 km classique (Ski Classics)\nDiffusion : Pas de chaîne f
+ rançaise – ČT sport\, SC Play\, YouTube Jizerská 50 (à confirmer)\nF
+ iabilité : à confirmer (aucune diffusion France annoncée au 30/11/2026)
+ \nRegarder : ČT sport https://sport.ceskatelevize.cz/ (Télévision tchè
+ que\, peut être bloquée hors de Tchéquie)\nRegarder : SC Play https://s
+ cplay.skiclassics.com/ (Plateforme vidéo de Ski Classics)\nRegarder : You
+ Tube Jizerská 50 https://www.youtube.com/user/jiz50cz\nSource : jiz50.cz 
+ + skiclassics.com (relevé le 30/11/2026)
 CATEGORIES:Ski de fond
+URL:https://sport.ceskatelevize.cz/
 BEGIN:VALARM
 ACTION:DISPLAY
 DESCRIPTION:⛷️ Jizerská 50 – 50 km classique (Ski Classics) · Bedř
- ichov — Non communiqué (stream Ski Classics ?) ❔
+ ichov — Pas de chaîne française – ČT sport\, SC Play\, YouTube Jize
+ rská 50 ❔
 TRIGGER:-PT30M
 END:VALARM
 BEGIN:VALARM
 ACTION:DISPLAY
 DESCRIPTION:⛷️ Jizerská 50 – 50 km classique (Ski Classics) · Bedř
- ichov — Non communiqué (stream Ski Classics ?) ❔
+ ichov — Pas de chaîne française – ČT sport\, SC Play\, YouTube Jize
+ rská 50 ❔
 TRIGGER:-PT15M
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:evt-0108@sport-alertes
-DTSTAMP:20261130T064732Z
+DTSTAMP:20261130T065201Z
 DTSTART;TZID=Europe/Paris:20270225T114500
 DTEND;TZID=Europe/Paris:20270225T131500
 SUMMARY:⛷️ Sprint libre (qualif + finales) · Falun — L'Équipe + Eur
@@ -987,8 +1022,9 @@ SUMMARY:⛷️ Sprint libre (qualif + finales) · Falun — L'Équipe + Eur
 LOCATION:Falun\, Suède
 DESCRIPTION:Ski de fond · Ski de fond · Championnats du monde\nÉpreuve :
   Sprint libre (qualif + finales)\nDiffusion : L'Équipe + Eurosport (gratu
- it)\nFiabilité : probable\nRegarder : https://www.lequipe.fr/tv/\nSource 
- : falun2027.com (créneaux horaires)
+ it)\nFiabilité : probable\nRegarder : L'Équipe https://www.lequipe.fr/tv
+ /\nRegarder : Eurosport https://www.eurosport.fr/\nSource : falun2027.com 
+ (créneaux horaires)
 CATEGORIES:Ski de fond
 URL:https://www.lequipe.fr/tv/
 BEGIN:VALARM
@@ -1006,15 +1042,16 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:evt-0109@sport-alertes
-DTSTAMP:20261130T064732Z
+DTSTAMP:20261130T065201Z
 DTSTART;TZID=Europe/Paris:20270227T140000
 DTEND;TZID=Europe/Paris:20270227T153000
 SUMMARY:⛷️ Skiathlon 20 km · Falun (H) — L'Équipe + Eurosport 🆓
 LOCATION:Falun\, Suède
 DESCRIPTION:Ski de fond · Ski de fond · Championnats du monde\nÉpreuve :
   Skiathlon 20 km\nDiffusion : L'Équipe + Eurosport (gratuit)\nFiabilité 
- : probable\nRegarder : https://www.lequipe.fr/tv/\nSource : falun2027.com 
- (créneaux horaires)
+ : probable\nRegarder : L'Équipe https://www.lequipe.fr/tv/\nRegarder : Eu
+ rosport https://www.eurosport.fr/\nSource : falun2027.com (créneaux horai
+ res)
 CATEGORIES:Ski de fond
 URL:https://www.lequipe.fr/tv/
 BEGIN:VALARM
@@ -1032,15 +1069,16 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:evt-0112@sport-alertes
-DTSTAMP:20261130T064732Z
+DTSTAMP:20261130T065201Z
 DTSTART;TZID=Europe/Paris:20270228T140000
 DTEND;TZID=Europe/Paris:20270228T153000
 SUMMARY:⛷️ Skiathlon 20 km · Falun (F) — L'Équipe + Eurosport 🆓
 LOCATION:Falun\, Suède
 DESCRIPTION:Ski de fond · Ski de fond · Championnats du monde\nÉpreuve :
   Skiathlon 20 km\nDiffusion : L'Équipe + Eurosport (gratuit)\nFiabilité 
- : probable\nRegarder : https://www.lequipe.fr/tv/\nSource : falun2027.com 
- (créneaux horaires)
+ : probable\nRegarder : L'Équipe https://www.lequipe.fr/tv/\nRegarder : Eu
+ rosport https://www.eurosport.fr/\nSource : falun2027.com (créneaux horai
+ res)
 CATEGORIES:Ski de fond
 URL:https://www.lequipe.fr/tv/
 BEGIN:VALARM
@@ -1058,15 +1096,16 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:evt-0113@sport-alertes
-DTSTAMP:20261130T064732Z
+DTSTAMP:20261130T065201Z
 DTSTART;TZID=Europe/Paris:20270302T131500
 DTEND;TZID=Europe/Paris:20270302T144500
 SUMMARY:⛷️ 10 km classique · Falun (H) — L'Équipe + Eurosport 🆓
 LOCATION:Falun\, Suède
 DESCRIPTION:Ski de fond · Ski de fond · Championnats du monde\nÉpreuve :
   10 km classique\nDiffusion : L'Équipe + Eurosport (gratuit)\nFiabilité 
- : probable\nRegarder : https://www.lequipe.fr/tv/\nSource : falun2027.com 
- (créneaux horaires)
+ : probable\nRegarder : L'Équipe https://www.lequipe.fr/tv/\nRegarder : Eu
+ rosport https://www.eurosport.fr/\nSource : falun2027.com (créneaux horai
+ res)
 CATEGORIES:Ski de fond
 URL:https://www.lequipe.fr/tv/
 BEGIN:VALARM
@@ -1084,15 +1123,16 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:evt-0114@sport-alertes
-DTSTAMP:20261130T064732Z
+DTSTAMP:20261130T065201Z
 DTSTART;TZID=Europe/Paris:20270302T154500
 DTEND;TZID=Europe/Paris:20270302T171500
 SUMMARY:⛷️ 10 km classique · Falun (F) — L'Équipe + Eurosport 🆓
 LOCATION:Falun\, Suède
 DESCRIPTION:Ski de fond · Ski de fond · Championnats du monde\nÉpreuve :
   10 km classique\nDiffusion : L'Équipe + Eurosport (gratuit)\nFiabilité 
- : probable\nRegarder : https://www.lequipe.fr/tv/\nSource : falun2027.com 
- (créneaux horaires)
+ : probable\nRegarder : L'Équipe https://www.lequipe.fr/tv/\nRegarder : Eu
+ rosport https://www.eurosport.fr/\nSource : falun2027.com (créneaux horai
+ res)
 CATEGORIES:Ski de fond
 URL:https://www.lequipe.fr/tv/
 BEGIN:VALARM
@@ -1110,7 +1150,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:evt-0115@sport-alertes
-DTSTAMP:20261130T064732Z
+DTSTAMP:20261130T065201Z
 DTSTART;TZID=Europe/Paris:20270303T121500
 DTEND;TZID=Europe/Paris:20270303T134500
 SUMMARY:⛷️ Team sprint classique · Falun — L'Équipe + Eurosport 
@@ -1118,8 +1158,9 @@ SUMMARY:⛷️ Team sprint classique · Falun — L'Équipe + Eurosport
 LOCATION:Falun\, Suède
 DESCRIPTION:Ski de fond · Ski de fond · Championnats du monde\nÉpreuve :
   Team sprint classique\nDiffusion : L'Équipe + Eurosport (gratuit)\nFiabi
- lité : probable\nRegarder : https://www.lequipe.fr/tv/\nSource : falun202
- 7.com (créneaux horaires)
+ lité : probable\nRegarder : L'Équipe https://www.lequipe.fr/tv/\nRegarde
+ r : Eurosport https://www.eurosport.fr/\nSource : falun2027.com (créneaux
+  horaires)
 CATEGORIES:Ski de fond
 URL:https://www.lequipe.fr/tv/
 BEGIN:VALARM
@@ -1137,15 +1178,16 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:evt-0116@sport-alertes
-DTSTAMP:20261130T064732Z
+DTSTAMP:20261130T065201Z
 DTSTART;TZID=Europe/Paris:20270304T131500
 DTEND;TZID=Europe/Paris:20270304T144500
 SUMMARY:⛷️ Relais 4x7\,5 km · Falun (H) — L'Équipe + Eurosport 🆓
 LOCATION:Falun\, Suède
 DESCRIPTION:Ski de fond · Ski de fond · Championnats du monde\nÉpreuve :
   Relais 4x7\,5 km\nDiffusion : L'Équipe + Eurosport (gratuit)\nFiabilité
-  : probable\nRegarder : https://www.lequipe.fr/tv/\nSource : falun2027.com
-  (créneaux horaires)
+  : probable\nRegarder : L'Équipe https://www.lequipe.fr/tv/\nRegarder : E
+ urosport https://www.eurosport.fr/\nSource : falun2027.com (créneaux hora
+ ires)
 CATEGORIES:Ski de fond
 URL:https://www.lequipe.fr/tv/
 BEGIN:VALARM
@@ -1163,15 +1205,16 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:evt-0120@sport-alertes
-DTSTAMP:20261130T064732Z
+DTSTAMP:20261130T065201Z
 DTSTART;TZID=Europe/Paris:20270305T153000
 DTEND;TZID=Europe/Paris:20270305T170000
 SUMMARY:⛷️ Relais 4x7\,5 km · Falun (F) — L'Équipe + Eurosport 🆓
 LOCATION:Falun\, Suède
 DESCRIPTION:Ski de fond · Ski de fond · Championnats du monde\nÉpreuve :
   Relais 4x7\,5 km\nDiffusion : L'Équipe + Eurosport (gratuit)\nFiabilité
-  : probable\nRegarder : https://www.lequipe.fr/tv/\nSource : falun2027.com
-  (créneaux horaires)
+  : probable\nRegarder : L'Équipe https://www.lequipe.fr/tv/\nRegarder : E
+ urosport https://www.eurosport.fr/\nSource : falun2027.com (créneaux hora
+ ires)
 CATEGORIES:Ski de fond
 URL:https://www.lequipe.fr/tv/
 BEGIN:VALARM
@@ -1189,7 +1232,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:evt-0121@sport-alertes
-DTSTAMP:20261130T064732Z
+DTSTAMP:20261130T065201Z
 DTSTART;TZID=Europe/Paris:20270306T113000
 DTEND;TZID=Europe/Paris:20270306T130000
 SUMMARY:⛷️ 50 km libre mass start · Falun (H) — L'Équipe + Eurospor
@@ -1197,8 +1240,9 @@ SUMMARY:⛷️ 50 km libre mass start · Falun (H) — L'Équipe + Eurospor
 LOCATION:Falun\, Suède
 DESCRIPTION:Ski de fond · Ski de fond · Championnats du monde\nÉpreuve :
   50 km libre mass start\nDiffusion : L'Équipe + Eurosport (gratuit)\nFiab
- ilité : probable\nRegarder : https://www.lequipe.fr/tv/\nSource : falun20
- 27.com (créneaux horaires)
+ ilité : probable\nRegarder : L'Équipe https://www.lequipe.fr/tv/\nRegard
+ er : Eurosport https://www.eurosport.fr/\nSource : falun2027.com (créneau
+ x horaires)
 CATEGORIES:Ski de fond
 URL:https://www.lequipe.fr/tv/
 BEGIN:VALARM
@@ -1216,7 +1260,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:evt-0127@sport-alertes
-DTSTAMP:20261130T064732Z
+DTSTAMP:20261130T065201Z
 DTSTART;TZID=Europe/Paris:20270307T130000
 DTEND;TZID=Europe/Paris:20270307T143000
 SUMMARY:⛷️ 50 km libre mass start · Falun (F) — L'Équipe + Eurospor
@@ -1224,8 +1268,9 @@ SUMMARY:⛷️ 50 km libre mass start · Falun (F) — L'Équipe + Eurospor
 LOCATION:Falun\, Suède
 DESCRIPTION:Ski de fond · Ski de fond · Championnats du monde\nÉpreuve :
   50 km libre mass start\nDiffusion : L'Équipe + Eurosport (gratuit)\nFiab
- ilité : probable\nRegarder : https://www.lequipe.fr/tv/\nSource : falun20
- 27.com (créneaux horaires)
+ ilité : probable\nRegarder : L'Équipe https://www.lequipe.fr/tv/\nRegard
+ er : Eurosport https://www.eurosport.fr/\nSource : falun2027.com (créneau
+ x horaires)
 CATEGORIES:Ski de fond
 URL:https://www.lequipe.fr/tv/
 BEGIN:VALARM
@@ -1243,34 +1288,42 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:evt-0253@sport-alertes
-DTSTAMP:20261130T064732Z
+DTSTAMP:20261130T065201Z
 DTSTART;TZID=Europe/Paris:20270307T080000
 DTEND;TZID=Europe/Paris:20270307T093000
 SUMMARY:⛷️ Vasaloppet 90 km classique (Ski Classics) · Sälen → Mora
-  — Non communiqué (stream Ski Classics ?) ❔
+  — Pas de chaîne française – SVT Play\, SC Play\, YouTube Vasaloppet
+  ❔
 LOCATION:Sälen → Mora\, Suède
 DESCRIPTION:Ski de fond · Ski de fond · Courses mythiques\nÉpreuve : Vas
- aloppet 90 km classique (Ski Classics)\nDiffusion : Non communiqué (strea
- m Ski Classics ?) (à confirmer)\nFiabilité : à confirmer (aucune diffus
- ion France annoncée au 30/11/2026) \; en Suède : SVT\nSource : vasaloppe
- t.se (relevé le 30/11/2026)
+ aloppet 90 km classique (Ski Classics)\nDiffusion : Pas de chaîne frança
+ ise – SVT Play\, SC Play\, YouTube Vasaloppet (à confirmer)\nFiabilité
+  : à confirmer (aucune diffusion France annoncée au 30/11/2026) \; en Su
+ ède : SVT\nRegarder : SVT Play https://www.svtplay.se/vasaloppet (Télév
+ ision suédoise\, bloquée hors de Suède)\nRegarder : SC Play https://scp
+ lay.skiclassics.com/ (Plateforme vidéo de Ski Classics)\nRegarder : YouTu
+ be Vasaloppet https://www.youtube.com/@vasaloppet\nSource : vasaloppet.se 
+ (relevé le 30/11/2026)
 CATEGORIES:Ski de fond
+URL:https://www.svtplay.se/vasaloppet
 BEGIN:VALARM
 ACTION:DISPLAY
 DESCRIPTION:⛷️ Vasaloppet 90 km classique (Ski Classics) · Sälen → 
- Mora — Non communiqué (stream Ski Classics ?) ❔
+ Mora — Pas de chaîne française – SVT Play\, SC Play\, YouTube Vasalo
+ ppet ❔
 TRIGGER:-PT30M
 END:VALARM
 BEGIN:VALARM
 ACTION:DISPLAY
 DESCRIPTION:⛷️ Vasaloppet 90 km classique (Ski Classics) · Sälen → 
- Mora — Non communiqué (stream Ski Classics ?) ❔
+ Mora — Pas de chaîne française – SVT Play\, SC Play\, YouTube Vasalo
+ ppet ❔
 TRIGGER:-PT15M
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:evt-0135@sport-alertes
-DTSTAMP:20261130T064732Z
+DTSTAMP:20261130T065201Z
 DTSTART;VALUE=DATE:20270313
 DTEND;VALUE=DATE:20270314
 TRANSP:TRANSPARENT
@@ -1279,14 +1332,14 @@ SUMMARY:⛷️ 50 km classique mass start · Oslo Holmenkollen (H) — Euro
 LOCATION:Oslo Holmenkollen\, Norvège
 DESCRIPTION:Ski de fond · Ski de fond · Coupe du monde FIS\nÉpreuve : 50
   km classique mass start\nDiffusion : Eurosport (payant)\nFiabilité : pro
- bable\nHoraire : non publié\nRegarder : https://www.eurosport.fr/\nSource
-  : wikipedia 2026-27 FIS Cross-Country World Cup + fis-ski.com
+ bable\nHoraire : non publié\nRegarder : Eurosport https://www.eurosport.f
+ r/\nSource : wikipedia 2026-27 FIS Cross-Country World Cup + fis-ski.com
 CATEGORIES:Ski de fond
 URL:https://www.eurosport.fr/
 END:VEVENT
 BEGIN:VEVENT
 UID:evt-0139@sport-alertes
-DTSTAMP:20261130T064732Z
+DTSTAMP:20261130T065201Z
 DTSTART;VALUE=DATE:20270314
 DTEND;VALUE=DATE:20270315
 TRANSP:TRANSPARENT
@@ -1295,41 +1348,44 @@ SUMMARY:⛷️ 50 km classique mass start · Oslo Holmenkollen (F) — Euro
 LOCATION:Oslo Holmenkollen\, Norvège
 DESCRIPTION:Ski de fond · Ski de fond · Coupe du monde FIS\nÉpreuve : 50
   km classique mass start\nDiffusion : Eurosport (payant)\nFiabilité : pro
- bable\nHoraire : non publié\nRegarder : https://www.eurosport.fr/\nSource
-  : wikipedia 2026-27 FIS Cross-Country World Cup + fis-ski.com
+ bable\nHoraire : non publié\nRegarder : Eurosport https://www.eurosport.f
+ r/\nSource : wikipedia 2026-27 FIS Cross-Country World Cup + fis-ski.com
 CATEGORIES:Ski de fond
 URL:https://www.eurosport.fr/
 END:VEVENT
 BEGIN:VEVENT
 UID:evt-0254@sport-alertes
-DTSTAMP:20261130T064732Z
+DTSTAMP:20261130T065201Z
 DTSTART;TZID=Europe/Paris:20270314T082500
 DTEND;TZID=Europe/Paris:20270314T095500
-SUMMARY:⛷️ Engadin Skimarathon 42 km libre · Maloja → S-chanf — No
- n communiqué (SRF en Suisse) ❔
+SUMMARY:⛷️ Engadin Skimarathon 42 km libre · Maloja → S-chanf — Pa
+ s de chaîne française – SRF Sport\, YouTube Engadin ❔
 LOCATION:Maloja → S-chanf\, Suisse
 DESCRIPTION:Ski de fond · Ski de fond · Courses mythiques\nÉpreuve : Eng
- adin Skimarathon 42 km libre\nDiffusion : Non communiqué (SRF en Suisse) 
- (à confirmer)\nFiabilité : à confirmer (aucune diffusion France annonc
- ée au 30/11/2026)\nSource : graubuenden.ch + myswitzerland.com (relevé l
- e 30/11/2026)
+ adin Skimarathon 42 km libre\nDiffusion : Pas de chaîne française – SR
+ F Sport\, YouTube Engadin (à confirmer)\nFiabilité : à confirmer (aucun
+ e diffusion France annoncée au 30/11/2026)\nRegarder : SRF Sport https://
+ www.srf.ch/sport (Télévision suisse\, peut être bloquée hors de Suisse
+ )\nRegarder : YouTube Engadin https://www.youtube.com/user/engadinskimarat
+ hon\nSource : graubuenden.ch + myswitzerland.com (relevé le 30/11/2026)
 CATEGORIES:Ski de fond
+URL:https://www.srf.ch/sport
 BEGIN:VALARM
 ACTION:DISPLAY
 DESCRIPTION:⛷️ Engadin Skimarathon 42 km libre · Maloja → S-chanf 
- — Non communiqué (SRF en Suisse) ❔
+ — Pas de chaîne française – SRF Sport\, YouTube Engadin ❔
 TRIGGER:-PT30M
 END:VALARM
 BEGIN:VALARM
 ACTION:DISPLAY
 DESCRIPTION:⛷️ Engadin Skimarathon 42 km libre · Maloja → S-chanf 
- — Non communiqué (SRF en Suisse) ❔
+ — Pas de chaîne française – SRF Sport\, YouTube Engadin ❔
 TRIGGER:-PT15M
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:evt-0140@sport-alertes
-DTSTAMP:20261130T064732Z
+DTSTAMP:20261130T065201Z
 DTSTART;VALUE=DATE:20270316
 DTEND;VALUE=DATE:20270317
 TRANSP:TRANSPARENT
@@ -1337,14 +1393,14 @@ SUMMARY:⛷️ Sprint classique · Drammen — Eurosport 💳
 LOCATION:Drammen\, Norvège
 DESCRIPTION:Ski de fond · Ski de fond · Coupe du monde FIS\nÉpreuve : Sp
  rint classique\nDiffusion : Eurosport (payant)\nFiabilité : probable\nHor
- aire : non publié\nRegarder : https://www.eurosport.fr/\nSource : wikiped
- ia 2026-27 FIS Cross-Country World Cup + fis-ski.com
+ aire : non publié\nRegarder : Eurosport https://www.eurosport.fr/\nSource
+  : wikipedia 2026-27 FIS Cross-Country World Cup + fis-ski.com
 CATEGORIES:Ski de fond
 URL:https://www.eurosport.fr/
 END:VEVENT
 BEGIN:VEVENT
 UID:evt-0144@sport-alertes
-DTSTAMP:20261130T064732Z
+DTSTAMP:20261130T065201Z
 DTSTART;VALUE=DATE:20270319
 DTEND;VALUE=DATE:20270320
 TRANSP:TRANSPARENT
@@ -1352,14 +1408,14 @@ SUMMARY:⛷️ 10 km libre (finales) · Ulricehamn — Eurosport 💳
 LOCATION:Ulricehamn\, Suède
 DESCRIPTION:Ski de fond · Ski de fond · Coupe du monde FIS\nÉpreuve : 10
   km libre (finales)\nDiffusion : Eurosport (payant)\nFiabilité : probable
- \nHoraire : non publié\nRegarder : https://www.eurosport.fr/\nSource : wi
- kipedia 2026-27 FIS Cross-Country World Cup + fis-ski.com
+ \nHoraire : non publié\nRegarder : Eurosport https://www.eurosport.fr/\nS
+ ource : wikipedia 2026-27 FIS Cross-Country World Cup + fis-ski.com
 CATEGORIES:Ski de fond
 URL:https://www.eurosport.fr/
 END:VEVENT
 BEGIN:VEVENT
 UID:evt-0149@sport-alertes
-DTSTAMP:20261130T064732Z
+DTSTAMP:20261130T065201Z
 DTSTART;VALUE=DATE:20270320
 DTEND;VALUE=DATE:20270321
 TRANSP:TRANSPARENT
@@ -1367,31 +1423,37 @@ SUMMARY:⛷️ Sprint libre (finales) · Ulricehamn — Eurosport 💳
 LOCATION:Ulricehamn\, Suède
 DESCRIPTION:Ski de fond · Ski de fond · Coupe du monde FIS\nÉpreuve : Sp
  rint libre (finales)\nDiffusion : Eurosport (payant)\nFiabilité : probabl
- e\nHoraire : non publié\nRegarder : https://www.eurosport.fr/\nSource : w
- ikipedia 2026-27 FIS Cross-Country World Cup + fis-ski.com
+ e\nHoraire : non publié\nRegarder : Eurosport https://www.eurosport.fr/\n
+ Source : wikipedia 2026-27 FIS Cross-Country World Cup + fis-ski.com
 CATEGORIES:Ski de fond
 URL:https://www.eurosport.fr/
 END:VEVENT
 BEGIN:VEVENT
 UID:evt-0255@sport-alertes
-DTSTAMP:20261130T064732Z
+DTSTAMP:20261130T065201Z
 DTSTART;VALUE=DATE:20270320
 DTEND;VALUE=DATE:20270321
 TRANSP:TRANSPARENT
 SUMMARY:⛷️ Birkebeinerrennet 54 km classique (Ski Classics) · Rena →
-  Lillehammer — Non communiqué (stream Ski Classics ?) ❔
+  Lillehammer — Pas de chaîne française – NRK TV\, SC Play\, YouTube 
+ Ski Classics ❔
 LOCATION:Rena → Lillehammer\, Norvège
 DESCRIPTION:Ski de fond · Ski de fond · Courses mythiques\nÉpreuve : Bir
- kebeinerrennet 54 km classique (Ski Classics)\nDiffusion : Non communiqué
-  (stream Ski Classics ?) (à confirmer)\nFiabilité : à confirmer (aucune
-  diffusion France annoncée au 30/11/2026) \; en Norvège : NRK\nHoraire :
-  non publié\nSource : skiclassics.com + nordicmag.info (relevé le 30/11/
- 2026)
+ kebeinerrennet 54 km classique (Ski Classics)\nDiffusion : Pas de chaîne 
+ française – NRK TV\, SC Play\, YouTube Ski Classics (à confirmer)\nFia
+ bilité : à confirmer (aucune diffusion France annoncée au 30/11/2026) \
+ ; en Norvège : NRK\nHoraire : non publié\nRegarder : NRK TV https://tv.n
+ rk.no/direkte (Télévision norvégienne\, peut être bloquée hors de Nor
+ vège)\nRegarder : SC Play https://scplay.skiclassics.com/ (Plateforme vid
+ éo de Ski Classics)\nRegarder : YouTube Ski Classics https://www.youtube.
+ com/@sctheskicommunity\nSource : skiclassics.com + nordicmag.info (relevé
+  le 30/11/2026)
 CATEGORIES:Ski de fond
+URL:https://tv.nrk.no/direkte
 END:VEVENT
 BEGIN:VEVENT
 UID:evt-0152@sport-alertes
-DTSTAMP:20261130T064732Z
+DTSTAMP:20261130T065201Z
 DTSTART;VALUE=DATE:20270321
 DTEND;VALUE=DATE:20270322
 TRANSP:TRANSPARENT
@@ -1400,8 +1462,9 @@ SUMMARY:⛷️ 20 km classique mass start (finales) · Ulricehamn — Euros
 LOCATION:Ulricehamn\, Suède
 DESCRIPTION:Ski de fond · Ski de fond · Coupe du monde FIS\nÉpreuve : 20
   km classique mass start (finales)\nDiffusion : Eurosport (payant)\nFiabil
- ité : probable\nHoraire : non publié\nRegarder : https://www.eurosport.f
- r/\nSource : wikipedia 2026-27 FIS Cross-Country World Cup + fis-ski.com
+ ité : probable\nHoraire : non publié\nRegarder : Eurosport https://www.e
+ urosport.fr/\nSource : wikipedia 2026-27 FIS Cross-Country World Cup + fis
+ -ski.com
 CATEGORIES:Ski de fond
 URL:https://www.eurosport.fr/
 END:VEVENT

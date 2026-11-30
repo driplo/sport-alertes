@@ -26,7 +26,7 @@ END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
 UID:evt-0095@sport-alertes
-DTSTAMP:20261130T064732Z
+DTSTAMP:20261130T065201Z
 DTSTART;VALUE=DATE:20270213
 DTEND;VALUE=DATE:20270215
 TRANSP:TRANSPARENT
@@ -35,15 +35,16 @@ SUMMARY:⛰️ Tarawera by UTMB · Rotorua — UTMB Live (live.utmb.world)
 LOCATION:Rotorua\, Nouvelle-Zélande
 DESCRIPTION:Trail · Trail / ultra · UTMB World Series\nÉpreuve : Tarawer
  a by UTMB\nDiffusion : UTMB Live (live.utmb.world) + YouTube UTMB (gratuit
-  (streaming))\nFiabilité : probable\nHoraire : non publié\nRegarder : ht
- tps://live.utmb.world\nSource : utmb.world\, wser.org\, hardrock100.com\, 
- grandraid-reunion.com\, festivaldestempliers.com
+  (streaming))\nFiabilité : probable\nHoraire : non publié\nRegarder : UT
+ MB Live https://live.utmb.world (Suivi et direct UTMB)\nRegarder : YouTube
+  UTMB https://www.youtube.com/@UTMBWorldSeries\nSource : utmb.world\, wser
+ .org\, hardrock100.com\, grandraid-reunion.com\, festivaldestempliers.com
 CATEGORIES:Trail
 URL:https://live.utmb.world
 END:VEVENT
 BEGIN:VEVENT
 UID:evt-0142@sport-alertes
-DTSTAMP:20261130T064732Z
+DTSTAMP:20261130T065201Z
 DTSTART;VALUE=DATE:20270318
 DTEND;VALUE=DATE:20270322
 TRANSP:TRANSPARENT
@@ -52,15 +53,16 @@ SUMMARY:⛰️ Chianti by UTMB · Toscane — UTMB Live (live.utmb.world) +
 LOCATION:Toscane\, Italie
 DESCRIPTION:Trail · Trail / ultra · UTMB World Series\nÉpreuve : Chianti
   by UTMB\nDiffusion : UTMB Live (live.utmb.world) + YouTube UTMB (gratuit 
- (streaming))\nFiabilité : probable\nHoraire : non publié\nRegarder : htt
- ps://live.utmb.world\nSource : utmb.world\, wser.org\, hardrock100.com\, g
- randraid-reunion.com\, festivaldestempliers.com
+ (streaming))\nFiabilité : probable\nHoraire : non publié\nRegarder : UTM
+ B Live https://live.utmb.world (Suivi et direct UTMB)\nRegarder : YouTube 
+ UTMB https://www.youtube.com/@UTMBWorldSeries\nSource : utmb.world\, wser.
+ org\, hardrock100.com\, grandraid-reunion.com\, festivaldestempliers.com
 CATEGORIES:Trail
 URL:https://live.utmb.world
 END:VEVENT
 BEGIN:VEVENT
 UID:evt-0161@sport-alertes
-DTSTAMP:20261130T064732Z
+DTSTAMP:20261130T065201Z
 DTSTART;VALUE=DATE:20270401
 DTEND;VALUE=DATE:20270405
 TRANSP:TRANSPARENT
@@ -69,15 +71,16 @@ SUMMARY:⛰️ Istria by UTMB · Istrie — UTMB Live (live.utmb.world) + Y
 LOCATION:Istrie\, Croatie
 DESCRIPTION:Trail · Trail / ultra · UTMB World Series\nÉpreuve : Istria 
  by UTMB\nDiffusion : UTMB Live (live.utmb.world) + YouTube UTMB (gratuit (
- streaming))\nFiabilité : probable\nHoraire : non publié\nRegarder : http
- s://live.utmb.world\nSource : utmb.world\, wser.org\, hardrock100.com\, gr
- andraid-reunion.com\, festivaldestempliers.com
+ streaming))\nFiabilité : probable\nHoraire : non publié\nRegarder : UTMB
+  Live https://live.utmb.world (Suivi et direct UTMB)\nRegarder : YouTube U
+ TMB https://www.youtube.com/@UTMBWorldSeries\nSource : utmb.world\, wser.o
+ rg\, hardrock100.com\, grandraid-reunion.com\, festivaldestempliers.com
 CATEGORIES:Trail
 URL:https://live.utmb.world
 END:VEVENT
 BEGIN:VEVENT
 UID:evt-0171@sport-alertes
-DTSTAMP:20261130T064732Z
+DTSTAMP:20261130T065201Z
 DTSTART;VALUE=DATE:20270422
 DTEND;VALUE=DATE:20270426
 TRANSP:TRANSPARENT
@@ -87,14 +90,16 @@ LOCATION:Auburn (Californie)\, États-Unis
 DESCRIPTION:Trail · Trail / ultra · UTMB Major\nÉpreuve : Canyons Endura
  nce Runs by UTMB\nDiffusion : UTMB Live (live.utmb.world) + YouTube UTMB (
  gratuit (streaming))\nFiabilité : probable\nHoraire : non publié\nRegard
- er : https://live.utmb.world\nSource : utmb.world\, wser.org\, hardrock100
- .com\, grandraid-reunion.com\, festivaldestempliers.com
+ er : UTMB Live https://live.utmb.world (Suivi et direct UTMB)\nRegarder : 
+ YouTube UTMB https://www.youtube.com/@UTMBWorldSeries\nSource : utmb.world
+ \, wser.org\, hardrock100.com\, grandraid-reunion.com\, festivaldestemplie
+ rs.com
 CATEGORIES:Trail
 URL:https://live.utmb.world
 END:VEVENT
 BEGIN:VEVENT
 UID:evt-0172@sport-alertes
-DTSTAMP:20261130T064732Z
+DTSTAMP:20261130T065201Z
 DTSTART;VALUE=DATE:20270423
 DTEND;VALUE=DATE:20270426
 TRANSP:TRANSPARENT
@@ -103,15 +108,16 @@ SUMMARY:⛰️ Ventoux by UTMB · Mont Ventoux — UTMB Live (live.utmb.wor
 LOCATION:Mont Ventoux\, France
 DESCRIPTION:Trail · Trail / ultra · UTMB World Series\nÉpreuve : Ventoux
   by UTMB\nDiffusion : UTMB Live (live.utmb.world) + YouTube UTMB (gratuit 
- (streaming))\nFiabilité : probable\nHoraire : non publié\nRegarder : htt
- ps://live.utmb.world\nSource : utmb.world\, wser.org\, hardrock100.com\, g
- randraid-reunion.com\, festivaldestempliers.com
+ (streaming))\nFiabilité : probable\nHoraire : non publié\nRegarder : UTM
+ B Live https://live.utmb.world (Suivi et direct UTMB)\nRegarder : YouTube 
+ UTMB https://www.youtube.com/@UTMBWorldSeries\nSource : utmb.world\, wser.
+ org\, hardrock100.com\, grandraid-reunion.com\, festivaldestempliers.com
 CATEGORIES:Trail
 URL:https://live.utmb.world
 END:VEVENT
 BEGIN:VEVENT
 UID:evt-0180@sport-alertes
-DTSTAMP:20261130T064732Z
+DTSTAMP:20261130T065201Z
 DTSTART;VALUE=DATE:20270513
 DTEND;VALUE=DATE:20270517
 TRANSP:TRANSPARENT
@@ -121,14 +127,16 @@ LOCATION:Blue Mountains\, Australie
 DESCRIPTION:Trail · Trail / ultra · UTMB Major\nÉpreuve : Ultra-Trail Au
  stralia by UTMB\nDiffusion : UTMB Live (live.utmb.world) + YouTube UTMB (g
  ratuit (streaming))\nFiabilité : probable\nHoraire : non publié\nRegarde
- r : https://live.utmb.world\nSource : utmb.world\, wser.org\, hardrock100.
- com\, grandraid-reunion.com\, festivaldestempliers.com
+ r : UTMB Live https://live.utmb.world (Suivi et direct UTMB)\nRegarder : Y
+ ouTube UTMB https://www.youtube.com/@UTMBWorldSeries\nSource : utmb.world\
+ , wser.org\, hardrock100.com\, grandraid-reunion.com\, festivaldestemplier
+ s.com
 CATEGORIES:Trail
 URL:https://live.utmb.world
 END:VEVENT
 BEGIN:VEVENT
 UID:evt-0199@sport-alertes
-DTSTAMP:20261130T064732Z
+DTSTAMP:20261130T065201Z
 DTSTART;VALUE=DATE:20270623
 DTEND;VALUE=DATE:20270628
 TRANSP:TRANSPARENT
@@ -138,14 +146,16 @@ LOCATION:Cortina d'Ampezzo\, Italie
 DESCRIPTION:Trail · Trail / ultra · UTMB World Series\nÉpreuve : Lavared
  o Ultra Trail by UTMB\nDiffusion : UTMB Live (live.utmb.world) + YouTube U
  TMB (gratuit (streaming))\nFiabilité : probable\nHoraire : non publié\nR
- egarder : https://live.utmb.world\nSource : utmb.world\, wser.org\, hardro
- ck100.com\, grandraid-reunion.com\, festivaldestempliers.com
+ egarder : UTMB Live https://live.utmb.world (Suivi et direct UTMB)\nRegard
+ er : YouTube UTMB https://www.youtube.com/@UTMBWorldSeries\nSource : utmb.
+ world\, wser.org\, hardrock100.com\, grandraid-reunion.com\, festivaldeste
+ mpliers.com
 CATEGORIES:Trail
 URL:https://live.utmb.world
 END:VEVENT
 BEGIN:VEVENT
 UID:evt-0201@sport-alertes
-DTSTAMP:20261130T064732Z
+DTSTAMP:20261130T065201Z
 DTSTART;VALUE=DATE:20270626
 DTEND;VALUE=DATE:20270628
 TRANSP:TRANSPARENT
@@ -154,15 +164,15 @@ SUMMARY:⛰️ Western States 100 · Olympic Valley → Auburn — Webcast
 LOCATION:Olympic Valley → Auburn\, États-Unis
 DESCRIPTION:Trail · Trail / ultra · Indépendant\nÉpreuve : Western Stat
  es 100\nDiffusion : Webcast WSER (wser.org) + YouTube (gratuit (streaming)
- )\nFiabilité : probable\nHoraire : non publié\nRegarder : https://www.ws
- er.org/webcast/\nSource : utmb.world\, wser.org\, hardrock100.com\, grandr
- aid-reunion.com\, festivaldestempliers.com
+ )\nFiabilité : probable\nHoraire : non publié\nRegarder : YouTube Wester
+ n States https://www.youtube.com/@WesternStates\nSource : utmb.world\, wse
+ r.org\, hardrock100.com\, grandraid-reunion.com\, festivaldestempliers.com
 CATEGORIES:Trail
-URL:https://www.wser.org/webcast/
+URL:https://www.youtube.com/@WesternStates
 END:VEVENT
 BEGIN:VEVENT
 UID:evt-0205@sport-alertes
-DTSTAMP:20261130T064732Z
+DTSTAMP:20261130T065201Z
 DTSTART;VALUE=DATE:20270707
 DTEND;VALUE=DATE:20270712
 TRANSP:TRANSPARENT
@@ -171,15 +181,16 @@ SUMMARY:⛰️ Val d'Aran by UTMB · Vielha — UTMB Live (live.utmb.world)
 LOCATION:Vielha\, Espagne
 DESCRIPTION:Trail · Trail / ultra · UTMB Major\nÉpreuve : Val d'Aran by 
  UTMB\nDiffusion : UTMB Live (live.utmb.world) + YouTube UTMB (gratuit (str
- eaming))\nFiabilité : probable\nHoraire : non publié\nRegarder : https:/
- /live.utmb.world\nSource : utmb.world\, wser.org\, hardrock100.com\, grand
- raid-reunion.com\, festivaldestempliers.com
+ eaming))\nFiabilité : probable\nHoraire : non publié\nRegarder : UTMB Li
+ ve https://live.utmb.world (Suivi et direct UTMB)\nRegarder : YouTube UTMB
+  https://www.youtube.com/@UTMBWorldSeries\nSource : utmb.world\, wser.org\
+ , hardrock100.com\, grandraid-reunion.com\, festivaldestempliers.com
 CATEGORIES:Trail
 URL:https://live.utmb.world
 END:VEVENT
 BEGIN:VEVENT
 UID:evt-0208@sport-alertes
-DTSTAMP:20261130T064732Z
+DTSTAMP:20261130T065201Z
 DTSTART;VALUE=DATE:20270709
 DTEND;VALUE=DATE:20270711
 TRANSP:TRANSPARENT
@@ -188,13 +199,16 @@ SUMMARY:⛰️ Hardrock 100 · Silverton (Colorado) — Suivi live (hardroc
 LOCATION:Silverton (Colorado)\, États-Unis
 DESCRIPTION:Trail · Trail / ultra · Indépendant\nÉpreuve : Hardrock 100
  \nDiffusion : Suivi live (hardrock100.com) (gratuit (streaming))\nFiabilit
- é : à confirmer\nHoraire : non publié\nSource : utmb.world\, wser.org\,
-  hardrock100.com\, grandraid-reunion.com\, festivaldestempliers.com
+ é : à confirmer\nHoraire : non publié\nRegarder : Site Hardrock 100 htt
+ ps://www.hardrock100.com/ (Suivi des coureurs sur le site officiel)\nSourc
+ e : utmb.world\, wser.org\, hardrock100.com\, grandraid-reunion.com\, fest
+ ivaldestempliers.com
 CATEGORIES:Trail
+URL:https://www.hardrock100.com/
 END:VEVENT
 BEGIN:VEVENT
 UID:evt-0210@sport-alertes
-DTSTAMP:20261130T064732Z
+DTSTAMP:20261130T065201Z
 DTSTART;VALUE=DATE:20270714
 DTEND;VALUE=DATE:20270719
 TRANSP:TRANSPARENT
@@ -204,14 +218,16 @@ LOCATION:Grindelwald\, Suisse
 DESCRIPTION:Trail · Trail / ultra · UTMB World Series\nÉpreuve : Eiger U
  ltra Trail by UTMB\nDiffusion : UTMB Live (live.utmb.world) + YouTube UTMB
   (gratuit (streaming))\nFiabilité : probable\nHoraire : non publié\nRega
- rder : https://live.utmb.world\nSource : utmb.world\, wser.org\, hardrock1
- 00.com\, grandraid-reunion.com\, festivaldestempliers.com
+ rder : UTMB Live https://live.utmb.world (Suivi et direct UTMB)\nRegarder 
+ : YouTube UTMB https://www.youtube.com/@UTMBWorldSeries\nSource : utmb.wor
+ ld\, wser.org\, hardrock100.com\, grandraid-reunion.com\, festivaldestempl
+ iers.com
 CATEGORIES:Trail
 URL:https://live.utmb.world
 END:VEVENT
 BEGIN:VEVENT
 UID:evt-0223@sport-alertes
-DTSTAMP:20261130T064732Z
+DTSTAMP:20261130T065201Z
 DTSTART;VALUE=DATE:20270822
 DTEND;VALUE=DATE:20270829
 TRANSP:TRANSPARENT
@@ -221,14 +237,16 @@ LOCATION:Chamonix\, France
 DESCRIPTION:Trail · Trail / ultra · UTMB World Series Finals\nÉpreuve : 
  UTMB Mont-Blanc (finales)\nDiffusion : UTMB Live (live.utmb.world) + YouTu
  be UTMB (gratuit (streaming))\nFiabilité : probable\nHoraire : non publi
- é\nRegarder : https://live.utmb.world\nSource : utmb.world\, wser.org\, h
- ardrock100.com\, grandraid-reunion.com\, festivaldestempliers.com
+ é\nRegarder : UTMB Live https://live.utmb.world (Suivi et direct UTMB)\nR
+ egarder : YouTube UTMB https://www.youtube.com/@UTMBWorldSeries\nSource : 
+ utmb.world\, wser.org\, hardrock100.com\, grandraid-reunion.com\, festival
+ destempliers.com
 CATEGORIES:Trail
 URL:https://live.utmb.world
 END:VEVENT
 BEGIN:VEVENT
 UID:evt-0232@sport-alertes
-DTSTAMP:20261130T064732Z
+DTSTAMP:20261130T065201Z
 DTSTART;VALUE=DATE:20270909
 DTEND;VALUE=DATE:20270913
 TRANSP:TRANSPARENT
@@ -237,15 +255,16 @@ SUMMARY:⛰️ Wildstrubel by UTMB · Crans-Montana — UTMB Live (live.utm
 LOCATION:Crans-Montana\, Suisse
 DESCRIPTION:Trail · Trail / ultra · UTMB Major\nÉpreuve : Wildstrubel by
   UTMB\nDiffusion : UTMB Live (live.utmb.world) + YouTube UTMB (gratuit (st
- reaming))\nFiabilité : probable\nHoraire : non publié\nRegarder : https:
- //live.utmb.world\nSource : utmb.world\, wser.org\, hardrock100.com\, gran
- draid-reunion.com\, festivaldestempliers.com
+ reaming))\nFiabilité : probable\nHoraire : non publié\nRegarder : UTMB L
+ ive https://live.utmb.world (Suivi et direct UTMB)\nRegarder : YouTube UTM
+ B https://www.youtube.com/@UTMBWorldSeries\nSource : utmb.world\, wser.org
+ \, hardrock100.com\, grandraid-reunion.com\, festivaldestempliers.com
 CATEGORIES:Trail
 URL:https://live.utmb.world
 END:VEVENT
 BEGIN:VEVENT
 UID:evt-0240@sport-alertes
-DTSTAMP:20261130T064732Z
+DTSTAMP:20261130T065201Z
 DTSTART;VALUE=DATE:20271006
 DTEND;VALUE=DATE:20271011
 TRANSP:TRANSPARENT
@@ -260,7 +279,7 @@ CATEGORIES:Trail
 END:VEVENT
 BEGIN:VEVENT
 UID:evt-0241@sport-alertes
-DTSTAMP:20261130T064732Z
+DTSTAMP:20261130T065201Z
 DTSTART;VALUE=DATE:20271007
 DTEND;VALUE=DATE:20271011
 TRANSP:TRANSPARENT
@@ -270,14 +289,16 @@ LOCATION:Big Bear Lake (Californie)\, États-Unis
 DESCRIPTION:Trail · Trail / ultra · UTMB Major\nÉpreuve : Kodiak Ultra M
  arathons by UTMB\nDiffusion : UTMB Live (live.utmb.world) + YouTube UTMB (
  gratuit (streaming))\nFiabilité : probable\nHoraire : non publié\nRegard
- er : https://live.utmb.world\nSource : utmb.world\, wser.org\, hardrock100
- .com\, grandraid-reunion.com\, festivaldestempliers.com
+ er : UTMB Live https://live.utmb.world (Suivi et direct UTMB)\nRegarder : 
+ YouTube UTMB https://www.youtube.com/@UTMBWorldSeries\nSource : utmb.world
+ \, wser.org\, hardrock100.com\, grandraid-reunion.com\, festivaldestemplie
+ rs.com
 CATEGORIES:Trail
 URL:https://live.utmb.world
 END:VEVENT
 BEGIN:VEVENT
 UID:evt-0245@sport-alertes
-DTSTAMP:20261130T064732Z
+DTSTAMP:20261130T065201Z
 DTSTART;VALUE=DATE:20271014
 DTEND;VALUE=DATE:20271018
 TRANSP:TRANSPARENT
@@ -287,14 +308,16 @@ LOCATION:La Réunion\, France
 DESCRIPTION:Trail · Trail / ultra · Indépendant\nÉpreuve : Grand Raid 
  – Diagonale des Fous\nDiffusion : WebTV Grand Raid (YouTube) + LiveTrail
   (gratuit (streaming))\nFiabilité : probable\nHoraire : non publié\nRega
- rder : https://www.grandraid-reunion.com/\nSource : utmb.world\, wser.org\
- , hardrock100.com\, grandraid-reunion.com\, festivaldestempliers.com
+ rder : YouTube WebTV Grand Raid https://www.youtube.com/user/WebTVGrandRai
+ d\nRegarder : Suivi LiveTrail https://grandraid-reunion.livetrail.run\nSou
+ rce : utmb.world\, wser.org\, hardrock100.com\, grandraid-reunion.com\, fe
+ stivaldestempliers.com
 CATEGORIES:Trail
-URL:https://www.grandraid-reunion.com/
+URL:https://www.youtube.com/user/WebTVGrandRaid
 END:VEVENT
 BEGIN:VEVENT
 UID:evt-0246@sport-alertes
-DTSTAMP:20261130T064732Z
+DTSTAMP:20261130T065201Z
 DTSTART;VALUE=DATE:20271014
 DTEND;VALUE=DATE:20271018
 TRANSP:TRANSPARENT
@@ -304,14 +327,16 @@ LOCATION:Mont-Saint-Michel\, France
 DESCRIPTION:Trail · Trail / ultra · UTMB World Series\nÉpreuve : Mont-Sa
  int-Michel by UTMB\nDiffusion : UTMB Live (live.utmb.world) + YouTube UTMB
   (gratuit (streaming))\nFiabilité : probable\nHoraire : non publié\nRega
- rder : https://live.utmb.world\nSource : utmb.world\, wser.org\, hardrock1
- 00.com\, grandraid-reunion.com\, festivaldestempliers.com
+ rder : UTMB Live https://live.utmb.world (Suivi et direct UTMB)\nRegarder 
+ : YouTube UTMB https://www.youtube.com/@UTMBWorldSeries\nSource : utmb.wor
+ ld\, wser.org\, hardrock100.com\, grandraid-reunion.com\, festivaldestempl
+ iers.com
 CATEGORIES:Trail
 URL:https://live.utmb.world
 END:VEVENT
 BEGIN:VEVENT
 UID:evt-0247@sport-alertes
-DTSTAMP:20261130T064732Z
+DTSTAMP:20261130T065201Z
 DTSTART;VALUE=DATE:20271021
 DTEND;VALUE=DATE:20271025
 TRANSP:TRANSPARENT
@@ -320,9 +345,11 @@ SUMMARY:⛰️ Festival des Templiers · Millau — Suivi LiveTrail (direct
 LOCATION:Millau\, France
 DESCRIPTION:Trail · Trail / ultra · Indépendant\nÉpreuve : Festival des
   Templiers\nDiffusion : Suivi LiveTrail (direct vidéo à confirmer) (grat
- uit (streaming))\nFiabilité : à confirmer\nHoraire : non publié\nSource
-  : utmb.world\, wser.org\, hardrock100.com\, grandraid-reunion.com\, festi
- valdestempliers.com
+ uit (streaming))\nFiabilité : à confirmer\nHoraire : non publié\nRegard
+ er : Suivi LiveTrail https://templiers.livetrail.run\nSource : utmb.world\
+ , wser.org\, hardrock100.com\, grandraid-reunion.com\, festivaldestemplier
+ s.com
 CATEGORIES:Trail
+URL:https://templiers.livetrail.run
 END:VEVENT
 END:VCALENDAR

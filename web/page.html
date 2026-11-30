@@ -21,8 +21,11 @@ button:focus-visible, a:focus-visible { outline: 2px solid var(--accent); outlin
 .bar .wrap { padding-block: 10px; display: flex; flex-wrap: wrap; gap: 6px 16px; align-items: center; font-size: 14px; }
 .f { color: var(--faint); display: inline-flex; align-items: center; gap: 6px; padding-block: 2px; }
 .f[aria-pressed="true"] { color: var(--ink); font-weight: 600; }
-.f .ico { width: 22px; height: 22px; padding: 3px; border-radius: 6px; background: var(--c); color: #fff; opacity: .3; }
-.f[aria-pressed="true"] .ico { opacity: 1; }
+.f .ico { width: 22px; height: 22px; padding: 3px; border-radius: 6px; background: var(--c); color: #fff; }
+.f[data-sport] { color: var(--ink); }
+.has-sel .f[data-sport][aria-pressed="false"] { color: var(--faint); }
+.has-sel .f[data-sport][aria-pressed="false"] .ico, .f.opt[aria-pressed="false"] .ico { opacity: .3; }
+.f[data-sport][aria-pressed="true"] { text-decoration: underline; text-decoration-color: var(--c); text-decoration-thickness: 2px; text-underline-offset: 5px; }
 .f.opt[aria-pressed="true"] { text-decoration: underline; text-decoration-color: var(--accent); text-decoration-thickness: 2px; text-underline-offset: 5px; }
 .bar .sub { flex-basis: 100%; display: flex; flex-wrap: wrap; gap: 4px 16px; }
 .today-btn { margin-left: auto; color: var(--accent); font-weight: 600; }
@@ -54,8 +57,14 @@ main { padding-block: 0 56px; }
 .flag { width: 18px; height: 13.5px; border-radius: 2px; vertical-align: -2px; margin-right: 5px; box-shadow: 0 0 0 1px rgba(0,0,0,.08); object-fit: cover; }
 .ev .meta { color: var(--muted); font-size: 13px; margin-top: 2px; padding-left: 36px; }
 .ev .tv { font-size: 14px; font-weight: 600; text-align: right; overflow-wrap: anywhere; }
-.tv a { color: inherit; text-decoration: none; display: inline-flex; border-radius: 4px; padding: 3px; margin: -3px; }
-.tv a:hover { background: var(--soft); }
+.ch-logo { display: inline-flex; border-radius: 4px; padding: 3px; margin: -3px; }
+a.ch-logo:hover { background: var(--soft); }
+.ch-chip { display: inline-flex; align-items: center; gap: 5px; border: 1px solid var(--line); border-radius: 999px; padding: 3px 9px; font-size: 12px; font-weight: 600; color: var(--ink); text-decoration: none; white-space: nowrap; }
+.ch-chip .logo { height: 12px; } .ch-chip .l-youtube { height: 14px; } .ch-chip .l-utmb { height: 16px; }
+.ch-chip .flag { margin: 0; }
+.ch-chip .ext { color: var(--faint); font-weight: 400; }
+a.ch-chip:hover { border-color: var(--ink); } a.ch-chip:hover .ext { color: var(--accent); }
+.logos .none { font-size: 13px; font-weight: 500; color: var(--faint); }
 .logos { display: inline-flex; flex-wrap: wrap; gap: 6px 10px; align-items: center; justify-content: flex-end; vertical-align: middle; }
 .logo { display: block; height: 14px; width: auto; max-width: 96px; }
 .l-eurosport { height: 11px; } .l-lequipe { height: 13px; } .l-youtube { height: 20px; } .l-utmb { height: 22px; } .l-sporza { height: 16px; }
@@ -127,7 +136,7 @@ const store = {
   set(k, v) { try { localStorage.setItem(k, JSON.stringify(v)); } catch {} },
 };
 const state = {
-  sports: new Set(store.get("ge-sports", SPORTS.map(s => s.key))),
+  sport: store.get("ge-sport", null),  // null = tous les sports
   favOnly: store.get("ge-favonly", false),
   disc: store.get("ge-disc", "all"),
   favs: new Set(store.get("ge-favs", [])),
@@ -149,17 +158,32 @@ const LOGOS = [
 ];
 // Diffuseurs sans logo : un libellé court.
 const TEXTES = [["Eurovision", "Eurovision Sport"], ["WSER", "Webcast WSER"], ["LiveTrail", "LiveTrail"], ["hardrock", "Suivi live"], ["Vélo+TV", "Vélo+TV ?"]];
+const urlFor = k => (LINKS.find(([n]) => k.includes(n)) || [])[1] || "";
+const flagCode = c => `<img class="flag" src="https://cdn.jsdelivr.net/npm/flag-icons@7.2.3/flags/4x3/${c}.svg" alt="" loading="lazy">`;
+// Un bouton par diffuseur, chacun avec son lien.
+//  - chaîne connue : logo seul ;  - stream ou chaîne étrangère : (logo) + nom + drapeau + ↗ ;  - rien : texte gris.
+function chip(label, url, title, logoFile, pays) {
+  const logo = logoFile ? `<img class="logo l-${logoFile}" src="logos/${logoFile}.svg" alt="${esc(logoFile === label ? label : label)}">` : "";
+  const isLogoOnly = logoFile && !pays && label === "";
+  const inner = isLogoOnly ? logo : `${logo}${pays ? flagCode(pays) : ""}${label ? `<span class="nm">${esc(label)}</span>` : ""}<span class="ext" aria-hidden="true">↗</span>`;
+  const cls = isLogoOnly ? "ch-logo" : "ch-chip";
+  return url ? `<a class="${cls}" href="${url}" target="_blank" rel="noopener" title="${esc(title)}">${inner}</a>`
+             : `<span class="${cls}" title="${esc(title)}">${inner}</span>`;
+}
 function channelMarks(e) {
+  if (e.liens && e.liens.length) return e.liens.map(l => {
+    const lg = LOGOS.find(([k]) => l.nom.includes(k));
+    const rest = lg ? l.nom.replace(lg[0], "").trim() : l.nom;
+    return chip(rest, l.url, l.note || l.nom, lg && lg[1], l.pays);
+  }).join("");
   const d = e.diffuseur_fr, found = [];
-  for (const [k, file, alt] of LOGOS) { const i = d.indexOf(k); if (i >= 0) found.push([i, `<img class="logo l-${file}" src="logos/${file}.svg" alt="${esc(alt)}">`]); }
-  for (const [k, label] of TEXTES) { const i = d.indexOf(k); if (i >= 0) found.push([i, `<span class="txt">${esc(label)}</span>`]); }
-  return found.length ? found.sort((a, b) => a[0] - b[0]).map(x => x[1]).join("") : `<span class="txt">${esc(d)}</span>`;
+  for (const [k, file, alt] of LOGOS) { const i = d.indexOf(k); if (i >= 0) found.push([i, chip("", urlFor(k), alt, file, "")]); }
+  for (const [k, label] of TEXTES) { const i = d.indexOf(k); if (i >= 0) found.push([i, chip(label, urlFor(k), d, "", "")]); }
+  return found.length ? found.sort((a, b) => a[0] - b[0]).map(x => x[1]).join("") : `<span class="none">${esc(d)}</span>`;
 }
 function channel(e) {
-  const url = (LINKS.find(([k]) => e.diffuseur_fr.includes(k)) || [])[1];
   const tbc = e.fiabilite_diffuseur.startsWith("à confirmer") ? '<span class="tbc" title="Diffuseur à confirmer">?</span>' : "";
-  const marks = `<span class="logos" title="${esc(e.diffuseur_fr)}">${channelMarks(e)}</span>`;
-  return (url ? `<a href="${url}" target="_blank" rel="noopener">${marks}</a>` : marks) + tbc;
+  return `<span class="logos" title="${esc(e.diffuseur_fr)}">${channelMarks(e)}</span>${tbc}`;
 }
 const MOIS_C = ["janv.","févr.","mars","avr.","mai","juin","juil.","août","sept.","oct.","nov.","déc."];
 const dateCourte = k => { const d = new Date(k + "T12:00:00"); return `${JOURS[d.getDay()].slice(0, 3).toLowerCase()}. ${d.getDate()} ${MOIS_C[d.getMonth()]}`; };
@@ -167,16 +191,17 @@ const dateCourte = k => { const d = new Date(k + "T12:00:00"); return `${JOURS[d
 let EVENTS = [];
 
 function visible(e) {
-  if (!state.sports.has(e.sport)) return false;
+  if (state.sport && e.sport !== state.sport) return false;
   if (state.favOnly && !state.favs.has(e.id)) return false;
   if (e.sport === "Cyclisme" && state.disc !== "all" && e.discipline !== state.disc) return false;
   return true;
 }
 
 function renderFilters() {
-  const sports = SPORTS.map(s => `<button class="f" style="--c:var(${s.c})" data-sport="${esc(s.key)}" aria-pressed="${state.sports.has(s.key)}">${icon(s.key)}${s.key}</button>`).join("");
-  const discs = state.sports.has("Cyclisme") ? `<div class="sub">` + ["all", "Route", "Cyclo-cross", "VTT"].map(d =>
+  const sports = SPORTS.map(s => `<button class="f" style="--c:var(${s.c})" data-sport="${esc(s.key)}" aria-pressed="${state.sport === s.key}">${icon(s.key)}${s.key}</button>`).join("");
+  const discs = state.sport === "Cyclisme" ? `<div class="sub">` + ["all", "Route", "Cyclo-cross", "VTT"].map(d =>
     `<button class="f opt" style="--c:var(--s-velo)" data-disc="${d}" aria-pressed="${state.disc === d}">${d === "all" ? "Tout le vélo" : icon(d) + d}</button>`).join("") + `</div>` : "";
+  document.getElementById("filters").classList.toggle("has-sel", !!state.sport);
   document.getElementById("filters").innerHTML = sports +
     `<button class="f opt" id="favonly" aria-pressed="${state.favOnly}">★ Favoris</button>` +
     `<button class="today-btn" id="today">Aujourd'hui ↓</button>` + discs;
@@ -255,9 +280,9 @@ document.addEventListener("click", ev => {
   }
   if (b.dataset.sport) {
     const k = b.dataset.sport;
-    state.sports.has(k) ? state.sports.delete(k) : state.sports.add(k);
-    if (!state.sports.size) SPORTS.forEach(s => state.sports.add(s.key));
-    store.set("ge-sports", [...state.sports]);
+    state.sport = state.sport === k ? null : k;  // re-cliquer désélectionne
+    if (state.sport !== "Cyclisme") state.disc = "all";
+    store.set("ge-sport", state.sport); store.set("ge-disc", state.disc);
   } else if (b.dataset.disc) {
     state.disc = b.dataset.disc; store.set("ge-disc", state.disc);
   } else if (b.id === "favonly") {

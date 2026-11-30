@@ -5,7 +5,7 @@ import re
 import shutil
 import unicodedata
 
-from common import ROOT, DATA, load_events, start_dt, end_dt, title, link, short_broadcaster
+from common import ROOT, DATA, load_events, start_dt, end_dt, title, link, links, short_broadcaster
 
 DOCS = ROOT / "docs"
 
@@ -71,8 +71,8 @@ def vevent(e, stamp):
     ]
     if not s:
         desc.append("Horaire : non publié")
-    if link(e):
-        desc.append(f"Regarder : {link(e)}")
+    for nom, url, note in links(e):
+        desc.append(f"Regarder : {nom} {url}" + (f" ({note})" if note else ""))
     desc.append(f"Source : {e['source']}")
     lines += [
         f"SUMMARY:{esc(title(e))}",

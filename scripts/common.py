@@ -91,12 +91,22 @@ def short_broadcaster(e):
     return e["diffuseur_fr"].replace(" (clair)", "")
 
 
-def link(e):
-    txt = e["diffuseur_fr"]
+def links(e):
+    """Liens pour regarder : le champ « liens » de l'épreuve s'il existe,
+    sinon ceux déduits du nom du diffuseur. Liste de (nom, url, note)."""
+    if e.get("liens"):
+        return [(l["nom"], l["url"], l.get("note", "")) for l in e["liens"]]
+    txt, out = e["diffuseur_fr"], []
     for key, url in LINKS:
-        if key in txt:
-            return url
-    return ""
+        if key in txt and all(u != url for _, u, _ in out):
+            out.append((key, url, ""))
+    return out
+
+
+def link(e):
+    """Premier lien (compatibilité)."""
+    ls = links(e)
+    return ls[0][1] if ls else ""
 
 
 def is_confirmed(e):

@@ -10,7 +10,7 @@ Calendrier des épreuves d'endurance diffusées en France + alertes Telegram. R�
 - L'utilisateur valide chaque étape : proposer avant de faire des changements importants.
 
 ## Fonctionnement
-- `data/events.json` est la **seule source** (champs français : sport, discipline, circuit, debut, fin, heure_fr en heure de Paris, lieu, pays, genre, epreuve, diffuseur_fr, acces, fiabilite_diffuseur ∈ confirmé / probable… / à confirmer, source). `events.csv` = export pour tableur, non lu par les scripts.
+- `data/events.json` est la **seule source** (champs français : sport, discipline, circuit, debut, fin, heure_fr en heure de Paris, lieu, pays, genre, epreuve, diffuseur_fr, acces, fiabilite_diffuseur ∈ confirmé / probable… / à confirmer, source, liens = liste facultative de {nom, url, pays ISO2, type tv/stream/suivi, note} vérifiés pour les diffusions étrangères ou en stream ; sans liens, les liens sont déduits du nom du diffuseur via LINKS dans scripts/common.py et web/page.html). `events.csv` = export pour tableur (séparateur ;, CRLF, liens « nom <url> | … »), non lu par les scripts : le régénérer à chaque modification du JSON.
 - `scripts/build_ics.py` → `docs/` (calendar.ics + un flux par sport, index.html enveloppant `web/page.html`, copie de events.json). Python stdlib uniquement.
 - `scripts/notify.py` → Telegram ; état anti-doublon dans `state/sent.json`. Test local : `python3 scripts/notify.py --now 2026-12-04T10:55 --state /tmp/t.json`.
 - Workflows : `alertes.yml` (toutes les 10 min, secrets `TELEGRAM_BOT_TOKEN`, `TELEGRAM_CHAT_ID` ; sans secrets → avertissement, rien marqué envoyé), `calendrier.yml` (sur modif des données/scripts + chaque nuit, commit de `docs/`). Les deux committent : toujours `git pull --rebase` avant de pousser.

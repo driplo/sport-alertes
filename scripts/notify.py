@@ -17,7 +17,7 @@ import urllib.parse
 import urllib.request
 
 from common import (ROOT, PARIS, load_events, start_dt, runs_on, emoji, name,
-                    short_broadcaster, access_icon, link, is_confirmed)
+                    short_broadcaster, access_icon, links, is_confirmed)
 
 STATE = ROOT / "state" / "sent.json"
 JOURS = ["lundi", "mardi", "mercredi", "jeudi", "vendredi", "samedi", "dimanche"]
@@ -57,8 +57,8 @@ def recap(events, today):
 
 def reminder(e, minutes):
     msg = f"⏰ <b>Dans {minutes} min</b> ({start_dt(e):%H:%M})\n{emoji(e)} {h(name(e))}\n📺 {h(short_broadcaster(e))} {access_icon(e)}"
-    if link(e):
-        msg += f"\n▶️ {link(e)}"
+    for nom, url, note in links(e):
+        msg += f"\n▶️ {h(nom)} : {url}" + (f" <i>({h(note)})</i>" if note else "")
     return msg
 
 

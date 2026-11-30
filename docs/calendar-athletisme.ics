@@ -26,7 +26,7 @@ END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
 UID:evt-0024@sport-alertes
-DTSTAMP:20261130T064732Z
+DTSTAMP:20261130T065201Z
 DTSTART;VALUE=DATE:20261213
 DTEND;VALUE=DATE:20261214
 TRANSP:TRANSPARENT
@@ -36,14 +36,16 @@ LOCATION:Belgrade\, Serbie
 DESCRIPTION:Athlétisme · Cross-country · Championnats d'Europe\nÉpreuve
   : Championnats d'Europe de cross\nDiffusion : Eurovision Sport (stream gr
  atuit) / France TV ? (gratuit (streaming))\nFiabilité : à confirmer\nHor
- aire : non publié\nRegarder : https://www.france.tv/sport/\nSource : athl
- eticsweekly.com\, runblogrun.com
+ aire : non publié\nRegarder : Eurovision Sport https://www.eurovisionspor
+ t.com/en/explore/sports/athletics (Stream gratuit de l'UER)\nRegarder : Sp
+ orza https://sporza.be/nl/livestream/ (Télévision belge\, bloquée hors 
+ de Belgique)\nSource : athleticsweekly.com\, runblogrun.com
 CATEGORIES:Athlétisme
-URL:https://www.france.tv/sport/
+URL:https://www.eurovisionsport.com/en/explore/sports/athletics
 END:VEVENT
 BEGIN:VEVENT
 UID:evt-0118@sport-alertes
-DTSTAMP:20261130T064732Z
+DTSTAMP:20261130T065201Z
 DTSTART;VALUE=DATE:20270304
 DTEND;VALUE=DATE:20270308
 TRANSP:TRANSPARENT
@@ -51,14 +53,14 @@ SUMMARY:🏃 Championnats d'Europe en salle · Valence — France TV 🆓
 LOCATION:Valence\, Espagne
 DESCRIPTION:Athlétisme · Athlétisme · Championnats d'Europe en salle\n
  Épreuve : Championnats d'Europe en salle\nDiffusion : France TV (gratuit)
- \nFiabilité : probable\nHoraire : non publié\nRegarder : https://www.fra
- nce.tv/sport/\nSource : european-athletics.com
+ \nFiabilité : probable\nHoraire : non publié\nRegarder : France TV https
+ ://www.france.tv/sport/\nSource : european-athletics.com
 CATEGORIES:Athlétisme
 URL:https://www.france.tv/sport/
 END:VEVENT
 BEGIN:VEVENT
 UID:evt-0178@sport-alertes
-DTSTAMP:20261130T064732Z
+DTSTAMP:20261130T065201Z
 DTSTART;VALUE=DATE:20270507
 DTEND;VALUE=DATE:20270508
 TRANSP:TRANSPARENT
@@ -67,14 +69,14 @@ LOCATION:Doha\, Qatar
 DESCRIPTION:Athlétisme · Athlétisme · Diamond League\nÉpreuve : Meetin
  g de Doha\nDiffusion : La Chaîne L'Équipe + L'Équipe Live (gratuit)\nFi
  abilité : probable (droits L'Équipe jusqu'en 2028)\nHoraire : non publi
- é\nRegarder : https://www.lequipe.fr/tv/\nSource : diamondleague.com/cale
- ndar
+ é\nRegarder : L'Équipe https://www.lequipe.fr/tv/\nSource : diamondleagu
+ e.com/calendar
 CATEGORIES:Athlétisme
 URL:https://www.lequipe.fr/tv/
 END:VEVENT
 BEGIN:VEVENT
 UID:evt-0182@sport-alertes
-DTSTAMP:20261130T064732Z
+DTSTAMP:20261130T065201Z
 DTSTART;VALUE=DATE:20270515
 DTEND;VALUE=DATE:20270516
 TRANSP:TRANSPARENT
@@ -84,14 +86,14 @@ LOCATION:Shanghai/Keqiao\, Chine
 DESCRIPTION:Athlétisme · Athlétisme · Diamond League\nÉpreuve : Meetin
  g de Shanghai/Keqiao\nDiffusion : La Chaîne L'Équipe + L'Équipe Live (g
  ratuit)\nFiabilité : probable (droits L'Équipe jusqu'en 2028)\nHoraire :
-  non publié\nRegarder : https://www.lequipe.fr/tv/\nSource : diamondleagu
- e.com/calendar
+  non publié\nRegarder : L'Équipe https://www.lequipe.fr/tv/\nSource : di
+ amondleague.com/calendar
 CATEGORIES:Athlétisme
 URL:https://www.lequipe.fr/tv/
 END:VEVENT
 BEGIN:VEVENT
 UID:evt-0185@sport-alertes
-DTSTAMP:20261130T064732Z
+DTSTAMP:20261130T065201Z
 DTSTART;VALUE=DATE:20270522
 DTEND;VALUE=DATE:20270523
 TRANSP:TRANSPARENT
@@ -101,14 +103,14 @@ LOCATION:Xiamen\, Chine
 DESCRIPTION:Athlétisme · Athlétisme · Diamond League\nÉpreuve : Meetin
  g de Xiamen\nDiffusion : La Chaîne L'Équipe + L'Équipe Live (gratuit)\n
  Fiabilité : probable (droits L'Équipe jusqu'en 2028)\nHoraire : non publ
- ié\nRegarder : https://www.lequipe.fr/tv/\nSource : diamondleague.com/cal
- endar
+ ié\nRegarder : L'Équipe https://www.lequipe.fr/tv/\nSource : diamondleag
+ ue.com/calendar
 CATEGORIES:Athlétisme
 URL:https://www.lequipe.fr/tv/
 END:VEVENT
 BEGIN:VEVENT
 UID:evt-0186@sport-alertes
-DTSTAMP:20261130T064732Z
+DTSTAMP:20261130T065201Z
 DTSTART;VALUE=DATE:20270527
 DTEND;VALUE=DATE:20270528
 TRANSP:TRANSPARENT
@@ -117,14 +119,14 @@ LOCATION:Rome\, Italie
 DESCRIPTION:Athlétisme · Athlétisme · Diamond League\nÉpreuve : Meetin
  g de Rome\nDiffusion : La Chaîne L'Équipe + L'Équipe Live (gratuit)\nFi
  abilité : probable (droits L'Équipe jusqu'en 2028)\nHoraire : non publi
- é\nRegarder : https://www.lequipe.fr/tv/\nSource : diamondleague.com/cale
- ndar
+ é\nRegarder : L'Équipe https://www.lequipe.fr/tv/\nSource : diamondleagu
+ e.com/calendar
 CATEGORIES:Athlétisme
 URL:https://www.lequipe.fr/tv/
 END:VEVENT
 BEGIN:VEVENT
 UID:evt-0189@sport-alertes
-DTSTAMP:20261130T064732Z
+DTSTAMP:20261130T065201Z
 DTSTART;VALUE=DATE:20270530
 DTEND;VALUE=DATE:20270531
 TRANSP:TRANSPARENT
@@ -134,14 +136,14 @@ LOCATION:Rabat\, Maroc
 DESCRIPTION:Athlétisme · Athlétisme · Diamond League\nÉpreuve : Meetin
  g de Rabat\nDiffusion : La Chaîne L'Équipe + L'Équipe Live (gratuit)\nF
  iabilité : probable (droits L'Équipe jusqu'en 2028)\nHoraire : non publi
- é\nRegarder : https://www.lequipe.fr/tv/\nSource : diamondleague.com/cale
- ndar
+ é\nRegarder : L'Équipe https://www.lequipe.fr/tv/\nSource : diamondleagu
+ e.com/calendar
 CATEGORIES:Athlétisme
 URL:https://www.lequipe.fr/tv/
 END:VEVENT
 BEGIN:VEVENT
 UID:evt-0190@sport-alertes
-DTSTAMP:20261130T064732Z
+DTSTAMP:20261130T065201Z
 DTSTART;VALUE=DATE:20270603
 DTEND;VALUE=DATE:20270604
 TRANSP:TRANSPARENT
@@ -150,14 +152,14 @@ LOCATION:Oslo\, Norvège
 DESCRIPTION:Athlétisme · Athlétisme · Diamond League\nÉpreuve : Meetin
  g de Oslo\nDiffusion : La Chaîne L'Équipe + L'Équipe Live (gratuit)\nFi
  abilité : probable (droits L'Équipe jusqu'en 2028)\nHoraire : non publi
- é\nRegarder : https://www.lequipe.fr/tv/\nSource : diamondleague.com/cale
- ndar
+ é\nRegarder : L'Équipe https://www.lequipe.fr/tv/\nSource : diamondleagu
+ e.com/calendar
 CATEGORIES:Athlétisme
 URL:https://www.lequipe.fr/tv/
 END:VEVENT
 BEGIN:VEVENT
 UID:evt-0191@sport-alertes
-DTSTAMP:20261130T064732Z
+DTSTAMP:20261130T065201Z
 DTSTART;VALUE=DATE:20270606
 DTEND;VALUE=DATE:20270607
 TRANSP:TRANSPARENT
@@ -167,14 +169,14 @@ LOCATION:Stockholm\, Suède
 DESCRIPTION:Athlétisme · Athlétisme · Diamond League\nÉpreuve : Meetin
  g de Stockholm\nDiffusion : La Chaîne L'Équipe + L'Équipe Live (gratuit
  )\nFiabilité : probable (droits L'Équipe jusqu'en 2028)\nHoraire : non p
- ublié\nRegarder : https://www.lequipe.fr/tv/\nSource : diamondleague.com/
- calendar
+ ublié\nRegarder : L'Équipe https://www.lequipe.fr/tv/\nSource : diamondl
+ eague.com/calendar
 CATEGORIES:Athlétisme
 URL:https://www.lequipe.fr/tv/
 END:VEVENT
 BEGIN:VEVENT
 UID:evt-0200@sport-alertes
-DTSTAMP:20261130T064732Z
+DTSTAMP:20261130T065201Z
 DTSTART;VALUE=DATE:20270625
 DTEND;VALUE=DATE:20270626
 TRANSP:TRANSPARENT
@@ -184,14 +186,14 @@ LOCATION:Paris\, France
 DESCRIPTION:Athlétisme · Athlétisme · Diamond League\nÉpreuve : Meetin
  g de Paris\nDiffusion : La Chaîne L'Équipe + L'Équipe Live (gratuit)\nF
  iabilité : probable (droits L'Équipe jusqu'en 2028)\nHoraire : non publi
- é\nRegarder : https://www.lequipe.fr/tv/\nSource : diamondleague.com/cale
- ndar
+ é\nRegarder : L'Équipe https://www.lequipe.fr/tv/\nSource : diamondleagu
+ e.com/calendar
 CATEGORIES:Athlétisme
 URL:https://www.lequipe.fr/tv/
 END:VEVENT
 BEGIN:VEVENT
 UID:evt-0204@sport-alertes
-DTSTAMP:20261130T064732Z
+DTSTAMP:20261130T065201Z
 DTSTART;VALUE=DATE:20270703
 DTEND;VALUE=DATE:20270704
 TRANSP:TRANSPARENT
@@ -201,14 +203,14 @@ LOCATION:Eugene\, États-Unis
 DESCRIPTION:Athlétisme · Athlétisme · Diamond League\nÉpreuve : Meetin
  g de Eugene\nDiffusion : La Chaîne L'Équipe + L'Équipe Live (gratuit)\n
  Fiabilité : probable (droits L'Équipe jusqu'en 2028)\nHoraire : non publ
- ié\nRegarder : https://www.lequipe.fr/tv/\nSource : diamondleague.com/cal
- endar
+ ié\nRegarder : L'Équipe https://www.lequipe.fr/tv/\nSource : diamondleag
+ ue.com/calendar
 CATEGORIES:Athlétisme
 URL:https://www.lequipe.fr/tv/
 END:VEVENT
 BEGIN:VEVENT
 UID:evt-0206@sport-alertes
-DTSTAMP:20261130T064732Z
+DTSTAMP:20261130T065201Z
 DTSTART;VALUE=DATE:20270709
 DTEND;VALUE=DATE:20270710
 TRANSP:TRANSPARENT
@@ -218,14 +220,14 @@ LOCATION:Monaco\, Monaco
 DESCRIPTION:Athlétisme · Athlétisme · Diamond League\nÉpreuve : Meetin
  g de Monaco\nDiffusion : La Chaîne L'Équipe + L'Équipe Live (gratuit)\n
  Fiabilité : probable (droits L'Équipe jusqu'en 2028)\nHoraire : non publ
- ié\nRegarder : https://www.lequipe.fr/tv/\nSource : diamondleague.com/cal
- endar
+ ié\nRegarder : L'Équipe https://www.lequipe.fr/tv/\nSource : diamondleag
+ ue.com/calendar
 CATEGORIES:Athlétisme
 URL:https://www.lequipe.fr/tv/
 END:VEVENT
 BEGIN:VEVENT
 UID:evt-0209@sport-alertes
-DTSTAMP:20261130T064732Z
+DTSTAMP:20261130T065201Z
 DTSTART;VALUE=DATE:20270713
 DTEND;VALUE=DATE:20270714
 TRANSP:TRANSPARENT
@@ -235,14 +237,14 @@ LOCATION:Lausanne\, Suisse
 DESCRIPTION:Athlétisme · Athlétisme · Diamond League\nÉpreuve : Meetin
  g de Lausanne\nDiffusion : La Chaîne L'Équipe + L'Équipe Live (gratuit)
  \nFiabilité : probable (droits L'Équipe jusqu'en 2028)\nHoraire : non pu
- blié\nRegarder : https://www.lequipe.fr/tv/\nSource : diamondleague.com/c
- alendar
+ blié\nRegarder : L'Équipe https://www.lequipe.fr/tv/\nSource : diamondle
+ ague.com/calendar
 CATEGORIES:Athlétisme
 URL:https://www.lequipe.fr/tv/
 END:VEVENT
 BEGIN:VEVENT
 UID:evt-0211@sport-alertes
-DTSTAMP:20261130T064732Z
+DTSTAMP:20261130T065201Z
 DTSTART;VALUE=DATE:20270717
 DTEND;VALUE=DATE:20270718
 TRANSP:TRANSPARENT
@@ -252,14 +254,14 @@ LOCATION:Londres\, Royaume-Uni
 DESCRIPTION:Athlétisme · Athlétisme · Diamond League\nÉpreuve : Meetin
  g de Londres\nDiffusion : La Chaîne L'Équipe + L'Équipe Live (gratuit)\
  nFiabilité : probable (droits L'Équipe jusqu'en 2028)\nHoraire : non pub
- lié\nRegarder : https://www.lequipe.fr/tv/\nSource : diamondleague.com/ca
- lendar
+ lié\nRegarder : L'Équipe https://www.lequipe.fr/tv/\nSource : diamondlea
+ gue.com/calendar
 CATEGORIES:Athlétisme
 URL:https://www.lequipe.fr/tv/
 END:VEVENT
 BEGIN:VEVENT
 UID:evt-0216@sport-alertes
-DTSTAMP:20261130T064732Z
+DTSTAMP:20261130T065201Z
 DTSTART;VALUE=DATE:20270815
 DTEND;VALUE=DATE:20270816
 TRANSP:TRANSPARENT
@@ -269,14 +271,14 @@ LOCATION:Silésie\, Pologne
 DESCRIPTION:Athlétisme · Athlétisme · Diamond League\nÉpreuve : Meetin
  g de Silésie\nDiffusion : La Chaîne L'Équipe + L'Équipe Live (gratuit)
  \nFiabilité : probable (droits L'Équipe jusqu'en 2028)\nHoraire : non pu
- blié\nRegarder : https://www.lequipe.fr/tv/\nSource : diamondleague.com/c
- alendar
+ blié\nRegarder : L'Équipe https://www.lequipe.fr/tv/\nSource : diamondle
+ ague.com/calendar
 CATEGORIES:Athlétisme
 URL:https://www.lequipe.fr/tv/
 END:VEVENT
 BEGIN:VEVENT
 UID:evt-0219@sport-alertes
-DTSTAMP:20261130T064732Z
+DTSTAMP:20261130T065201Z
 DTSTART;VALUE=DATE:20270820
 DTEND;VALUE=DATE:20270821
 TRANSP:TRANSPARENT
@@ -286,14 +288,14 @@ LOCATION:Bruxelles\, Belgique
 DESCRIPTION:Athlétisme · Athlétisme · Diamond League\nÉpreuve : Meetin
  g de Bruxelles\nDiffusion : La Chaîne L'Équipe + L'Équipe Live (gratuit
  )\nFiabilité : probable (droits L'Équipe jusqu'en 2028)\nHoraire : non p
- ublié\nRegarder : https://www.lequipe.fr/tv/\nSource : diamondleague.com/
- calendar
+ ublié\nRegarder : L'Équipe https://www.lequipe.fr/tv/\nSource : diamondl
+ eague.com/calendar
 CATEGORIES:Athlétisme
 URL:https://www.lequipe.fr/tv/
 END:VEVENT
 BEGIN:VEVENT
 UID:evt-0224@sport-alertes
-DTSTAMP:20261130T064732Z
+DTSTAMP:20261130T065201Z
 DTSTART;VALUE=DATE:20270825
 DTEND;VALUE=DATE:20270827
 TRANSP:TRANSPARENT
@@ -303,14 +305,14 @@ LOCATION:Zurich\, Suisse
 DESCRIPTION:Athlétisme · Athlétisme · Diamond League\nÉpreuve : Weltkl
  asse Zurich (dernier meeting listé\, finale non annoncée)\nDiffusion : L
  a Chaîne L'Équipe + L'Équipe Live (gratuit)\nFiabilité : probable\nHor
- aire : non publié\nRegarder : https://www.lequipe.fr/tv/\nSource : diamon
- dleague.com/calendar
+ aire : non publié\nRegarder : L'Équipe https://www.lequipe.fr/tv/\nSourc
+ e : diamondleague.com/calendar
 CATEGORIES:Athlétisme
 URL:https://www.lequipe.fr/tv/
 END:VEVENT
 BEGIN:VEVENT
 UID:evt-0233@sport-alertes
-DTSTAMP:20261130T064732Z
+DTSTAMP:20261130T065201Z
 DTSTART;VALUE=DATE:20270910
 DTEND;VALUE=DATE:20270920
 TRANSP:TRANSPARENT
@@ -319,9 +321,9 @@ SUMMARY:🏃 Championnats du monde d'athlétisme · Pékin — France TV +
 LOCATION:Pékin\, Chine
 DESCRIPTION:Athlétisme · Athlétisme · Championnats du monde\nÉpreuve :
   Championnats du monde d'athlétisme\nDiffusion : France TV + Eurosport (g
- ratuit)\nFiabilité : probable\nHoraire : non publié\nRegarder : https://
- www.france.tv/sport/\nSource : wikipedia 2027 World Athletics Championship
- s
+ ratuit)\nFiabilité : probable\nHoraire : non publié\nRegarder : France T
+ V https://www.france.tv/sport/\nRegarder : Eurosport https://www.eurosport
+ .fr/\nSource : wikipedia 2027 World Athletics Championships
 CATEGORIES:Athlétisme
 URL:https://www.france.tv/sport/
 END:VEVENT
