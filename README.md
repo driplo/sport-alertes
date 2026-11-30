@@ -64,5 +64,5 @@ Tout tourne gratuitement sur GitHub Actions ; ton ordinateur n'a pas besoin d'ê
   les autres apparaissent dans le récap du matin.
 - 26 diffuseurs sont « à confirmer » et la plupart des autres sont « probables » (déduits des contrats de droits).
 - Pas encore publiés au 29/11/2026 : Golden Trail Series 2027, date de la Vuelta Femenina, finale de la Diamond League,
-  Mondiaux de cross 2027, enduro VTT 2027.
+  Mondiaux de cross 2027.
 - GitHub peut retarder une tâche planifiée de quelques minutes ; les fenêtres de rappel en tiennent compte.
