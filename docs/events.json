@@ -4840,11 +4840,11 @@
   "lieu": "Zurich",
   "pays": "Suisse",
   "genre": "H+F",
-  "epreuve": "Weltklasse Zurich (dernier meeting listé, finale non annoncée)",
+  "epreuve": "Weltklasse Zurich – Finale de la Diamond League (sur 2 jours)",
   "diffuseur_fr": "La Chaîne L'Équipe (clair) + L'Équipe Live",
   "acces": "gratuit",
   "fiabilite_diffuseur": "probable",
-  "source": "diamondleague.com/calendar",
+  "source": "diamondleague.com/calendar ; finale à Zurich les 25-26/08/2027 : communiqué World Athletics du 13/10/2026 + bluewin.ch (Keystone-SDA), relevés le 30/11/2026",
   "liens": []
  },
  {
@@ -5093,6 +5093,24 @@
   "acces": "payant",
   "fiabilite_diffuseur": "probable",
   "source": "ucimtbworldseries.com calendrier 2027",
+  "liens": []
+ },
+ {
+  "id": "evt-0256",
+  "sport": "Cyclisme",
+  "discipline": "Route",
+  "circuit": "UCI Women's WorldTour",
+  "debut": "2027-10-03",
+  "fin": "2027-10-10",
+  "heure_fr": "",
+  "lieu": "La Vuelta Femenina",
+  "pays": "Espagne",
+  "genre": "F",
+  "epreuve": "La Vuelta Femenina (course par étapes, 8 étapes)",
+  "diffuseur_fr": "Eurosport",
+  "acces": "payant",
+  "fiabilite_diffuseur": "à confirmer (diffuseur 2027 non annoncé)",
+  "source": "dates 03-10/10/2027 approuvées par l'UCI (sept. 2026) : cyclingnews.com, domestiquecycling.com, brujulabike.com, relevées le 30/11/2026",
   "liens": []
  },
  {
