@@ -11,7 +11,7 @@
   "pays": "Finlande",
   "genre": "H",
   "epreuve": "Sprint 10 km",
-  "diffuseur_fr": "L'Équipe (clair) + Eurosport/Max",
+  "diffuseur_fr": "L'Équipe (clair) + Eurosport",
   "acces": "gratuit",
   "fiabilite_diffuseur": "probable (droits L'Équipe jusqu'en 2030)",
   "source": "proxcskiing.com + wikipedia 2026-27 Biathlon World Cup"
@@ -28,7 +28,7 @@
   "pays": "Finlande",
   "genre": "F",
   "epreuve": "Sprint 7,5 km",
-  "diffuseur_fr": "L'Équipe (clair) + Eurosport/Max",
+  "diffuseur_fr": "L'Équipe (clair) + Eurosport",
   "acces": "gratuit",
   "fiabilite_diffuseur": "probable (droits L'Équipe jusqu'en 2030)",
   "source": "proxcskiing.com + wikipedia 2026-27 Biathlon World Cup"
@@ -45,7 +45,7 @@
   "pays": "Tchéquie",
   "genre": "H+F",
   "epreuve": "Course élite",
-  "diffuseur_fr": "Max/Eurosport",
+  "diffuseur_fr": "Eurosport",
   "acces": "payant",
   "fiabilite_diffuseur": "à confirmer",
   "source": "sporza.be calendrier 2026-27 + cyclo-cross.fr (TV France au 29/10/2026)"
@@ -62,7 +62,7 @@
   "pays": "Finlande",
   "genre": "H+F",
   "epreuve": "20 km libre mass start",
-  "diffuseur_fr": "Eurosport/Max",
+  "diffuseur_fr": "Eurosport",
   "acces": "payant",
   "fiabilite_diffuseur": "probable",
   "source": "wikipedia 2026-27 FIS Cross-Country World Cup + fis-ski.com"
@@ -79,7 +79,7 @@
   "pays": "Autriche",
   "genre": "F",
   "epreuve": "Sprint 7,5 km",
-  "diffuseur_fr": "L'Équipe (clair) + Eurosport/Max",
+  "diffuseur_fr": "L'Équipe (clair) + Eurosport",
   "acces": "gratuit",
   "fiabilite_diffuseur": "probable (droits L'Équipe jusqu'en 2030)",
   "source": "proxcskiing.com + wikipedia 2026-27 Biathlon World Cup"
@@ -96,7 +96,7 @@
   "pays": "Autriche",
   "genre": "H",
   "epreuve": "Sprint 10 km",
-  "diffuseur_fr": "L'Équipe (clair) + Eurosport/Max",
+  "diffuseur_fr": "L'Équipe (clair) + Eurosport",
   "acces": "gratuit",
   "fiabilite_diffuseur": "probable (droits L'Équipe jusqu'en 2030)",
   "source": "proxcskiing.com + wikipedia 2026-27 Biathlon World Cup"
@@ -113,7 +113,7 @@
   "pays": "Norvège",
   "genre": "H+F",
   "epreuve": "10 km classique",
-  "diffuseur_fr": "Eurosport/Max",
+  "diffuseur_fr": "Eurosport",
   "acces": "payant",
   "fiabilite_diffuseur": "probable",
   "source": "wikipedia 2026-27 FIS Cross-Country World Cup + fis-ski.com"
@@ -130,7 +130,7 @@
   "pays": "Autriche",
   "genre": "F",
   "epreuve": "Poursuite 10 km",
-  "diffuseur_fr": "L'Équipe (clair) + Eurosport/Max",
+  "diffuseur_fr": "L'Équipe (clair) + Eurosport",
   "acces": "gratuit",
   "fiabilite_diffuseur": "probable (droits L'Équipe jusqu'en 2030)",
   "source": "proxcskiing.com + wikipedia 2026-27 Biathlon World Cup"
@@ -147,7 +147,7 @@
   "pays": "Autriche",
   "genre": "H",
   "epreuve": "Poursuite 12,5 km",
-  "diffuseur_fr": "L'Équipe (clair) + Eurosport/Max",
+  "diffuseur_fr": "L'Équipe (clair) + Eurosport",
   "acces": "gratuit",
   "fiabilite_diffuseur": "probable (droits L'Équipe jusqu'en 2030)",
   "source": "proxcskiing.com + wikipedia 2026-27 Biathlon World Cup"
@@ -164,7 +164,7 @@
   "pays": "Norvège",
   "genre": "H+F",
   "epreuve": "Sprint libre",
-  "diffuseur_fr": "Eurosport/Max",
+  "diffuseur_fr": "Eurosport",
   "acces": "payant",
   "fiabilite_diffuseur": "probable",
   "source": "wikipedia 2026-27 FIS Cross-Country World Cup + fis-ski.com"
@@ -181,7 +181,7 @@
   "pays": "Autriche",
   "genre": "F",
   "epreuve": "Relais 4x6 km",
-  "diffuseur_fr": "L'Équipe (clair) + Eurosport/Max",
+  "diffuseur_fr": "L'Équipe (clair) + Eurosport",
   "acces": "gratuit",
   "fiabilite_diffuseur": "probable (droits L'Équipe jusqu'en 2030)",
   "source": "proxcskiing.com + wikipedia 2026-27 Biathlon World Cup"
@@ -198,7 +198,7 @@
   "pays": "Autriche",
   "genre": "H",
   "epreuve": "Relais 4x7,5 km",
-  "diffuseur_fr": "L'Équipe (clair) + Eurosport/Max",
+  "diffuseur_fr": "L'Équipe (clair) + Eurosport",
   "acces": "gratuit",
   "fiabilite_diffuseur": "probable (droits L'Équipe jusqu'en 2030)",
   "source": "proxcskiing.com + wikipedia 2026-27 Biathlon World Cup"
@@ -215,7 +215,7 @@
   "pays": "Belgique",
   "genre": "H+F",
   "epreuve": "Course élite",
-  "diffuseur_fr": "Eurosport 2 (Max)",
+  "diffuseur_fr": "Eurosport 2",
   "acces": "payant",
   "fiabilite_diffuseur": "confirmé",
   "source": "sporza.be calendrier 2026-27 + cyclo-cross.fr (TV France au 29/10/2026)"
@@ -232,7 +232,7 @@
   "pays": "Norvège",
   "genre": "H+F",
   "epreuve": "Skiathlon 20 km",
-  "diffuseur_fr": "Eurosport/Max",
+  "diffuseur_fr": "Eurosport",
   "acces": "payant",
   "fiabilite_diffuseur": "probable",
   "source": "wikipedia 2026-27 FIS Cross-Country World Cup + fis-ski.com"
@@ -249,7 +249,7 @@
   "pays": "France",
   "genre": "F",
   "epreuve": "Sprint 7,5 km",
-  "diffuseur_fr": "L'Équipe (clair) + Eurosport/Max",
+  "diffuseur_fr": "L'Équipe (clair) + Eurosport",
   "acces": "gratuit",
   "fiabilite_diffuseur": "probable (droits L'Équipe jusqu'en 2030)",
   "source": "proxcskiing.com + wikipedia 2026-27 Biathlon World Cup"
@@ -266,7 +266,7 @@
   "pays": "France",
   "genre": "H",
   "epreuve": "Sprint 10 km",
-  "diffuseur_fr": "L'Équipe (clair) + Eurosport/Max",
+  "diffuseur_fr": "L'Équipe (clair) + Eurosport",
   "acces": "gratuit",
   "fiabilite_diffuseur": "probable (droits L'Équipe jusqu'en 2030)",
   "source": "proxcskiing.com + wikipedia 2026-27 Biathlon World Cup"
@@ -283,7 +283,7 @@
   "pays": "Suisse",
   "genre": "H+F",
   "epreuve": "Team sprint libre",
-  "diffuseur_fr": "Eurosport/Max",
+  "diffuseur_fr": "Eurosport",
   "acces": "payant",
   "fiabilite_diffuseur": "probable",
   "source": "wikipedia 2026-27 FIS Cross-Country World Cup + fis-ski.com"
@@ -300,7 +300,7 @@
   "pays": "France",
   "genre": "F",
   "epreuve": "Poursuite 10 km",
-  "diffuseur_fr": "L'Équipe (clair) + Eurosport/Max",
+  "diffuseur_fr": "L'Équipe (clair) + Eurosport",
   "acces": "gratuit",
   "fiabilite_diffuseur": "probable (droits L'Équipe jusqu'en 2030)",
   "source": "proxcskiing.com + wikipedia 2026-27 Biathlon World Cup"
@@ -317,7 +317,7 @@
   "pays": "France",
   "genre": "H",
   "epreuve": "Poursuite 12,5 km",
-  "diffuseur_fr": "L'Équipe (clair) + Eurosport/Max",
+  "diffuseur_fr": "L'Équipe (clair) + Eurosport",
   "acces": "gratuit",
   "fiabilite_diffuseur": "probable (droits L'Équipe jusqu'en 2030)",
   "source": "proxcskiing.com + wikipedia 2026-27 Biathlon World Cup"
@@ -351,7 +351,7 @@
   "pays": "Suisse",
   "genre": "H+F",
   "epreuve": "Sprint libre",
-  "diffuseur_fr": "Eurosport/Max",
+  "diffuseur_fr": "Eurosport",
   "acces": "payant",
   "fiabilite_diffuseur": "probable",
   "source": "wikipedia 2026-27 FIS Cross-Country World Cup + fis-ski.com"
@@ -368,7 +368,7 @@
   "pays": "France",
   "genre": "F",
   "epreuve": "Mass start 12,5 km",
-  "diffuseur_fr": "L'Équipe (clair) + Eurosport/Max",
+  "diffuseur_fr": "L'Équipe (clair) + Eurosport",
   "acces": "gratuit",
   "fiabilite_diffuseur": "probable (droits L'Équipe jusqu'en 2030)",
   "source": "proxcskiing.com + wikipedia 2026-27 Biathlon World Cup"
@@ -385,7 +385,7 @@
   "pays": "France",
   "genre": "H",
   "epreuve": "Mass start 15 km",
-  "diffuseur_fr": "L'Équipe (clair) + Eurosport/Max",
+  "diffuseur_fr": "L'Équipe (clair) + Eurosport",
   "acces": "gratuit",
   "fiabilite_diffuseur": "probable (droits L'Équipe jusqu'en 2030)",
   "source": "proxcskiing.com + wikipedia 2026-27 Biathlon World Cup"
@@ -414,15 +414,32 @@
   "circuit": "Coupe du monde UCI",
   "debut": "2026-12-13",
   "fin": "2026-12-13",
-  "heure_fr": "",
+  "heure_fr": "13:40",
   "lieu": "Glasgow",
   "pays": "Royaume-Uni",
-  "genre": "H+F",
-  "epreuve": "Course élite",
-  "diffuseur_fr": "Max/Eurosport",
+  "genre": "F",
+  "epreuve": "Élite femmes",
+  "diffuseur_fr": "Eurosport",
   "acces": "payant",
-  "fiabilite_diffuseur": "à confirmer",
-  "source": "sporza.be calendrier 2026-27 + cyclo-cross.fr (TV France au 29/10/2026)"
+  "fiabilite_diffuseur": "probable (Eurosport diffuse les manches de Coupe du monde ; programme France non publié au 30/11/2026)",
+  "source": "sporza.be calendrier 2026-27 + cyclo-cross.fr (TV France au 29/10/2026) ; horaires cyclocross24.com/race/glasgow/ (relevés le 30/11/2026, à revérifier)"
+ },
+ {
+  "id": "evt-0025-h",
+  "sport": "Cyclisme",
+  "discipline": "Cyclo-cross",
+  "circuit": "Coupe du monde UCI",
+  "debut": "2026-12-13",
+  "fin": "2026-12-13",
+  "heure_fr": "15:10",
+  "lieu": "Glasgow",
+  "pays": "Royaume-Uni",
+  "genre": "H",
+  "epreuve": "Élite hommes",
+  "diffuseur_fr": "Eurosport",
+  "acces": "payant",
+  "fiabilite_diffuseur": "probable (Eurosport diffuse les manches de Coupe du monde ; programme France non publié au 30/11/2026)",
+  "source": "sporza.be calendrier 2026-27 + cyclo-cross.fr (TV France au 29/10/2026) ; horaires cyclocross24.com/race/glasgow/ (relevés le 30/11/2026, à revérifier)"
  },
  {
   "id": "evt-0026",
@@ -436,7 +453,7 @@
   "pays": "Suisse",
   "genre": "H+F",
   "epreuve": "5 km libre (heat mass start)",
-  "diffuseur_fr": "Eurosport/Max",
+  "diffuseur_fr": "Eurosport",
   "acces": "payant",
   "fiabilite_diffuseur": "probable",
   "source": "wikipedia 2026-27 FIS Cross-Country World Cup + fis-ski.com"
@@ -453,7 +470,7 @@
   "pays": "Belgique",
   "genre": "H+F",
   "epreuve": "Course élite",
-  "diffuseur_fr": "Max",
+  "diffuseur_fr": "Eurosport",
   "acces": "payant",
   "fiabilite_diffuseur": "à confirmer",
   "source": "sporza.be calendrier 2026-27 + cyclo-cross.fr (TV France au 29/10/2026)"
@@ -465,15 +482,32 @@
   "circuit": "Coupe du monde UCI",
   "debut": "2026-12-19",
   "fin": "2026-12-19",
-  "heure_fr": "",
+  "heure_fr": "13:40",
   "lieu": "Anvers",
   "pays": "Belgique",
-  "genre": "H+F",
-  "epreuve": "Course élite",
-  "diffuseur_fr": "Max/Eurosport",
+  "genre": "F",
+  "epreuve": "Élite femmes",
+  "diffuseur_fr": "Eurosport",
   "acces": "payant",
-  "fiabilite_diffuseur": "à confirmer",
-  "source": "sporza.be calendrier 2026-27 + cyclo-cross.fr (TV France au 29/10/2026)"
+  "fiabilite_diffuseur": "probable (Eurosport diffuse les manches de Coupe du monde ; programme France non publié au 30/11/2026)",
+  "source": "sporza.be calendrier 2026-27 + cyclo-cross.fr (TV France au 29/10/2026) ; horaires cyclocross24.com/race/antwerpen/ (relevés le 30/11/2026, à revérifier)"
+ },
+ {
+  "id": "evt-0028-h",
+  "sport": "Cyclisme",
+  "discipline": "Cyclo-cross",
+  "circuit": "Coupe du monde UCI",
+  "debut": "2026-12-19",
+  "fin": "2026-12-19",
+  "heure_fr": "15:10",
+  "lieu": "Anvers",
+  "pays": "Belgique",
+  "genre": "H",
+  "epreuve": "Élite hommes",
+  "diffuseur_fr": "Eurosport",
+  "acces": "payant",
+  "fiabilite_diffuseur": "probable (Eurosport diffuse les manches de Coupe du monde ; programme France non publié au 30/11/2026)",
+  "source": "sporza.be calendrier 2026-27 + cyclo-cross.fr (TV France au 29/10/2026) ; horaires cyclocross24.com/race/antwerpen/ (relevés le 30/11/2026, à revérifier)"
  },
  {
   "id": "evt-0029",
@@ -482,15 +516,32 @@
   "circuit": "Coupe du monde UCI",
   "debut": "2026-12-20",
   "fin": "2026-12-20",
-  "heure_fr": "",
+  "heure_fr": "13:40",
   "lieu": "Koksijde",
   "pays": "Belgique",
-  "genre": "H+F",
-  "epreuve": "Course élite",
-  "diffuseur_fr": "Max/Eurosport",
+  "genre": "F",
+  "epreuve": "Élite femmes",
+  "diffuseur_fr": "Eurosport",
   "acces": "payant",
-  "fiabilite_diffuseur": "à confirmer",
-  "source": "sporza.be calendrier 2026-27 + cyclo-cross.fr (TV France au 29/10/2026)"
+  "fiabilite_diffuseur": "probable (Eurosport diffuse les manches de Coupe du monde ; programme France non publié au 30/11/2026)",
+  "source": "sporza.be calendrier 2026-27 + cyclo-cross.fr (TV France au 29/10/2026) ; horaires cyclocross24.com/race/koksijde/ (relevés le 30/11/2026, à revérifier)"
+ },
+ {
+  "id": "evt-0029-h",
+  "sport": "Cyclisme",
+  "discipline": "Cyclo-cross",
+  "circuit": "Coupe du monde UCI",
+  "debut": "2026-12-20",
+  "fin": "2026-12-20",
+  "heure_fr": "15:10",
+  "lieu": "Koksijde",
+  "pays": "Belgique",
+  "genre": "H",
+  "epreuve": "Élite hommes",
+  "diffuseur_fr": "Eurosport",
+  "acces": "payant",
+  "fiabilite_diffuseur": "probable (Eurosport diffuse les manches de Coupe du monde ; programme France non publié au 30/11/2026)",
+  "source": "sporza.be calendrier 2026-27 + cyclo-cross.fr (TV France au 29/10/2026) ; horaires cyclocross24.com/race/koksijde/ (relevés le 30/11/2026, à revérifier)"
  },
  {
   "id": "evt-0030",
@@ -504,7 +555,7 @@
   "pays": "Belgique",
   "genre": "H+F",
   "epreuve": "Course élite",
-  "diffuseur_fr": "Max",
+  "diffuseur_fr": "Eurosport",
   "acces": "payant",
   "fiabilite_diffuseur": "à confirmer",
   "source": "sporza.be calendrier 2026-27 + cyclo-cross.fr (TV France au 29/10/2026)"
@@ -521,7 +572,7 @@
   "pays": "Belgique",
   "genre": "H+F",
   "epreuve": "Course élite",
-  "diffuseur_fr": "Max",
+  "diffuseur_fr": "Eurosport",
   "acces": "payant",
   "fiabilite_diffuseur": "à confirmer",
   "source": "sporza.be calendrier 2026-27 + cyclo-cross.fr (TV France au 29/10/2026)"
@@ -538,7 +589,7 @@
   "pays": "Belgique",
   "genre": "H+F",
   "epreuve": "Course élite",
-  "diffuseur_fr": "Eurosport 1 (Max)",
+  "diffuseur_fr": "Eurosport 1",
   "acces": "payant",
   "fiabilite_diffuseur": "confirmé",
   "source": "sporza.be calendrier 2026-27 + cyclo-cross.fr (TV France au 29/10/2026)"
@@ -550,15 +601,32 @@
   "circuit": "Coupe du monde UCI",
   "debut": "2026-12-26",
   "fin": "2026-12-26",
-  "heure_fr": "",
+  "heure_fr": "13:40",
   "lieu": "Gavere",
   "pays": "Belgique",
-  "genre": "H+F",
-  "epreuve": "Course élite",
-  "diffuseur_fr": "Max/Eurosport",
+  "genre": "F",
+  "epreuve": "Élite femmes",
+  "diffuseur_fr": "Eurosport",
   "acces": "payant",
-  "fiabilite_diffuseur": "à confirmer",
-  "source": "sporza.be calendrier 2026-27 + cyclo-cross.fr (TV France au 29/10/2026)"
+  "fiabilite_diffuseur": "probable (Eurosport diffuse les manches de Coupe du monde ; programme France non publié au 30/11/2026)",
+  "source": "sporza.be calendrier 2026-27 + cyclo-cross.fr (TV France au 29/10/2026) ; horaires cyclocross24.com/race/gavere/ (relevés le 30/11/2026, à revérifier)"
+ },
+ {
+  "id": "evt-0033-h",
+  "sport": "Cyclisme",
+  "discipline": "Cyclo-cross",
+  "circuit": "Coupe du monde UCI",
+  "debut": "2026-12-26",
+  "fin": "2026-12-26",
+  "heure_fr": "15:10",
+  "lieu": "Gavere",
+  "pays": "Belgique",
+  "genre": "H",
+  "epreuve": "Élite hommes",
+  "diffuseur_fr": "Eurosport",
+  "acces": "payant",
+  "fiabilite_diffuseur": "probable (Eurosport diffuse les manches de Coupe du monde ; programme France non publié au 30/11/2026)",
+  "source": "sporza.be calendrier 2026-27 + cyclo-cross.fr (TV France au 29/10/2026) ; horaires cyclocross24.com/race/gavere/ (relevés le 30/11/2026, à revérifier)"
  },
  {
   "id": "evt-0034",
@@ -567,15 +635,32 @@
   "circuit": "Coupe du monde UCI",
   "debut": "2026-12-27",
   "fin": "2026-12-27",
-  "heure_fr": "",
+  "heure_fr": "13:40",
   "lieu": "Namur",
   "pays": "Belgique",
-  "genre": "H+F",
-  "epreuve": "Course élite",
-  "diffuseur_fr": "Max/Eurosport",
+  "genre": "F",
+  "epreuve": "Élite femmes",
+  "diffuseur_fr": "Eurosport",
   "acces": "payant",
-  "fiabilite_diffuseur": "à confirmer",
-  "source": "sporza.be calendrier 2026-27 + cyclo-cross.fr (TV France au 29/10/2026)"
+  "fiabilite_diffuseur": "probable (Eurosport diffuse les manches de Coupe du monde ; programme France non publié au 30/11/2026)",
+  "source": "sporza.be calendrier 2026-27 + cyclo-cross.fr (TV France au 29/10/2026) ; horaires cyclocross24.com/race/namur/ (relevés le 30/11/2026, à revérifier)"
+ },
+ {
+  "id": "evt-0034-h",
+  "sport": "Cyclisme",
+  "discipline": "Cyclo-cross",
+  "circuit": "Coupe du monde UCI",
+  "debut": "2026-12-27",
+  "fin": "2026-12-27",
+  "heure_fr": "15:10",
+  "lieu": "Namur",
+  "pays": "Belgique",
+  "genre": "H",
+  "epreuve": "Élite hommes",
+  "diffuseur_fr": "Eurosport",
+  "acces": "payant",
+  "fiabilite_diffuseur": "probable (Eurosport diffuse les manches de Coupe du monde ; programme France non publié au 30/11/2026)",
+  "source": "sporza.be calendrier 2026-27 + cyclo-cross.fr (TV France au 29/10/2026) ; horaires cyclocross24.com/race/namur/ (relevés le 30/11/2026, à revérifier)"
  },
  {
   "id": "evt-0035",
@@ -584,15 +669,32 @@
   "circuit": "Coupe du monde UCI",
   "debut": "2026-12-29",
   "fin": "2026-12-29",
-  "heure_fr": "",
+  "heure_fr": "13:40",
   "lieu": "Besançon",
   "pays": "France",
-  "genre": "H+F",
-  "epreuve": "Course élite",
-  "diffuseur_fr": "Non communiqué (clair possible)",
-  "acces": "inconnu",
-  "fiabilite_diffuseur": "à confirmer",
-  "source": "sporza.be calendrier 2026-27 + cyclo-cross.fr (TV France au 29/10/2026)"
+  "genre": "F",
+  "epreuve": "Élite femmes",
+  "diffuseur_fr": "Eurosport",
+  "acces": "payant",
+  "fiabilite_diffuseur": "probable (Eurosport diffuse les manches de Coupe du monde ; programme France non publié au 30/11/2026)",
+  "source": "sporza.be calendrier 2026-27 + cyclo-cross.fr (TV France au 29/10/2026) ; horaires cyclocross24.com/race/besancon/ (relevés le 30/11/2026, à revérifier)"
+ },
+ {
+  "id": "evt-0035-h",
+  "sport": "Cyclisme",
+  "discipline": "Cyclo-cross",
+  "circuit": "Coupe du monde UCI",
+  "debut": "2026-12-29",
+  "fin": "2026-12-29",
+  "heure_fr": "15:10",
+  "lieu": "Besançon",
+  "pays": "France",
+  "genre": "H",
+  "epreuve": "Élite hommes",
+  "diffuseur_fr": "Eurosport",
+  "acces": "payant",
+  "fiabilite_diffuseur": "probable (Eurosport diffuse les manches de Coupe du monde ; programme France non publié au 30/11/2026)",
+  "source": "sporza.be calendrier 2026-27 + cyclo-cross.fr (TV France au 29/10/2026) ; horaires cyclocross24.com/race/besancon/ (relevés le 30/11/2026, à revérifier)"
  },
  {
   "id": "evt-0036",
@@ -606,7 +708,7 @@
   "pays": "Belgique",
   "genre": "H+F",
   "epreuve": "Course élite",
-  "diffuseur_fr": "Eurosport 1 (Max)",
+  "diffuseur_fr": "Eurosport 1",
   "acces": "payant",
   "fiabilite_diffuseur": "confirmé",
   "source": "sporza.be calendrier 2026-27 + cyclo-cross.fr (TV France au 29/10/2026)"
@@ -623,7 +725,7 @@
   "pays": "Belgique",
   "genre": "H+F",
   "epreuve": "Course élite",
-  "diffuseur_fr": "Max",
+  "diffuseur_fr": "Eurosport",
   "acces": "payant",
   "fiabilite_diffuseur": "à confirmer",
   "source": "sporza.be calendrier 2026-27 + cyclo-cross.fr (TV France au 29/10/2026)"
@@ -640,7 +742,7 @@
   "pays": "France",
   "genre": "H+F",
   "epreuve": "Sprint classique (étape 1)",
-  "diffuseur_fr": "Eurosport/Max (+ L'Équipe pour les étapes françaises ?)",
+  "diffuseur_fr": "Eurosport (+ L'Équipe pour les étapes françaises ?)",
   "acces": "payant",
   "fiabilite_diffuseur": "probable",
   "source": "wikipedia 2026-27 FIS Cross-Country World Cup + fis-ski.com"
@@ -657,7 +759,7 @@
   "pays": "Slovénie",
   "genre": "H",
   "epreuve": "Sprint 10 km",
-  "diffuseur_fr": "L'Équipe (clair) + Eurosport/Max",
+  "diffuseur_fr": "L'Équipe (clair) + Eurosport",
   "acces": "gratuit",
   "fiabilite_diffuseur": "probable (droits L'Équipe jusqu'en 2030)",
   "source": "proxcskiing.com + wikipedia 2026-27 Biathlon World Cup"
@@ -674,7 +776,7 @@
   "pays": "Slovénie",
   "genre": "F",
   "epreuve": "Sprint 7,5 km",
-  "diffuseur_fr": "L'Équipe (clair) + Eurosport/Max",
+  "diffuseur_fr": "L'Équipe (clair) + Eurosport",
   "acces": "gratuit",
   "fiabilite_diffuseur": "probable (droits L'Équipe jusqu'en 2030)",
   "source": "proxcskiing.com + wikipedia 2026-27 Biathlon World Cup"
@@ -691,7 +793,7 @@
   "pays": "Belgique",
   "genre": "H+F",
   "epreuve": "Course élite",
-  "diffuseur_fr": "Eurosport 2 (Max)",
+  "diffuseur_fr": "Eurosport 2",
   "acces": "payant",
   "fiabilite_diffuseur": "confirmé",
   "source": "sporza.be calendrier 2026-27 + cyclo-cross.fr (TV France au 29/10/2026)"
@@ -708,7 +810,7 @@
   "pays": "France",
   "genre": "H+F",
   "epreuve": "20 km classique mass start (étape 2)",
-  "diffuseur_fr": "Eurosport/Max (+ L'Équipe pour les étapes françaises ?)",
+  "diffuseur_fr": "Eurosport (+ L'Équipe pour les étapes françaises ?)",
   "acces": "payant",
   "fiabilite_diffuseur": "probable",
   "source": "wikipedia 2026-27 FIS Cross-Country World Cup + fis-ski.com"
@@ -725,7 +827,7 @@
   "pays": "Slovénie",
   "genre": "H",
   "epreuve": "Relais 4x7,5 km",
-  "diffuseur_fr": "L'Équipe (clair) + Eurosport/Max",
+  "diffuseur_fr": "L'Équipe (clair) + Eurosport",
   "acces": "gratuit",
   "fiabilite_diffuseur": "probable (droits L'Équipe jusqu'en 2030)",
   "source": "proxcskiing.com + wikipedia 2026-27 Biathlon World Cup"
@@ -742,7 +844,7 @@
   "pays": "Slovénie",
   "genre": "F",
   "epreuve": "Relais 4x6 km",
-  "diffuseur_fr": "L'Équipe (clair) + Eurosport/Max",
+  "diffuseur_fr": "L'Équipe (clair) + Eurosport",
   "acces": "gratuit",
   "fiabilite_diffuseur": "probable (droits L'Équipe jusqu'en 2030)",
   "source": "proxcskiing.com + wikipedia 2026-27 Biathlon World Cup"
@@ -754,15 +856,32 @@
   "circuit": "Coupe du monde UCI",
   "debut": "2027-01-03",
   "fin": "2027-01-03",
-  "heure_fr": "",
+  "heure_fr": "13:40",
   "lieu": "Zonhoven",
   "pays": "Belgique",
-  "genre": "H+F",
-  "epreuve": "Course élite",
-  "diffuseur_fr": "Max/Eurosport",
+  "genre": "F",
+  "epreuve": "Élite femmes",
+  "diffuseur_fr": "Eurosport",
   "acces": "payant",
-  "fiabilite_diffuseur": "à confirmer",
-  "source": "sporza.be calendrier 2026-27 + cyclo-cross.fr (TV France au 29/10/2026)"
+  "fiabilite_diffuseur": "probable (Eurosport diffuse les manches de Coupe du monde ; programme France non publié au 30/11/2026)",
+  "source": "sporza.be calendrier 2026-27 + cyclo-cross.fr (TV France au 29/10/2026) ; horaires cyclocross24.com/race/zonhoven/ (relevés le 30/11/2026, à revérifier)"
+ },
+ {
+  "id": "evt-0045-h",
+  "sport": "Cyclisme",
+  "discipline": "Cyclo-cross",
+  "circuit": "Coupe du monde UCI",
+  "debut": "2027-01-03",
+  "fin": "2027-01-03",
+  "heure_fr": "15:10",
+  "lieu": "Zonhoven",
+  "pays": "Belgique",
+  "genre": "H",
+  "epreuve": "Élite hommes",
+  "diffuseur_fr": "Eurosport",
+  "acces": "payant",
+  "fiabilite_diffuseur": "probable (Eurosport diffuse les manches de Coupe du monde ; programme France non publié au 30/11/2026)",
+  "source": "sporza.be calendrier 2026-27 + cyclo-cross.fr (TV France au 29/10/2026) ; horaires cyclocross24.com/race/zonhoven/ (relevés le 30/11/2026, à revérifier)"
  },
  {
   "id": "evt-0046",
@@ -776,7 +895,7 @@
   "pays": "France",
   "genre": "H+F",
   "epreuve": "15 km libre poursuite (étape 3)",
-  "diffuseur_fr": "Eurosport/Max (+ L'Équipe pour les étapes françaises ?)",
+  "diffuseur_fr": "Eurosport (+ L'Équipe pour les étapes françaises ?)",
   "acces": "payant",
   "fiabilite_diffuseur": "probable",
   "source": "wikipedia 2026-27 FIS Cross-Country World Cup + fis-ski.com"
@@ -793,7 +912,7 @@
   "pays": "Allemagne",
   "genre": "H+F",
   "epreuve": "15 km classique mass start (étape 4)",
-  "diffuseur_fr": "Eurosport/Max",
+  "diffuseur_fr": "Eurosport",
   "acces": "payant",
   "fiabilite_diffuseur": "probable",
   "source": "wikipedia 2026-27 FIS Cross-Country World Cup + fis-ski.com"
@@ -810,7 +929,7 @@
   "pays": "Allemagne",
   "genre": "F",
   "epreuve": "Relais 4x6 km",
-  "diffuseur_fr": "L'Équipe (clair) + Eurosport/Max",
+  "diffuseur_fr": "L'Équipe (clair) + Eurosport",
   "acces": "gratuit",
   "fiabilite_diffuseur": "probable (droits L'Équipe jusqu'en 2030)",
   "source": "proxcskiing.com + wikipedia 2026-27 Biathlon World Cup"
@@ -827,7 +946,7 @@
   "pays": "Allemagne",
   "genre": "H+F",
   "epreuve": "5 km libre heat mass start (étape 5)",
-  "diffuseur_fr": "Eurosport/Max",
+  "diffuseur_fr": "Eurosport",
   "acces": "payant",
   "fiabilite_diffuseur": "probable",
   "source": "wikipedia 2026-27 FIS Cross-Country World Cup + fis-ski.com"
@@ -844,7 +963,7 @@
   "pays": "Allemagne",
   "genre": "H",
   "epreuve": "Relais 4x7,5 km",
-  "diffuseur_fr": "L'Équipe (clair) + Eurosport/Max",
+  "diffuseur_fr": "L'Équipe (clair) + Eurosport",
   "acces": "gratuit",
   "fiabilite_diffuseur": "probable (droits L'Équipe jusqu'en 2030)",
   "source": "proxcskiing.com + wikipedia 2026-27 Biathlon World Cup"
@@ -861,7 +980,7 @@
   "pays": "Allemagne",
   "genre": "F",
   "epreuve": "Sprint 7,5 km",
-  "diffuseur_fr": "L'Équipe (clair) + Eurosport/Max",
+  "diffuseur_fr": "L'Équipe (clair) + Eurosport",
   "acces": "gratuit",
   "fiabilite_diffuseur": "probable (droits L'Équipe jusqu'en 2030)",
   "source": "proxcskiing.com + wikipedia 2026-27 Biathlon World Cup"
@@ -878,7 +997,7 @@
   "pays": "Italie",
   "genre": "H+F",
   "epreuve": "Skiathlon 15 km (étape 6)",
-  "diffuseur_fr": "Eurosport/Max",
+  "diffuseur_fr": "Eurosport",
   "acces": "payant",
   "fiabilite_diffuseur": "probable",
   "source": "wikipedia 2026-27 FIS Cross-Country World Cup + fis-ski.com"
@@ -895,7 +1014,7 @@
   "pays": "Allemagne",
   "genre": "H",
   "epreuve": "Sprint 10 km",
-  "diffuseur_fr": "L'Équipe (clair) + Eurosport/Max",
+  "diffuseur_fr": "L'Équipe (clair) + Eurosport",
   "acces": "gratuit",
   "fiabilite_diffuseur": "probable (droits L'Équipe jusqu'en 2030)",
   "source": "proxcskiing.com + wikipedia 2026-27 Biathlon World Cup"
@@ -946,7 +1065,7 @@
   "pays": "Italie",
   "genre": "H+F",
   "epreuve": "Sprint libre (étape 7)",
-  "diffuseur_fr": "Eurosport/Max",
+  "diffuseur_fr": "Eurosport",
   "acces": "payant",
   "fiabilite_diffuseur": "probable",
   "source": "wikipedia 2026-27 FIS Cross-Country World Cup + fis-ski.com"
@@ -963,7 +1082,7 @@
   "pays": "Allemagne",
   "genre": "F",
   "epreuve": "Poursuite 10 km",
-  "diffuseur_fr": "L'Équipe (clair) + Eurosport/Max",
+  "diffuseur_fr": "L'Équipe (clair) + Eurosport",
   "acces": "gratuit",
   "fiabilite_diffuseur": "probable (droits L'Équipe jusqu'en 2030)",
   "source": "proxcskiing.com + wikipedia 2026-27 Biathlon World Cup"
@@ -980,7 +1099,7 @@
   "pays": "Allemagne",
   "genre": "H",
   "epreuve": "Poursuite 12,5 km",
-  "diffuseur_fr": "L'Équipe (clair) + Eurosport/Max",
+  "diffuseur_fr": "L'Équipe (clair) + Eurosport",
   "acces": "gratuit",
   "fiabilite_diffuseur": "probable (droits L'Équipe jusqu'en 2030)",
   "source": "proxcskiing.com + wikipedia 2026-27 Biathlon World Cup"
@@ -997,7 +1116,7 @@
   "pays": "Italie",
   "genre": "H+F",
   "epreuve": "10 km libre montée finale (étape 8)",
-  "diffuseur_fr": "Eurosport/Max",
+  "diffuseur_fr": "Eurosport",
   "acces": "payant",
   "fiabilite_diffuseur": "probable",
   "source": "wikipedia 2026-27 FIS Cross-Country World Cup + fis-ski.com"
@@ -1014,7 +1133,7 @@
   "pays": "Italie",
   "genre": "H",
   "epreuve": "Individuel 20 km",
-  "diffuseur_fr": "L'Équipe (clair) + Eurosport/Max",
+  "diffuseur_fr": "L'Équipe (clair) + Eurosport",
   "acces": "gratuit",
   "fiabilite_diffuseur": "probable (droits L'Équipe jusqu'en 2030)",
   "source": "proxcskiing.com + wikipedia 2026-27 Biathlon World Cup"
@@ -1031,7 +1150,7 @@
   "pays": "Italie",
   "genre": "F",
   "epreuve": "Individuel 15 km",
-  "diffuseur_fr": "L'Équipe (clair) + Eurosport/Max",
+  "diffuseur_fr": "L'Équipe (clair) + Eurosport",
   "acces": "gratuit",
   "fiabilite_diffuseur": "probable (droits L'Équipe jusqu'en 2030)",
   "source": "proxcskiing.com + wikipedia 2026-27 Biathlon World Cup"
@@ -1048,7 +1167,7 @@
   "pays": "Italie",
   "genre": "Mixte",
   "epreuve": "Single mixed relay",
-  "diffuseur_fr": "L'Équipe (clair) + Eurosport/Max",
+  "diffuseur_fr": "L'Équipe (clair) + Eurosport",
   "acces": "gratuit",
   "fiabilite_diffuseur": "probable (droits L'Équipe jusqu'en 2030)",
   "source": "proxcskiing.com + wikipedia 2026-27 Biathlon World Cup"
@@ -1065,7 +1184,7 @@
   "pays": "Italie",
   "genre": "Mixte",
   "epreuve": "Relais mixte 4x6 km",
-  "diffuseur_fr": "L'Équipe (clair) + Eurosport/Max",
+  "diffuseur_fr": "L'Équipe (clair) + Eurosport",
   "acces": "gratuit",
   "fiabilite_diffuseur": "probable (droits L'Équipe jusqu'en 2030)",
   "source": "proxcskiing.com + wikipedia 2026-27 Biathlon World Cup"
@@ -1082,7 +1201,7 @@
   "pays": "Italie",
   "genre": "H",
   "epreuve": "Mass start 15 km",
-  "diffuseur_fr": "L'Équipe (clair) + Eurosport/Max",
+  "diffuseur_fr": "L'Équipe (clair) + Eurosport",
   "acces": "gratuit",
   "fiabilite_diffuseur": "probable (droits L'Équipe jusqu'en 2030)",
   "source": "proxcskiing.com + wikipedia 2026-27 Biathlon World Cup"
@@ -1099,7 +1218,7 @@
   "pays": "Italie",
   "genre": "F",
   "epreuve": "Mass start 12,5 km",
-  "diffuseur_fr": "L'Équipe (clair) + Eurosport/Max",
+  "diffuseur_fr": "L'Équipe (clair) + Eurosport",
   "acces": "gratuit",
   "fiabilite_diffuseur": "probable (droits L'Équipe jusqu'en 2030)",
   "source": "proxcskiing.com + wikipedia 2026-27 Biathlon World Cup"
@@ -1111,15 +1230,32 @@
   "circuit": "Coupe du monde UCI",
   "debut": "2027-01-17",
   "fin": "2027-01-17",
-  "heure_fr": "",
+  "heure_fr": "13:40",
   "lieu": "Benidorm",
   "pays": "Espagne",
-  "genre": "H+F",
-  "epreuve": "Course élite",
-  "diffuseur_fr": "Max/Eurosport",
+  "genre": "F",
+  "epreuve": "Élite femmes",
+  "diffuseur_fr": "Eurosport",
   "acces": "payant",
-  "fiabilite_diffuseur": "à confirmer",
-  "source": "sporza.be calendrier 2026-27 + cyclo-cross.fr (TV France au 29/10/2026)"
+  "fiabilite_diffuseur": "probable (Eurosport diffuse les manches de Coupe du monde ; programme France non publié au 30/11/2026)",
+  "source": "sporza.be calendrier 2026-27 + cyclo-cross.fr (TV France au 29/10/2026) ; horaires cyclocross24.com/race/benidorm/ (relevés le 30/11/2026, à revérifier)"
+ },
+ {
+  "id": "evt-0066-h",
+  "sport": "Cyclisme",
+  "discipline": "Cyclo-cross",
+  "circuit": "Coupe du monde UCI",
+  "debut": "2027-01-17",
+  "fin": "2027-01-17",
+  "heure_fr": "15:10",
+  "lieu": "Benidorm",
+  "pays": "Espagne",
+  "genre": "H",
+  "epreuve": "Élite hommes",
+  "diffuseur_fr": "Eurosport",
+  "acces": "payant",
+  "fiabilite_diffuseur": "probable (Eurosport diffuse les manches de Coupe du monde ; programme France non publié au 30/11/2026)",
+  "source": "sporza.be calendrier 2026-27 + cyclo-cross.fr (TV France au 29/10/2026) ; horaires cyclocross24.com/race/benidorm/ (relevés le 30/11/2026, à revérifier)"
  },
  {
   "id": "evt-0067",
@@ -1133,7 +1269,7 @@
   "pays": "Australie",
   "genre": "H",
   "epreuve": "Tour Down Under (course par étapes)",
-  "diffuseur_fr": "Eurosport/Max",
+  "diffuseur_fr": "Eurosport",
   "acces": "payant",
   "fiabilite_diffuseur": "probable",
   "source": "wikipedia 2027 UCI World Tour"
@@ -1150,7 +1286,7 @@
   "pays": "Tchéquie",
   "genre": "F",
   "epreuve": "Sprint 7,5 km",
-  "diffuseur_fr": "L'Équipe (clair) + Eurosport/Max",
+  "diffuseur_fr": "L'Équipe (clair) + Eurosport",
   "acces": "gratuit",
   "fiabilite_diffuseur": "probable (droits L'Équipe jusqu'en 2030)",
   "source": "proxcskiing.com + wikipedia 2026-27 Biathlon World Cup"
@@ -1167,7 +1303,7 @@
   "pays": "Tchéquie",
   "genre": "H",
   "epreuve": "Sprint 10 km",
-  "diffuseur_fr": "L'Équipe (clair) + Eurosport/Max",
+  "diffuseur_fr": "L'Équipe (clair) + Eurosport",
   "acces": "gratuit",
   "fiabilite_diffuseur": "probable (droits L'Équipe jusqu'en 2030)",
   "source": "proxcskiing.com + wikipedia 2026-27 Biathlon World Cup"
@@ -1184,7 +1320,7 @@
   "pays": "Australie",
   "genre": "F",
   "epreuve": "Tour Down Under (F) (course par étapes)",
-  "diffuseur_fr": "Eurosport/Max",
+  "diffuseur_fr": "Eurosport",
   "acces": "payant",
   "fiabilite_diffuseur": "probable",
   "source": "cyclingnews.com 06/06/2026"
@@ -1201,7 +1337,7 @@
   "pays": "Suisse",
   "genre": "Mixte",
   "epreuve": "Relais mixte 4x5 km",
-  "diffuseur_fr": "Eurosport/Max",
+  "diffuseur_fr": "Eurosport",
   "acces": "payant",
   "fiabilite_diffuseur": "probable",
   "source": "wikipedia 2026-27 FIS Cross-Country World Cup + fis-ski.com"
@@ -1218,7 +1354,7 @@
   "pays": "Tchéquie",
   "genre": "F",
   "epreuve": "Mass start 12,5 km",
-  "diffuseur_fr": "L'Équipe (clair) + Eurosport/Max",
+  "diffuseur_fr": "L'Équipe (clair) + Eurosport",
   "acces": "gratuit",
   "fiabilite_diffuseur": "probable (droits L'Équipe jusqu'en 2030)",
   "source": "proxcskiing.com + wikipedia 2026-27 Biathlon World Cup"
@@ -1235,7 +1371,7 @@
   "pays": "Tchéquie",
   "genre": "H",
   "epreuve": "Relais 4x7,5 km",
-  "diffuseur_fr": "L'Équipe (clair) + Eurosport/Max",
+  "diffuseur_fr": "L'Équipe (clair) + Eurosport",
   "acces": "gratuit",
   "fiabilite_diffuseur": "probable (droits L'Équipe jusqu'en 2030)",
   "source": "proxcskiing.com + wikipedia 2026-27 Biathlon World Cup"
@@ -1247,15 +1383,32 @@
   "circuit": "Coupe du monde UCI",
   "debut": "2027-01-23",
   "fin": "2027-01-23",
-  "heure_fr": "",
+  "heure_fr": "13:40",
   "lieu": "Hamme",
   "pays": "Belgique",
-  "genre": "H+F",
-  "epreuve": "Course élite",
-  "diffuseur_fr": "Max/Eurosport",
+  "genre": "F",
+  "epreuve": "Élite femmes",
+  "diffuseur_fr": "Eurosport",
   "acces": "payant",
-  "fiabilite_diffuseur": "à confirmer",
-  "source": "sporza.be calendrier 2026-27 + cyclo-cross.fr (TV France au 29/10/2026)"
+  "fiabilite_diffuseur": "probable (Eurosport diffuse les manches de Coupe du monde ; programme France non publié au 30/11/2026)",
+  "source": "sporza.be calendrier 2026-27 + cyclo-cross.fr (TV France au 29/10/2026) ; horaires cyclocross24.com/race/hamme/ (relevés le 30/11/2026, à revérifier)"
+ },
+ {
+  "id": "evt-0074-h",
+  "sport": "Cyclisme",
+  "discipline": "Cyclo-cross",
+  "circuit": "Coupe du monde UCI",
+  "debut": "2027-01-23",
+  "fin": "2027-01-23",
+  "heure_fr": "15:10",
+  "lieu": "Hamme",
+  "pays": "Belgique",
+  "genre": "H",
+  "epreuve": "Élite hommes",
+  "diffuseur_fr": "Eurosport",
+  "acces": "payant",
+  "fiabilite_diffuseur": "probable (Eurosport diffuse les manches de Coupe du monde ; programme France non publié au 30/11/2026)",
+  "source": "sporza.be calendrier 2026-27 + cyclo-cross.fr (TV France au 29/10/2026) ; horaires cyclocross24.com/race/hamme/ (relevés le 30/11/2026, à revérifier)"
  },
  {
   "id": "evt-0075",
@@ -1269,7 +1422,7 @@
   "pays": "Suisse",
   "genre": "H+F",
   "epreuve": "Sprint libre",
-  "diffuseur_fr": "Eurosport/Max",
+  "diffuseur_fr": "Eurosport",
   "acces": "payant",
   "fiabilite_diffuseur": "probable",
   "source": "wikipedia 2026-27 FIS Cross-Country World Cup + fis-ski.com"
@@ -1286,7 +1439,7 @@
   "pays": "Tchéquie",
   "genre": "F",
   "epreuve": "Relais 4x6 km",
-  "diffuseur_fr": "L'Équipe (clair) + Eurosport/Max",
+  "diffuseur_fr": "L'Équipe (clair) + Eurosport",
   "acces": "gratuit",
   "fiabilite_diffuseur": "probable (droits L'Équipe jusqu'en 2030)",
   "source": "proxcskiing.com + wikipedia 2026-27 Biathlon World Cup"
@@ -1303,7 +1456,7 @@
   "pays": "Tchéquie",
   "genre": "H",
   "epreuve": "Mass start 15 km",
-  "diffuseur_fr": "L'Équipe (clair) + Eurosport/Max",
+  "diffuseur_fr": "L'Équipe (clair) + Eurosport",
   "acces": "gratuit",
   "fiabilite_diffuseur": "probable (droits L'Équipe jusqu'en 2030)",
   "source": "proxcskiing.com + wikipedia 2026-27 Biathlon World Cup"
@@ -1315,15 +1468,32 @@
   "circuit": "Coupe du monde UCI",
   "debut": "2027-01-24",
   "fin": "2027-01-24",
-  "heure_fr": "",
+  "heure_fr": "13:40",
   "lieu": "Hoogerheide",
   "pays": "Pays-Bas",
-  "genre": "H+F",
-  "epreuve": "Course élite",
-  "diffuseur_fr": "Max/Eurosport",
+  "genre": "F",
+  "epreuve": "Élite femmes",
+  "diffuseur_fr": "Eurosport",
   "acces": "payant",
-  "fiabilite_diffuseur": "à confirmer",
-  "source": "sporza.be calendrier 2026-27 + cyclo-cross.fr (TV France au 29/10/2026)"
+  "fiabilite_diffuseur": "probable (Eurosport diffuse les manches de Coupe du monde ; programme France non publié au 30/11/2026)",
+  "source": "sporza.be calendrier 2026-27 + cyclo-cross.fr (TV France au 29/10/2026) ; horaires cyclocross24.com/race/hoogerheide/ (relevés le 30/11/2026, à revérifier)"
+ },
+ {
+  "id": "evt-0078-h",
+  "sport": "Cyclisme",
+  "discipline": "Cyclo-cross",
+  "circuit": "Coupe du monde UCI",
+  "debut": "2027-01-24",
+  "fin": "2027-01-24",
+  "heure_fr": "15:10",
+  "lieu": "Hoogerheide",
+  "pays": "Pays-Bas",
+  "genre": "H",
+  "epreuve": "Élite hommes",
+  "diffuseur_fr": "Eurosport",
+  "acces": "payant",
+  "fiabilite_diffuseur": "probable (Eurosport diffuse les manches de Coupe du monde ; programme France non publié au 30/11/2026)",
+  "source": "sporza.be calendrier 2026-27 + cyclo-cross.fr (TV France au 29/10/2026) ; horaires cyclocross24.com/race/hoogerheide/ (relevés le 30/11/2026, à revérifier)"
  },
  {
   "id": "evt-0079",
@@ -1337,7 +1507,7 @@
   "pays": "Suisse",
   "genre": "H+F",
   "epreuve": "20 km libre mass start",
-  "diffuseur_fr": "Eurosport/Max",
+  "diffuseur_fr": "Eurosport",
   "acces": "payant",
   "fiabilite_diffuseur": "probable",
   "source": "wikipedia 2026-27 FIS Cross-Country World Cup + fis-ski.com"
@@ -1354,7 +1524,7 @@
   "pays": "Belgique",
   "genre": "H+F",
   "epreuve": "Mondiaux (toutes catégories)",
-  "diffuseur_fr": "France TV / L'Équipe + Eurosport/Max",
+  "diffuseur_fr": "France TV / L'Équipe + Eurosport",
   "acces": "gratuit",
   "fiabilite_diffuseur": "à confirmer",
   "source": "sporza.be calendrier 2026-27 + cyclo-cross.fr (TV France au 29/10/2026)"
@@ -1371,7 +1541,7 @@
   "pays": "Italie",
   "genre": "H+F",
   "epreuve": "10 km libre",
-  "diffuseur_fr": "Eurosport/Max",
+  "diffuseur_fr": "Eurosport",
   "acces": "payant",
   "fiabilite_diffuseur": "probable",
   "source": "wikipedia 2026-27 FIS Cross-Country World Cup + fis-ski.com"
@@ -1388,7 +1558,7 @@
   "pays": "Australie",
   "genre": "F",
   "epreuve": "Cadel Evans Great Ocean Road Race (F) (classique)",
-  "diffuseur_fr": "Eurosport/Max",
+  "diffuseur_fr": "Eurosport",
   "acces": "payant",
   "fiabilite_diffuseur": "probable",
   "source": "cyclingnews.com 06/06/2026"
@@ -1405,7 +1575,7 @@
   "pays": "Italie",
   "genre": "H+F",
   "epreuve": "Sprint libre",
-  "diffuseur_fr": "Eurosport/Max",
+  "diffuseur_fr": "Eurosport",
   "acces": "payant",
   "fiabilite_diffuseur": "probable",
   "source": "wikipedia 2026-27 FIS Cross-Country World Cup + fis-ski.com"
@@ -1422,7 +1592,7 @@
   "pays": "Australie",
   "genre": "H",
   "epreuve": "Cadel Evans Great Ocean Road Race (classique)",
-  "diffuseur_fr": "Eurosport/Max",
+  "diffuseur_fr": "Eurosport",
   "acces": "payant",
   "fiabilite_diffuseur": "probable",
   "source": "wikipedia 2027 UCI World Tour"
@@ -1439,7 +1609,7 @@
   "pays": "Italie",
   "genre": "H+F",
   "epreuve": "20 km classique mass start",
-  "diffuseur_fr": "Eurosport/Max",
+  "diffuseur_fr": "Eurosport",
   "acces": "payant",
   "fiabilite_diffuseur": "probable",
   "source": "wikipedia 2026-27 FIS Cross-Country World Cup + fis-ski.com"
@@ -1456,7 +1626,7 @@
   "pays": "Belgique",
   "genre": "H+F",
   "epreuve": "Course élite",
-  "diffuseur_fr": "Max",
+  "diffuseur_fr": "Eurosport",
   "acces": "payant",
   "fiabilite_diffuseur": "à confirmer",
   "source": "sporza.be calendrier 2026-27 + cyclo-cross.fr (TV France au 29/10/2026)"
@@ -1473,7 +1643,7 @@
   "pays": "Émirats arabes unis",
   "genre": "F",
   "epreuve": "UAE Tour Women (course par étapes)",
-  "diffuseur_fr": "Eurosport/Max",
+  "diffuseur_fr": "Eurosport",
   "acces": "payant",
   "fiabilite_diffuseur": "probable",
   "source": "cyclingnews.com 06/06/2026"
@@ -1490,7 +1660,7 @@
   "pays": "France",
   "genre": "H+F",
   "epreuve": "Course élite",
-  "diffuseur_fr": "Max",
+  "diffuseur_fr": "Eurosport",
   "acces": "payant",
   "fiabilite_diffuseur": "à confirmer",
   "source": "sporza.be calendrier 2026-27 + cyclo-cross.fr (TV France au 29/10/2026)"
@@ -1507,7 +1677,7 @@
   "pays": "Estonie",
   "genre": "Mixte",
   "epreuve": "Relais mixte 4x6 km",
-  "diffuseur_fr": "L'Équipe (clair) + Eurosport/Max",
+  "diffuseur_fr": "L'Équipe (clair) + Eurosport",
   "acces": "gratuit",
   "fiabilite_diffuseur": "probable (droits L'Équipe jusqu'en 2030)",
   "source": "proxcskiing.com + wikipedia 2026-27 Biathlon World Cup"
@@ -1524,7 +1694,7 @@
   "pays": "Estonie",
   "genre": "H",
   "epreuve": "Sprint 10 km",
-  "diffuseur_fr": "L'Équipe (clair) + Eurosport/Max",
+  "diffuseur_fr": "L'Équipe (clair) + Eurosport",
   "acces": "gratuit",
   "fiabilite_diffuseur": "probable (droits L'Équipe jusqu'en 2030)",
   "source": "proxcskiing.com + wikipedia 2026-27 Biathlon World Cup"
@@ -1541,7 +1711,7 @@
   "pays": "Finlande",
   "genre": "H+F",
   "epreuve": "Sprint classique",
-  "diffuseur_fr": "Eurosport/Max",
+  "diffuseur_fr": "Eurosport",
   "acces": "payant",
   "fiabilite_diffuseur": "probable",
   "source": "wikipedia 2026-27 FIS Cross-Country World Cup + fis-ski.com"
@@ -1558,7 +1728,7 @@
   "pays": "Estonie",
   "genre": "F",
   "epreuve": "Sprint 7,5 km",
-  "diffuseur_fr": "L'Équipe (clair) + Eurosport/Max",
+  "diffuseur_fr": "L'Équipe (clair) + Eurosport",
   "acces": "gratuit",
   "fiabilite_diffuseur": "probable (droits L'Équipe jusqu'en 2030)",
   "source": "proxcskiing.com + wikipedia 2026-27 Biathlon World Cup"
@@ -1575,7 +1745,7 @@
   "pays": "Belgique",
   "genre": "H+F",
   "epreuve": "Course élite",
-  "diffuseur_fr": "Max",
+  "diffuseur_fr": "Eurosport",
   "acces": "payant",
   "fiabilite_diffuseur": "à confirmer",
   "source": "sporza.be calendrier 2026-27 + cyclo-cross.fr (TV France au 29/10/2026)"
@@ -1592,7 +1762,7 @@
   "pays": "Finlande",
   "genre": "H+F",
   "epreuve": "Skiathlon 20 km",
-  "diffuseur_fr": "Eurosport/Max",
+  "diffuseur_fr": "Eurosport",
   "acces": "payant",
   "fiabilite_diffuseur": "probable",
   "source": "wikipedia 2026-27 FIS Cross-Country World Cup + fis-ski.com"
@@ -1626,7 +1796,7 @@
   "pays": "Estonie",
   "genre": "H",
   "epreuve": "Poursuite 12,5 km",
-  "diffuseur_fr": "L'Équipe (clair) + Eurosport/Max",
+  "diffuseur_fr": "L'Équipe (clair) + Eurosport",
   "acces": "gratuit",
   "fiabilite_diffuseur": "probable (droits L'Équipe jusqu'en 2030)",
   "source": "proxcskiing.com + wikipedia 2026-27 Biathlon World Cup"
@@ -1643,7 +1813,7 @@
   "pays": "Estonie",
   "genre": "F",
   "epreuve": "Poursuite 10 km",
-  "diffuseur_fr": "L'Équipe (clair) + Eurosport/Max",
+  "diffuseur_fr": "L'Équipe (clair) + Eurosport",
   "acces": "gratuit",
   "fiabilite_diffuseur": "probable (droits L'Équipe jusqu'en 2030)",
   "source": "proxcskiing.com + wikipedia 2026-27 Biathlon World Cup"
@@ -1660,7 +1830,7 @@
   "pays": "Belgique",
   "genre": "H+F",
   "epreuve": "Course élite",
-  "diffuseur_fr": "Max",
+  "diffuseur_fr": "Eurosport",
   "acces": "payant",
   "fiabilite_diffuseur": "à confirmer",
   "source": "sporza.be calendrier 2026-27 + cyclo-cross.fr (TV France au 29/10/2026)"
@@ -1677,7 +1847,7 @@
   "pays": "Finlande",
   "genre": "H+F",
   "epreuve": "10 km classique",
-  "diffuseur_fr": "Eurosport/Max",
+  "diffuseur_fr": "Eurosport",
   "acces": "payant",
   "fiabilite_diffuseur": "probable",
   "source": "wikipedia 2026-27 FIS Cross-Country World Cup + fis-ski.com"
@@ -1694,7 +1864,7 @@
   "pays": "Émirats arabes unis",
   "genre": "H",
   "epreuve": "UAE Tour (course par étapes)",
-  "diffuseur_fr": "Eurosport/Max",
+  "diffuseur_fr": "Eurosport",
   "acces": "payant",
   "fiabilite_diffuseur": "probable",
   "source": "wikipedia 2027 UCI World Tour"
@@ -1711,7 +1881,7 @@
   "pays": "Estonie",
   "genre": "Mixte",
   "epreuve": "Single mixed relay",
-  "diffuseur_fr": "L'Équipe (clair) + Eurosport/Max",
+  "diffuseur_fr": "L'Équipe (clair) + Eurosport",
   "acces": "gratuit",
   "fiabilite_diffuseur": "probable (droits L'Équipe jusqu'en 2030)",
   "source": "proxcskiing.com + wikipedia 2026-27 Biathlon World Cup"
@@ -1728,7 +1898,7 @@
   "pays": "Estonie",
   "genre": "H",
   "epreuve": "Individuel 20 km",
-  "diffuseur_fr": "L'Équipe (clair) + Eurosport/Max",
+  "diffuseur_fr": "L'Équipe (clair) + Eurosport",
   "acces": "gratuit",
   "fiabilite_diffuseur": "probable (droits L'Équipe jusqu'en 2030)",
   "source": "proxcskiing.com + wikipedia 2026-27 Biathlon World Cup"
@@ -1745,7 +1915,7 @@
   "pays": "Estonie",
   "genre": "F",
   "epreuve": "Individuel 15 km",
-  "diffuseur_fr": "L'Équipe (clair) + Eurosport/Max",
+  "diffuseur_fr": "L'Équipe (clair) + Eurosport",
   "acces": "gratuit",
   "fiabilite_diffuseur": "probable (droits L'Équipe jusqu'en 2030)",
   "source": "proxcskiing.com + wikipedia 2026-27 Biathlon World Cup"
@@ -1762,7 +1932,7 @@
   "pays": "Estonie",
   "genre": "H",
   "epreuve": "Relais 4x7,5 km",
-  "diffuseur_fr": "L'Équipe (clair) + Eurosport/Max",
+  "diffuseur_fr": "L'Équipe (clair) + Eurosport",
   "acces": "gratuit",
   "fiabilite_diffuseur": "probable (droits L'Équipe jusqu'en 2030)",
   "source": "proxcskiing.com + wikipedia 2026-27 Biathlon World Cup"
@@ -1779,7 +1949,7 @@
   "pays": "Estonie",
   "genre": "F",
   "epreuve": "Relais 4x6 km",
-  "diffuseur_fr": "L'Équipe (clair) + Eurosport/Max",
+  "diffuseur_fr": "L'Équipe (clair) + Eurosport",
   "acces": "gratuit",
   "fiabilite_diffuseur": "probable (droits L'Équipe jusqu'en 2030)",
   "source": "proxcskiing.com + wikipedia 2026-27 Biathlon World Cup"
@@ -1796,7 +1966,7 @@
   "pays": "Estonie",
   "genre": "H",
   "epreuve": "Mass start 15 km",
-  "diffuseur_fr": "L'Équipe (clair) + Eurosport/Max",
+  "diffuseur_fr": "L'Équipe (clair) + Eurosport",
   "acces": "gratuit",
   "fiabilite_diffuseur": "probable (droits L'Équipe jusqu'en 2030)",
   "source": "proxcskiing.com + wikipedia 2026-27 Biathlon World Cup"
@@ -1813,7 +1983,7 @@
   "pays": "Estonie",
   "genre": "F",
   "epreuve": "Mass start 12,5 km",
-  "diffuseur_fr": "L'Équipe (clair) + Eurosport/Max",
+  "diffuseur_fr": "L'Équipe (clair) + Eurosport",
   "acces": "gratuit",
   "fiabilite_diffuseur": "probable (droits L'Équipe jusqu'en 2030)",
   "source": "proxcskiing.com + wikipedia 2026-27 Biathlon World Cup"
@@ -1830,7 +2000,7 @@
   "pays": "Suède",
   "genre": "H+F",
   "epreuve": "Sprint libre (qualif + finales)",
-  "diffuseur_fr": "L'Équipe (clair) + Eurosport/Max",
+  "diffuseur_fr": "L'Équipe (clair) + Eurosport",
   "acces": "gratuit",
   "fiabilite_diffuseur": "probable",
   "source": "falun2027.com (créneaux horaires)"
@@ -1847,7 +2017,7 @@
   "pays": "Suède",
   "genre": "H",
   "epreuve": "Skiathlon 20 km",
-  "diffuseur_fr": "L'Équipe (clair) + Eurosport/Max",
+  "diffuseur_fr": "L'Équipe (clair) + Eurosport",
   "acces": "gratuit",
   "fiabilite_diffuseur": "probable",
   "source": "falun2027.com (créneaux horaires)"
@@ -1864,7 +2034,7 @@
   "pays": "Belgique",
   "genre": "H",
   "epreuve": "Omloop Het Nieuwsblad (classique)",
-  "diffuseur_fr": "Eurosport/Max",
+  "diffuseur_fr": "Eurosport",
   "acces": "payant",
   "fiabilite_diffuseur": "probable",
   "source": "wikipedia 2027 UCI World Tour"
@@ -1881,7 +2051,7 @@
   "pays": "Belgique",
   "genre": "F",
   "epreuve": "Omloop Nieuwsblad (F) (classique)",
-  "diffuseur_fr": "Eurosport/Max",
+  "diffuseur_fr": "Eurosport",
   "acces": "payant",
   "fiabilite_diffuseur": "probable",
   "source": "cyclingnews.com 06/06/2026"
@@ -1898,7 +2068,7 @@
   "pays": "Suède",
   "genre": "F",
   "epreuve": "Skiathlon 20 km",
-  "diffuseur_fr": "L'Équipe (clair) + Eurosport/Max",
+  "diffuseur_fr": "L'Équipe (clair) + Eurosport",
   "acces": "gratuit",
   "fiabilite_diffuseur": "probable",
   "source": "falun2027.com (créneaux horaires)"
@@ -1915,7 +2085,7 @@
   "pays": "Suède",
   "genre": "H",
   "epreuve": "10 km classique",
-  "diffuseur_fr": "L'Équipe (clair) + Eurosport/Max",
+  "diffuseur_fr": "L'Équipe (clair) + Eurosport",
   "acces": "gratuit",
   "fiabilite_diffuseur": "probable",
   "source": "falun2027.com (créneaux horaires)"
@@ -1932,7 +2102,7 @@
   "pays": "Suède",
   "genre": "F",
   "epreuve": "10 km classique",
-  "diffuseur_fr": "L'Équipe (clair) + Eurosport/Max",
+  "diffuseur_fr": "L'Équipe (clair) + Eurosport",
   "acces": "gratuit",
   "fiabilite_diffuseur": "probable",
   "source": "falun2027.com (créneaux horaires)"
@@ -1949,7 +2119,7 @@
   "pays": "Suède",
   "genre": "H+F",
   "epreuve": "Team sprint classique",
-  "diffuseur_fr": "L'Équipe (clair) + Eurosport/Max",
+  "diffuseur_fr": "L'Équipe (clair) + Eurosport",
   "acces": "gratuit",
   "fiabilite_diffuseur": "probable",
   "source": "falun2027.com (créneaux horaires)"
@@ -1966,7 +2136,7 @@
   "pays": "Suède",
   "genre": "H",
   "epreuve": "Relais 4x7,5 km",
-  "diffuseur_fr": "L'Équipe (clair) + Eurosport/Max",
+  "diffuseur_fr": "L'Équipe (clair) + Eurosport",
   "acces": "gratuit",
   "fiabilite_diffuseur": "probable",
   "source": "falun2027.com (créneaux horaires)"
@@ -1983,7 +2153,7 @@
   "pays": "Allemagne",
   "genre": "H",
   "epreuve": "Sprint 10 km",
-  "diffuseur_fr": "L'Équipe (clair) + Eurosport/Max",
+  "diffuseur_fr": "L'Équipe (clair) + Eurosport",
   "acces": "gratuit",
   "fiabilite_diffuseur": "probable (droits L'Équipe jusqu'en 2030)",
   "source": "proxcskiing.com + wikipedia 2026-27 Biathlon World Cup"
@@ -2017,7 +2187,7 @@
   "pays": "Allemagne",
   "genre": "F",
   "epreuve": "Sprint 7,5 km",
-  "diffuseur_fr": "L'Équipe (clair) + Eurosport/Max",
+  "diffuseur_fr": "L'Équipe (clair) + Eurosport",
   "acces": "gratuit",
   "fiabilite_diffuseur": "probable (droits L'Équipe jusqu'en 2030)",
   "source": "proxcskiing.com + wikipedia 2026-27 Biathlon World Cup"
@@ -2034,7 +2204,7 @@
   "pays": "Suède",
   "genre": "F",
   "epreuve": "Relais 4x7,5 km",
-  "diffuseur_fr": "L'Équipe (clair) + Eurosport/Max",
+  "diffuseur_fr": "L'Équipe (clair) + Eurosport",
   "acces": "gratuit",
   "fiabilite_diffuseur": "probable",
   "source": "falun2027.com (créneaux horaires)"
@@ -2051,7 +2221,7 @@
   "pays": "Suède",
   "genre": "H",
   "epreuve": "50 km libre mass start",
-  "diffuseur_fr": "L'Équipe (clair) + Eurosport/Max",
+  "diffuseur_fr": "L'Équipe (clair) + Eurosport",
   "acces": "gratuit",
   "fiabilite_diffuseur": "probable",
   "source": "falun2027.com (créneaux horaires)"
@@ -2068,7 +2238,7 @@
   "pays": "Allemagne",
   "genre": "H",
   "epreuve": "Poursuite 12,5 km",
-  "diffuseur_fr": "L'Équipe (clair) + Eurosport/Max",
+  "diffuseur_fr": "L'Équipe (clair) + Eurosport",
   "acces": "gratuit",
   "fiabilite_diffuseur": "probable (droits L'Équipe jusqu'en 2030)",
   "source": "proxcskiing.com + wikipedia 2026-27 Biathlon World Cup"
@@ -2085,7 +2255,7 @@
   "pays": "Allemagne",
   "genre": "F",
   "epreuve": "Poursuite 10 km",
-  "diffuseur_fr": "L'Équipe (clair) + Eurosport/Max",
+  "diffuseur_fr": "L'Équipe (clair) + Eurosport",
   "acces": "gratuit",
   "fiabilite_diffuseur": "probable (droits L'Équipe jusqu'en 2030)",
   "source": "proxcskiing.com + wikipedia 2026-27 Biathlon World Cup"
@@ -2102,7 +2272,7 @@
   "pays": "Italie",
   "genre": "H",
   "epreuve": "Strade Bianche (classique)",
-  "diffuseur_fr": "Eurosport/Max",
+  "diffuseur_fr": "Eurosport",
   "acces": "payant",
   "fiabilite_diffuseur": "probable",
   "source": "wikipedia 2027 UCI World Tour"
@@ -2119,7 +2289,7 @@
   "pays": "Italie",
   "genre": "F",
   "epreuve": "Strade Bianche Donne (classique)",
-  "diffuseur_fr": "Eurosport/Max",
+  "diffuseur_fr": "Eurosport",
   "acces": "payant",
   "fiabilite_diffuseur": "probable",
   "source": "cyclingnews.com 06/06/2026"
@@ -2136,7 +2306,7 @@
   "pays": "Allemagne",
   "genre": "H",
   "epreuve": "Relais 4x7,5 km",
-  "diffuseur_fr": "L'Équipe (clair) + Eurosport/Max",
+  "diffuseur_fr": "L'Équipe (clair) + Eurosport",
   "acces": "gratuit",
   "fiabilite_diffuseur": "probable (droits L'Équipe jusqu'en 2030)",
   "source": "proxcskiing.com + wikipedia 2026-27 Biathlon World Cup"
@@ -2153,7 +2323,7 @@
   "pays": "Suède",
   "genre": "F",
   "epreuve": "50 km libre mass start",
-  "diffuseur_fr": "L'Équipe (clair) + Eurosport/Max",
+  "diffuseur_fr": "L'Équipe (clair) + Eurosport",
   "acces": "gratuit",
   "fiabilite_diffuseur": "probable",
   "source": "falun2027.com (créneaux horaires)"
@@ -2170,7 +2340,7 @@
   "pays": "Allemagne",
   "genre": "F",
   "epreuve": "Relais 4x6 km",
-  "diffuseur_fr": "L'Équipe (clair) + Eurosport/Max",
+  "diffuseur_fr": "L'Équipe (clair) + Eurosport",
   "acces": "gratuit",
   "fiabilite_diffuseur": "probable (droits L'Équipe jusqu'en 2030)",
   "source": "proxcskiing.com + wikipedia 2026-27 Biathlon World Cup"
@@ -2187,7 +2357,7 @@
   "pays": "France",
   "genre": "H",
   "epreuve": "Paris–Nice (course par étapes)",
-  "diffuseur_fr": "France TV + Eurosport/Max",
+  "diffuseur_fr": "France TV + Eurosport",
   "acces": "gratuit",
   "fiabilite_diffuseur": "probable (accord France TV–ASO 2026-2030)",
   "source": "wikipedia 2027 UCI World Tour"
@@ -2204,7 +2374,7 @@
   "pays": "Italie",
   "genre": "H",
   "epreuve": "Tirreno–Adriatico (course par étapes)",
-  "diffuseur_fr": "Eurosport/Max",
+  "diffuseur_fr": "Eurosport",
   "acces": "payant",
   "fiabilite_diffuseur": "probable",
   "source": "wikipedia 2027 UCI World Tour"
@@ -2221,7 +2391,7 @@
   "pays": "Suède",
   "genre": "F",
   "epreuve": "Individuel 15 km",
-  "diffuseur_fr": "L'Équipe (clair) + Eurosport/Max",
+  "diffuseur_fr": "L'Équipe (clair) + Eurosport",
   "acces": "gratuit",
   "fiabilite_diffuseur": "probable (droits L'Équipe jusqu'en 2030)",
   "source": "proxcskiing.com + wikipedia 2026-27 Biathlon World Cup"
@@ -2238,7 +2408,7 @@
   "pays": "Suède",
   "genre": "H",
   "epreuve": "Individuel 20 km",
-  "diffuseur_fr": "L'Équipe (clair) + Eurosport/Max",
+  "diffuseur_fr": "L'Équipe (clair) + Eurosport",
   "acces": "gratuit",
   "fiabilite_diffuseur": "probable (droits L'Équipe jusqu'en 2030)",
   "source": "proxcskiing.com + wikipedia 2026-27 Biathlon World Cup"
@@ -2255,7 +2425,7 @@
   "pays": "Suède",
   "genre": "Mixte",
   "epreuve": "Single mixed relay",
-  "diffuseur_fr": "L'Équipe (clair) + Eurosport/Max",
+  "diffuseur_fr": "L'Équipe (clair) + Eurosport",
   "acces": "gratuit",
   "fiabilite_diffuseur": "probable (droits L'Équipe jusqu'en 2030)",
   "source": "proxcskiing.com + wikipedia 2026-27 Biathlon World Cup"
@@ -2272,7 +2442,7 @@
   "pays": "Suède",
   "genre": "Mixte",
   "epreuve": "Relais mixte 4x6 km",
-  "diffuseur_fr": "L'Équipe (clair) + Eurosport/Max",
+  "diffuseur_fr": "L'Équipe (clair) + Eurosport",
   "acces": "gratuit",
   "fiabilite_diffuseur": "probable (droits L'Équipe jusqu'en 2030)",
   "source": "proxcskiing.com + wikipedia 2026-27 Biathlon World Cup"
@@ -2289,7 +2459,7 @@
   "pays": "Norvège",
   "genre": "H",
   "epreuve": "50 km classique mass start",
-  "diffuseur_fr": "Eurosport/Max",
+  "diffuseur_fr": "Eurosport",
   "acces": "payant",
   "fiabilite_diffuseur": "probable",
   "source": "wikipedia 2026-27 FIS Cross-Country World Cup + fis-ski.com"
@@ -2306,7 +2476,7 @@
   "pays": "Suède",
   "genre": "F",
   "epreuve": "Mass start 12,5 km",
-  "diffuseur_fr": "L'Équipe (clair) + Eurosport/Max",
+  "diffuseur_fr": "L'Équipe (clair) + Eurosport",
   "acces": "gratuit",
   "fiabilite_diffuseur": "probable (droits L'Équipe jusqu'en 2030)",
   "source": "proxcskiing.com + wikipedia 2026-27 Biathlon World Cup"
@@ -2323,7 +2493,7 @@
   "pays": "Suède",
   "genre": "H",
   "epreuve": "Mass start 15 km",
-  "diffuseur_fr": "L'Équipe (clair) + Eurosport/Max",
+  "diffuseur_fr": "L'Équipe (clair) + Eurosport",
   "acces": "gratuit",
   "fiabilite_diffuseur": "probable (droits L'Équipe jusqu'en 2030)",
   "source": "proxcskiing.com + wikipedia 2026-27 Biathlon World Cup"
@@ -2340,7 +2510,7 @@
   "pays": "Italie",
   "genre": "F",
   "epreuve": "Trofeo Alfredo Binda (classique)",
-  "diffuseur_fr": "Eurosport/Max",
+  "diffuseur_fr": "Eurosport",
   "acces": "payant",
   "fiabilite_diffuseur": "probable",
   "source": "cyclingnews.com 06/06/2026"
@@ -2357,7 +2527,7 @@
   "pays": "Norvège",
   "genre": "F",
   "epreuve": "50 km classique mass start",
-  "diffuseur_fr": "Eurosport/Max",
+  "diffuseur_fr": "Eurosport",
   "acces": "payant",
   "fiabilite_diffuseur": "probable",
   "source": "wikipedia 2026-27 FIS Cross-Country World Cup + fis-ski.com"
@@ -2374,7 +2544,7 @@
   "pays": "Norvège",
   "genre": "H+F",
   "epreuve": "Sprint classique",
-  "diffuseur_fr": "Eurosport/Max",
+  "diffuseur_fr": "Eurosport",
   "acces": "payant",
   "fiabilite_diffuseur": "probable",
   "source": "wikipedia 2026-27 FIS Cross-Country World Cup + fis-ski.com"
@@ -2391,7 +2561,7 @@
   "pays": "Norvège",
   "genre": "H",
   "epreuve": "Sprint 10 km",
-  "diffuseur_fr": "L'Équipe (clair) + Eurosport/Max",
+  "diffuseur_fr": "L'Équipe (clair) + Eurosport",
   "acces": "gratuit",
   "fiabilite_diffuseur": "probable (droits L'Équipe jusqu'en 2030)",
   "source": "proxcskiing.com + wikipedia 2026-27 Biathlon World Cup"
@@ -2425,7 +2595,7 @@
   "pays": "Norvège",
   "genre": "F",
   "epreuve": "Sprint 7,5 km",
-  "diffuseur_fr": "L'Équipe (clair) + Eurosport/Max",
+  "diffuseur_fr": "L'Équipe (clair) + Eurosport",
   "acces": "gratuit",
   "fiabilite_diffuseur": "probable (droits L'Équipe jusqu'en 2030)",
   "source": "proxcskiing.com + wikipedia 2026-27 Biathlon World Cup"
@@ -2442,7 +2612,7 @@
   "pays": "Suède",
   "genre": "H+F",
   "epreuve": "10 km libre (finales)",
-  "diffuseur_fr": "Eurosport/Max",
+  "diffuseur_fr": "Eurosport",
   "acces": "payant",
   "fiabilite_diffuseur": "probable",
   "source": "wikipedia 2026-27 FIS Cross-Country World Cup + fis-ski.com"
@@ -2459,7 +2629,7 @@
   "pays": "Norvège",
   "genre": "H",
   "epreuve": "Poursuite 12,5 km",
-  "diffuseur_fr": "L'Équipe (clair) + Eurosport/Max",
+  "diffuseur_fr": "L'Équipe (clair) + Eurosport",
   "acces": "gratuit",
   "fiabilite_diffuseur": "probable (droits L'Équipe jusqu'en 2030)",
   "source": "proxcskiing.com + wikipedia 2026-27 Biathlon World Cup"
@@ -2476,7 +2646,7 @@
   "pays": "Norvège",
   "genre": "F",
   "epreuve": "Poursuite 10 km",
-  "diffuseur_fr": "L'Équipe (clair) + Eurosport/Max",
+  "diffuseur_fr": "L'Équipe (clair) + Eurosport",
   "acces": "gratuit",
   "fiabilite_diffuseur": "probable (droits L'Équipe jusqu'en 2030)",
   "source": "proxcskiing.com + wikipedia 2026-27 Biathlon World Cup"
@@ -2493,7 +2663,7 @@
   "pays": "Italie",
   "genre": "H",
   "epreuve": "Milan–San Remo (monument)",
-  "diffuseur_fr": "Eurosport/Max",
+  "diffuseur_fr": "Eurosport",
   "acces": "payant",
   "fiabilite_diffuseur": "probable",
   "source": "wikipedia 2027 UCI World Tour"
@@ -2510,7 +2680,7 @@
   "pays": "Italie",
   "genre": "F",
   "epreuve": "Milan-San Remo Women (classique)",
-  "diffuseur_fr": "Eurosport/Max",
+  "diffuseur_fr": "Eurosport",
   "acces": "payant",
   "fiabilite_diffuseur": "probable",
   "source": "cyclingnews.com 06/06/2026"
@@ -2527,7 +2697,7 @@
   "pays": "Suède",
   "genre": "H+F",
   "epreuve": "Sprint libre (finales)",
-  "diffuseur_fr": "Eurosport/Max",
+  "diffuseur_fr": "Eurosport",
   "acces": "payant",
   "fiabilite_diffuseur": "probable",
   "source": "wikipedia 2026-27 FIS Cross-Country World Cup + fis-ski.com"
@@ -2544,7 +2714,7 @@
   "pays": "Norvège",
   "genre": "H",
   "epreuve": "Mass start 15 km",
-  "diffuseur_fr": "L'Équipe (clair) + Eurosport/Max",
+  "diffuseur_fr": "L'Équipe (clair) + Eurosport",
   "acces": "gratuit",
   "fiabilite_diffuseur": "probable (droits L'Équipe jusqu'en 2030)",
   "source": "proxcskiing.com + wikipedia 2026-27 Biathlon World Cup"
@@ -2561,7 +2731,7 @@
   "pays": "Norvège",
   "genre": "F",
   "epreuve": "Mass start 12,5 km",
-  "diffuseur_fr": "L'Équipe (clair) + Eurosport/Max",
+  "diffuseur_fr": "L'Équipe (clair) + Eurosport",
   "acces": "gratuit",
   "fiabilite_diffuseur": "probable (droits L'Équipe jusqu'en 2030)",
   "source": "proxcskiing.com + wikipedia 2026-27 Biathlon World Cup"
@@ -2578,7 +2748,7 @@
   "pays": "Suède",
   "genre": "H+F",
   "epreuve": "20 km classique mass start (finales)",
-  "diffuseur_fr": "Eurosport/Max",
+  "diffuseur_fr": "Eurosport",
   "acces": "payant",
   "fiabilite_diffuseur": "probable",
   "source": "wikipedia 2026-27 FIS Cross-Country World Cup + fis-ski.com"
@@ -2595,7 +2765,7 @@
   "pays": "Espagne",
   "genre": "H",
   "epreuve": "Tour de Catalogne (course par étapes)",
-  "diffuseur_fr": "Eurosport/Max",
+  "diffuseur_fr": "Eurosport",
   "acces": "payant",
   "fiabilite_diffuseur": "probable",
   "source": "wikipedia 2027 UCI World Tour"
@@ -2612,7 +2782,7 @@
   "pays": "Belgique",
   "genre": "H",
   "epreuve": "Classic Brugge–De Panne (classique)",
-  "diffuseur_fr": "Eurosport/Max",
+  "diffuseur_fr": "Eurosport",
   "acces": "payant",
   "fiabilite_diffuseur": "probable",
   "source": "wikipedia 2027 UCI World Tour"
@@ -2629,7 +2799,7 @@
   "pays": "Belgique",
   "genre": "F",
   "epreuve": "Ronde van Brugge (F) (classique)",
-  "diffuseur_fr": "Eurosport/Max",
+  "diffuseur_fr": "Eurosport",
   "acces": "payant",
   "fiabilite_diffuseur": "probable",
   "source": "cyclingnews.com 06/06/2026"
@@ -2646,7 +2816,7 @@
   "pays": "Belgique",
   "genre": "H",
   "epreuve": "E3 Saxo Classic (classique)",
-  "diffuseur_fr": "Eurosport/Max",
+  "diffuseur_fr": "Eurosport",
   "acces": "payant",
   "fiabilite_diffuseur": "probable",
   "source": "wikipedia 2027 UCI World Tour"
@@ -2663,7 +2833,7 @@
   "pays": "Belgique",
   "genre": "H",
   "epreuve": "Gand–Wevelgem (classique)",
-  "diffuseur_fr": "Eurosport/Max",
+  "diffuseur_fr": "Eurosport",
   "acces": "payant",
   "fiabilite_diffuseur": "probable",
   "source": "wikipedia 2027 UCI World Tour"
@@ -2680,7 +2850,7 @@
   "pays": "Belgique",
   "genre": "F",
   "epreuve": "Gand-Wevelgem (F) (classique)",
-  "diffuseur_fr": "Eurosport/Max",
+  "diffuseur_fr": "Eurosport",
   "acces": "payant",
   "fiabilite_diffuseur": "probable",
   "source": "cyclingnews.com 06/06/2026"
@@ -2697,7 +2867,7 @@
   "pays": "Belgique",
   "genre": "H",
   "epreuve": "À travers la Flandre (classique)",
-  "diffuseur_fr": "Eurosport/Max",
+  "diffuseur_fr": "Eurosport",
   "acces": "payant",
   "fiabilite_diffuseur": "probable",
   "source": "wikipedia 2027 UCI World Tour"
@@ -2714,7 +2884,7 @@
   "pays": "Belgique",
   "genre": "F",
   "epreuve": "À travers la Flandre (F) (classique)",
-  "diffuseur_fr": "Eurosport/Max",
+  "diffuseur_fr": "Eurosport",
   "acces": "payant",
   "fiabilite_diffuseur": "probable",
   "source": "cyclingnews.com 06/06/2026"
@@ -2748,7 +2918,7 @@
   "pays": "Belgique",
   "genre": "H",
   "epreuve": "Tour des Flandres (monument)",
-  "diffuseur_fr": "Eurosport/Max",
+  "diffuseur_fr": "Eurosport",
   "acces": "payant",
   "fiabilite_diffuseur": "probable",
   "source": "wikipedia 2027 UCI World Tour"
@@ -2765,7 +2935,7 @@
   "pays": "Belgique",
   "genre": "F",
   "epreuve": "Tour des Flandres (F) (classique)",
-  "diffuseur_fr": "Eurosport/Max",
+  "diffuseur_fr": "Eurosport",
   "acces": "payant",
   "fiabilite_diffuseur": "probable",
   "source": "cyclingnews.com 06/06/2026"
@@ -2782,7 +2952,7 @@
   "pays": "Espagne",
   "genre": "H",
   "epreuve": "Tour du Pays basque (course par étapes)",
-  "diffuseur_fr": "Eurosport/Max",
+  "diffuseur_fr": "Eurosport",
   "acces": "payant",
   "fiabilite_diffuseur": "probable",
   "source": "wikipedia 2027 UCI World Tour"
@@ -2799,7 +2969,7 @@
   "pays": "France",
   "genre": "H",
   "epreuve": "Paris–Roubaix (monument)",
-  "diffuseur_fr": "France TV + Eurosport/Max",
+  "diffuseur_fr": "France TV + Eurosport",
   "acces": "gratuit",
   "fiabilite_diffuseur": "probable (accord France TV–ASO 2026-2030)",
   "source": "wikipedia 2027 UCI World Tour"
@@ -2816,7 +2986,7 @@
   "pays": "France",
   "genre": "F",
   "epreuve": "Paris-Roubaix Femmes (classique)",
-  "diffuseur_fr": "France TV + Eurosport/Max",
+  "diffuseur_fr": "France TV + Eurosport",
   "acces": "gratuit",
   "fiabilite_diffuseur": "probable",
   "source": "cyclingnews.com 06/06/2026"
@@ -2833,7 +3003,7 @@
   "pays": "Pays-Bas",
   "genre": "H",
   "epreuve": "Amstel Gold Race (classique)",
-  "diffuseur_fr": "Eurosport/Max",
+  "diffuseur_fr": "Eurosport",
   "acces": "payant",
   "fiabilite_diffuseur": "probable",
   "source": "wikipedia 2027 UCI World Tour"
@@ -2850,7 +3020,7 @@
   "pays": "Pays-Bas",
   "genre": "F",
   "epreuve": "Amstel Gold Race (F) (classique)",
-  "diffuseur_fr": "Eurosport/Max",
+  "diffuseur_fr": "Eurosport",
   "acces": "payant",
   "fiabilite_diffuseur": "probable",
   "source": "cyclingnews.com 06/06/2026"
@@ -2867,7 +3037,7 @@
   "pays": "Belgique",
   "genre": "H",
   "epreuve": "La Flèche Wallonne (classique)",
-  "diffuseur_fr": "France TV + Eurosport/Max",
+  "diffuseur_fr": "France TV + Eurosport",
   "acces": "gratuit",
   "fiabilite_diffuseur": "probable (accord France TV–ASO 2026-2030)",
   "source": "wikipedia 2027 UCI World Tour"
@@ -2884,7 +3054,7 @@
   "pays": "Belgique",
   "genre": "F",
   "epreuve": "Flèche Wallonne Femmes (classique)",
-  "diffuseur_fr": "France TV + Eurosport/Max",
+  "diffuseur_fr": "France TV + Eurosport",
   "acces": "gratuit",
   "fiabilite_diffuseur": "probable",
   "source": "cyclingnews.com 06/06/2026"
@@ -2935,7 +3105,7 @@
   "pays": "Belgique",
   "genre": "H",
   "epreuve": "Liège–Bastogne–Liège (monument)",
-  "diffuseur_fr": "France TV + Eurosport/Max",
+  "diffuseur_fr": "France TV + Eurosport",
   "acces": "gratuit",
   "fiabilite_diffuseur": "probable (accord France TV–ASO 2026-2030)",
   "source": "wikipedia 2027 UCI World Tour"
@@ -2952,7 +3122,7 @@
   "pays": "Belgique",
   "genre": "F",
   "epreuve": "Liège-Bastogne-Liège Femmes (classique)",
-  "diffuseur_fr": "France TV + Eurosport/Max",
+  "diffuseur_fr": "France TV + Eurosport",
   "acces": "gratuit",
   "fiabilite_diffuseur": "probable",
   "source": "cyclingnews.com 06/06/2026"
@@ -2969,7 +3139,7 @@
   "pays": "Suisse",
   "genre": "H",
   "epreuve": "Tour de Romandie (course par étapes)",
-  "diffuseur_fr": "Eurosport/Max",
+  "diffuseur_fr": "Eurosport",
   "acces": "payant",
   "fiabilite_diffuseur": "probable",
   "source": "wikipedia 2027 UCI World Tour"
@@ -2986,7 +3156,7 @@
   "pays": "Allemagne",
   "genre": "H",
   "epreuve": "Eschborn–Francfort (classique)",
-  "diffuseur_fr": "Eurosport/Max",
+  "diffuseur_fr": "Eurosport",
   "acces": "payant",
   "fiabilite_diffuseur": "probable",
   "source": "wikipedia 2027 UCI World Tour"
@@ -3020,7 +3190,7 @@
   "pays": "Italie",
   "genre": "H",
   "epreuve": "Giro d'Italia (grand tour)",
-  "diffuseur_fr": "Eurosport/Max",
+  "diffuseur_fr": "Eurosport",
   "acces": "payant",
   "fiabilite_diffuseur": "probable",
   "source": "wikipedia 2027 UCI World Tour"
@@ -3054,7 +3224,7 @@
   "pays": "Espagne",
   "genre": "F",
   "epreuve": "Itzulia Women (course par étapes)",
-  "diffuseur_fr": "Eurosport/Max",
+  "diffuseur_fr": "Eurosport",
   "acces": "payant",
   "fiabilite_diffuseur": "probable",
   "source": "cyclingnews.com 06/06/2026"
@@ -3088,7 +3258,7 @@
   "pays": "Espagne",
   "genre": "F",
   "epreuve": "Vuelta a Burgos Féminas (course par étapes)",
-  "diffuseur_fr": "Eurosport/Max",
+  "diffuseur_fr": "Eurosport",
   "acces": "payant",
   "fiabilite_diffuseur": "probable",
   "source": "cyclingnews.com 06/06/2026"
@@ -3105,7 +3275,7 @@
   "pays": "Tchéquie",
   "genre": "H+F",
   "epreuve": "Coupe du monde XC",
-  "diffuseur_fr": "Max/Eurosport (juniors DH sur YouTube)",
+  "diffuseur_fr": "Eurosport (juniors DH sur YouTube)",
   "acces": "payant",
   "fiabilite_diffuseur": "probable",
   "source": "ucimtbworldseries.com calendrier 2027"
@@ -3156,7 +3326,7 @@
   "pays": "Italie",
   "genre": "F",
   "epreuve": "Giro d'Italia Women (grand tour)",
-  "diffuseur_fr": "Eurosport/Max",
+  "diffuseur_fr": "Eurosport",
   "acces": "payant",
   "fiabilite_diffuseur": "probable",
   "source": "cyclingnews.com 06/06/2026"
@@ -3173,7 +3343,7 @@
   "pays": "France",
   "genre": "H+F",
   "epreuve": "Coupe du monde DH",
-  "diffuseur_fr": "Max/Eurosport (juniors DH sur YouTube)",
+  "diffuseur_fr": "Eurosport (juniors DH sur YouTube)",
   "acces": "payant",
   "fiabilite_diffuseur": "probable",
   "source": "ucimtbworldseries.com calendrier 2027"
@@ -3241,7 +3411,7 @@
   "pays": "France",
   "genre": "H",
   "epreuve": "Tour Auvergne-Rhône-Alpes (course par étapes)",
-  "diffuseur_fr": "France TV + Eurosport/Max",
+  "diffuseur_fr": "France TV + Eurosport",
   "acces": "gratuit",
   "fiabilite_diffuseur": "probable (accord France TV–ASO 2026-2030)",
   "source": "wikipedia 2027 UCI World Tour"
@@ -3258,7 +3428,7 @@
   "pays": "Autriche",
   "genre": "H+F",
   "epreuve": "Coupe du monde XC + DH",
-  "diffuseur_fr": "Max/Eurosport (juniors DH sur YouTube)",
+  "diffuseur_fr": "Eurosport (juniors DH sur YouTube)",
   "acces": "payant",
   "fiabilite_diffuseur": "probable",
   "source": "ucimtbworldseries.com calendrier 2027"
@@ -3275,7 +3445,7 @@
   "pays": "Danemark",
   "genre": "F",
   "epreuve": "Copenhagen Sprint (F) (classique)",
-  "diffuseur_fr": "Eurosport/Max",
+  "diffuseur_fr": "Eurosport",
   "acces": "payant",
   "fiabilite_diffuseur": "probable",
   "source": "cyclingnews.com 06/06/2026"
@@ -3292,7 +3462,7 @@
   "pays": "Danemark",
   "genre": "H",
   "epreuve": "Copenhagen Sprint (classique)",
-  "diffuseur_fr": "Eurosport/Max",
+  "diffuseur_fr": "Eurosport",
   "acces": "payant",
   "fiabilite_diffuseur": "probable",
   "source": "wikipedia 2027 UCI World Tour"
@@ -3309,7 +3479,7 @@
   "pays": "Suisse",
   "genre": "H",
   "epreuve": "Tour de Suisse (course par étapes)",
-  "diffuseur_fr": "Eurosport/Max",
+  "diffuseur_fr": "Eurosport",
   "acces": "payant",
   "fiabilite_diffuseur": "probable",
   "source": "wikipedia 2027 UCI World Tour"
@@ -3326,7 +3496,7 @@
   "pays": "Suisse",
   "genre": "F",
   "epreuve": "Tour de Suisse Women (course par étapes)",
-  "diffuseur_fr": "Eurosport/Max",
+  "diffuseur_fr": "Eurosport",
   "acces": "payant",
   "fiabilite_diffuseur": "probable",
   "source": "cyclingnews.com 06/06/2026"
@@ -3343,7 +3513,7 @@
   "pays": "France",
   "genre": "H+F",
   "epreuve": "Coupe du monde XC + DH",
-  "diffuseur_fr": "Max/Eurosport (juniors DH sur YouTube)",
+  "diffuseur_fr": "Eurosport (juniors DH sur YouTube)",
   "acces": "payant",
   "fiabilite_diffuseur": "probable",
   "source": "ucimtbworldseries.com calendrier 2027"
@@ -3411,7 +3581,7 @@
   "pays": "France",
   "genre": "H",
   "epreuve": "Tour de France (grand tour)",
-  "diffuseur_fr": "France TV + Eurosport/Max",
+  "diffuseur_fr": "France TV + Eurosport",
   "acces": "gratuit",
   "fiabilite_diffuseur": "probable (accord France TV–ASO 2026-2030)",
   "source": "wikipedia 2027 UCI World Tour"
@@ -3428,7 +3598,7 @@
   "pays": "Italie",
   "genre": "H+F",
   "epreuve": "Coupe du monde XC + DH",
-  "diffuseur_fr": "Max/Eurosport (juniors DH sur YouTube)",
+  "diffuseur_fr": "Eurosport (juniors DH sur YouTube)",
   "acces": "payant",
   "fiabilite_diffuseur": "probable",
   "source": "ucimtbworldseries.com calendrier 2027"
@@ -3496,7 +3666,7 @@
   "pays": "Andorre",
   "genre": "H+F",
   "epreuve": "Coupe du monde XC + DH",
-  "diffuseur_fr": "Max/Eurosport (juniors DH sur YouTube)",
+  "diffuseur_fr": "Eurosport (juniors DH sur YouTube)",
   "acces": "payant",
   "fiabilite_diffuseur": "probable",
   "source": "ucimtbworldseries.com calendrier 2027"
@@ -3581,7 +3751,7 @@
   "pays": "France",
   "genre": "F",
   "epreuve": "Tour de France Femmes (grand tour)",
-  "diffuseur_fr": "France TV + Eurosport/Max",
+  "diffuseur_fr": "France TV + Eurosport",
   "acces": "gratuit",
   "fiabilite_diffuseur": "probable",
   "source": "cyclingnews.com 06/06/2026"
@@ -3598,7 +3768,7 @@
   "pays": "Espagne",
   "genre": "H",
   "epreuve": "Clásica San Sebastián (classique)",
-  "diffuseur_fr": "Eurosport/Max",
+  "diffuseur_fr": "Eurosport",
   "acces": "payant",
   "fiabilite_diffuseur": "probable",
   "source": "wikipedia 2027 UCI World Tour"
@@ -3615,7 +3785,7 @@
   "pays": "Pologne",
   "genre": "H",
   "epreuve": "Tour de Pologne (course par étapes)",
-  "diffuseur_fr": "Eurosport/Max",
+  "diffuseur_fr": "Eurosport",
   "acces": "payant",
   "fiabilite_diffuseur": "probable",
   "source": "wikipedia 2027 UCI World Tour"
@@ -3632,7 +3802,7 @@
   "pays": "Royaume-Uni",
   "genre": "F",
   "epreuve": "Tour of Britain Women (course par étapes)",
-  "diffuseur_fr": "Eurosport/Max",
+  "diffuseur_fr": "Eurosport",
   "acces": "payant",
   "fiabilite_diffuseur": "probable",
   "source": "cyclingnews.com 06/06/2026"
@@ -3666,7 +3836,7 @@
   "pays": "Allemagne",
   "genre": "H",
   "epreuve": "Hamburg Cyclassics (classique)",
-  "diffuseur_fr": "Eurosport/Max",
+  "diffuseur_fr": "Eurosport",
   "acces": "payant",
   "fiabilite_diffuseur": "probable",
   "source": "wikipedia 2027 UCI World Tour"
@@ -3683,7 +3853,7 @@
   "pays": "Belgique/Pays-Bas",
   "genre": "H",
   "epreuve": "Renewi Tour (course par étapes)",
-  "diffuseur_fr": "Eurosport/Max",
+  "diffuseur_fr": "Eurosport",
   "acces": "payant",
   "fiabilite_diffuseur": "probable",
   "source": "wikipedia 2027 UCI World Tour"
@@ -3717,7 +3887,7 @@
   "pays": "Suisse",
   "genre": "H+F",
   "epreuve": "Coupe du monde XC + DH",
-  "diffuseur_fr": "Max/Eurosport (juniors DH sur YouTube)",
+  "diffuseur_fr": "Eurosport (juniors DH sur YouTube)",
   "acces": "payant",
   "fiabilite_diffuseur": "probable",
   "source": "ucimtbworldseries.com calendrier 2027"
@@ -3734,7 +3904,7 @@
   "pays": "France",
   "genre": "F",
   "epreuve": "Classic Lorient Agglomération (classique)",
-  "diffuseur_fr": "Eurosport/Max",
+  "diffuseur_fr": "Eurosport",
   "acces": "payant",
   "fiabilite_diffuseur": "probable",
   "source": "cyclingnews.com 06/06/2026"
@@ -3751,7 +3921,7 @@
   "pays": "France",
   "genre": "H",
   "epreuve": "Bretagne Classic (classique)",
-  "diffuseur_fr": "Eurosport/Max",
+  "diffuseur_fr": "Eurosport",
   "acces": "payant",
   "fiabilite_diffuseur": "probable",
   "source": "wikipedia 2027 UCI World Tour"
@@ -3887,7 +4057,7 @@
   "pays": "Espagne",
   "genre": "H",
   "epreuve": "Vuelta a España (grand tour)",
-  "diffuseur_fr": "Eurosport/Max",
+  "diffuseur_fr": "Eurosport",
   "acces": "payant",
   "fiabilite_diffuseur": "probable",
   "source": "wikipedia 2027 UCI World Tour"
@@ -3938,7 +4108,7 @@
   "pays": "Chine",
   "genre": "H+F",
   "epreuve": "Championnats du monde d'athlétisme",
-  "diffuseur_fr": "France TV + Eurosport/Max",
+  "diffuseur_fr": "France TV + Eurosport",
   "acces": "gratuit",
   "fiabilite_diffuseur": "probable",
   "source": "wikipedia 2027 World Athletics Championships"
@@ -3955,7 +4125,7 @@
   "pays": "Canada",
   "genre": "H",
   "epreuve": "GP de Québec (classique)",
-  "diffuseur_fr": "Eurosport/Max",
+  "diffuseur_fr": "Eurosport",
   "acces": "payant",
   "fiabilite_diffuseur": "probable",
   "source": "wikipedia 2027 UCI World Tour"
@@ -3972,7 +4142,7 @@
   "pays": "Suisse",
   "genre": "F",
   "epreuve": "Tour de Romandie Féminin (course par étapes)",
-  "diffuseur_fr": "Eurosport/Max",
+  "diffuseur_fr": "Eurosport",
   "acces": "payant",
   "fiabilite_diffuseur": "probable",
   "source": "cyclingnews.com 06/06/2026"
@@ -3989,7 +4159,7 @@
   "pays": "Italie",
   "genre": "H+F",
   "epreuve": "Coupe du monde XC + DH",
-  "diffuseur_fr": "Max/Eurosport (juniors DH sur YouTube)",
+  "diffuseur_fr": "Eurosport (juniors DH sur YouTube)",
   "acces": "payant",
   "fiabilite_diffuseur": "probable",
   "source": "ucimtbworldseries.com calendrier 2027"
@@ -4006,7 +4176,7 @@
   "pays": "Canada",
   "genre": "H",
   "epreuve": "GP de Montréal (classique)",
-  "diffuseur_fr": "Eurosport/Max",
+  "diffuseur_fr": "Eurosport",
   "acces": "payant",
   "fiabilite_diffuseur": "probable",
   "source": "wikipedia 2027 UCI World Tour"
@@ -4023,7 +4193,7 @@
   "pays": "États-Unis",
   "genre": "H+F",
   "epreuve": "Coupe du monde XC",
-  "diffuseur_fr": "Max/Eurosport (juniors DH sur YouTube)",
+  "diffuseur_fr": "Eurosport (juniors DH sur YouTube)",
   "acces": "payant",
   "fiabilite_diffuseur": "probable",
   "source": "ucimtbworldseries.com calendrier 2027"
@@ -4040,7 +4210,7 @@
   "pays": "Canada",
   "genre": "H+F",
   "epreuve": "Coupe du monde DH",
-  "diffuseur_fr": "Max/Eurosport (juniors DH sur YouTube)",
+  "diffuseur_fr": "Eurosport (juniors DH sur YouTube)",
   "acces": "payant",
   "fiabilite_diffuseur": "probable",
   "source": "ucimtbworldseries.com calendrier 2027"
@@ -4091,7 +4261,7 @@
   "pays": "Italie",
   "genre": "H",
   "epreuve": "Il Lombardia (monument)",
-  "diffuseur_fr": "Eurosport/Max",
+  "diffuseur_fr": "Eurosport",
   "acces": "payant",
   "fiabilite_diffuseur": "probable",
   "source": "wikipedia 2027 UCI World Tour"
@@ -4108,7 +4278,7 @@
   "pays": "Chine",
   "genre": "H",
   "epreuve": "Tour du Guangxi (course par étapes)",
-  "diffuseur_fr": "Eurosport/Max",
+  "diffuseur_fr": "Eurosport",
   "acces": "payant",
   "fiabilite_diffuseur": "probable",
   "source": "wikipedia 2027 UCI World Tour"
@@ -4125,7 +4295,7 @@
   "pays": "Chine",
   "genre": "F",
   "epreuve": "Tour of Chongming Island (course par étapes)",
-  "diffuseur_fr": "Eurosport/Max",
+  "diffuseur_fr": "Eurosport",
   "acces": "payant",
   "fiabilite_diffuseur": "probable",
   "source": "cyclingnews.com 06/06/2026"

@@ -30,7 +30,6 @@ LINKS = [
     ("Golden Trail", "https://www.youtube.com/@goldentrailseries"),
     ("Eurovision", "https://eurovisionsport.com/"),
     ("Eurosport", "https://www.eurosport.fr/"),
-    ("Max", "https://www.hbomax.com/fr/fr"),
     ("Sporza", "https://sporza.be/nl/categorie/wielrennen/veldrijden/"),
 ]
 

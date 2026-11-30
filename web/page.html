@@ -62,7 +62,7 @@ main { padding-block: 0 56px; }
 .tv a:hover { background: var(--soft); }
 .logos { display: inline-flex; flex-wrap: wrap; gap: 6px 10px; align-items: center; justify-content: flex-end; vertical-align: middle; }
 .logo { display: block; height: 14px; width: auto; max-width: 96px; }
-.l-eurosport { height: 11px; } .l-max { height: 20px; } .l-lequipe { height: 13px; } .l-youtube { height: 20px; } .l-utmb { height: 22px; } .l-sporza { height: 16px; }
+.l-eurosport { height: 11px; } .l-lequipe { height: 13px; } .l-youtube { height: 20px; } .l-utmb { height: 22px; } .l-sporza { height: 16px; }
 .logos .txt { font-size: 13px; font-weight: 600; }
 .favs .ch .logos { justify-content: flex-end; } .favs .ch .logo { transform: scale(.85); transform-origin: right center; }
 .tv { display: flex; justify-content: flex-end; align-items: center; gap: 0 8px; flex-wrap: nowrap; }
@@ -130,7 +130,7 @@ const flags = pays => pays.split("/").map(p => PAYS[p.trim()]).filter(Boolean)
   .map(c => `<img class="flag" src="https://cdn.jsdelivr.net/npm/flag-icons@7.2.3/flags/4x3/${c}.svg" alt="" loading="lazy">`).join("");
 const JOURS = ["Dimanche", "Lundi", "Mardi", "Mercredi", "Jeudi", "Vendredi", "Samedi"];
 const MOIS = ["janvier","février","mars","avril","mai","juin","juillet","août","septembre","octobre","novembre","décembre"];
-const LINKS = [["France TV","https://www.france.tv/sport/"],["L'Équipe","https://www.lequipe.fr/tv/"],["UTMB","https://live.utmb.world"],["WSER","https://www.wser.org/webcast/"],["Grand Raid","https://www.grandraid-reunion.com/"],["Eurovision","https://eurovisionsport.com/"],["Eurosport","https://www.eurosport.fr/"],["Max","https://www.hbomax.com/fr/fr"],["Sporza","https://sporza.be/"]];
+const LINKS = [["France TV","https://www.france.tv/sport/"],["L'Équipe","https://www.lequipe.fr/tv/"],["UTMB","https://live.utmb.world"],["WSER","https://www.wser.org/webcast/"],["Grand Raid","https://www.grandraid-reunion.com/"],["Eurovision","https://eurovisionsport.com/"],["Eurosport","https://www.eurosport.fr/"],["Sporza","https://sporza.be/"]];
 
 const store = {
   get(k, d) { try { const v = localStorage.getItem(k); return v ? JSON.parse(v) : d; } catch { return d; } },
@@ -155,7 +155,7 @@ function title(e) {
 // Logos des diffuseurs (docs/logos/, sources Wikimedia Commons et Simple Icons), dans l'ordre où ils sont cités.
 const LOGOS = [
   ["L'Équipe", "lequipe", "L'Équipe"], ["France TV", "francetv", "France TV"], ["Eurosport", "eurosport", "Eurosport"],
-  ["Max", "max", "Max"], ["YouTube", "youtube", "YouTube"], ["UTMB", "utmb", "UTMB Live"], ["Sporza", "sporza", "Sporza"],
+  ["YouTube", "youtube", "YouTube"], ["UTMB", "utmb", "UTMB Live"], ["Sporza", "sporza", "Sporza"],
 ];
 // Diffuseurs sans logo : un libellé court.
 const TEXTES = [["Eurovision", "Eurovision Sport"], ["WSER", "Webcast WSER"], ["LiveTrail", "LiveTrail"], ["hardrock", "Suivi live"], ["Vélo+TV", "Vélo+TV ?"]];
