@@ -21,7 +21,7 @@ Tout tourne gratuitement sur GitHub Actions ; ton ordinateur n'a pas besoin d'ê
 | `scripts/notify.py` | Envoie les alertes Telegram. Sans jeton, affiche les messages (mode test). |
 | `state/sent.json` | Mémoire des alertes déjà envoyées (mis à jour automatiquement). |
 | `web/page.html` | Source de la page web. |
-| `.github/workflows/` | `alertes.yml` toutes les 10 min, `calendrier.yml` à chaque modification des données et chaque nuit. |
+| `.github/workflows/` | `alertes.yml` tourne en continu (boucle de 5 h 30 qui vérifie toutes les 2 min et se relance seule), `calendrier.yml` à chaque modification des données et chaque nuit. |
 
 ## Mise en route (une seule fois, ~15 min)
 
