@@ -105,12 +105,12 @@ def calendar(events, cal_name):
 def main():
     events = load_events()
     DOCS.mkdir(exist_ok=True)
-    (DOCS / "calendar.ics").write_text(calendar(events, "Sport à la TV"), encoding="utf-8", newline="")
+    (DOCS / "calendar.ics").write_text(calendar(events, "Fond d'Écran"), encoding="utf-8", newline="")
     feeds = {"calendar.ics": len(events)}
     for sport in sorted({e["sport"] for e in events}):
         sub = [e for e in events if e["sport"] == sport]
         fn = f"calendar-{slug(sport)}.ics"
-        (DOCS / fn).write_text(calendar(sub, f"Sport à la TV · {sport}"), encoding="utf-8", newline="")
+        (DOCS / fn).write_text(calendar(sub, f"Fond d'Écran · {sport}"), encoding="utf-8", newline="")
         feeds[fn] = len(sub)
     shutil.copyfile(DATA, DOCS / "events.json")
     page = (ROOT / "web" / "page.html").read_text(encoding="utf-8")

@@ -1,4 +1,4 @@
-# Grille Endurance — contexte pour Claude
+# Fond d'Écran (ex-Grille Endurance) — contexte pour Claude
 
 Calendrier des épreuves d'endurance diffusées en France + alertes Telegram. Répondre en français.
 

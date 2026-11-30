@@ -1,4 +1,6 @@
-# Grille Endurance
+# Fond d'Écran
+
+*Le programme télé des sports d'endurance : le « fond » du ski de fond et des courses de fond, sur ton écran.*
 
 Calendrier des épreuves de biathlon, ski de fond, cyclisme (route, cyclo-cross, VTT), trail et athlétisme,
 avec le diffuseur en France, et des alertes Telegram sur téléphone, Mac et PC.
@@ -32,7 +34,7 @@ Tout tourne gratuitement sur GitHub Actions ; ton ordinateur n'a pas besoin d'ê
 1. Crée un dépôt **public** nommé `sport-alertes` (public = GitHub Pages gratuit ; le dépôt ne contient rien de personnel).
 2. Envoie ce dossier dedans :
    ```bash
-   git init && git add . && git commit -m "Grille Endurance" && git branch -M main
+   git init && git add . && git commit -m "Fond d'Écran" && git branch -M main
    git remote add origin https://github.com/driplo/sport-alertes.git && git push -u origin main
    ```
 3. **Settings → Secrets and variables → Actions → New repository secret** : ajoute `TELEGRAM_BOT_TOKEN` (le jeton) et `TELEGRAM_CHAT_ID` (le chat id). Le jeton ne va jamais dans le code.
