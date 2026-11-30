@@ -3,7 +3,7 @@
 Calendrier des épreuves d'endurance diffusées en France + alertes Telegram. Répondre en français.
 
 ## Réglages voulus par l'utilisateur
-- Sports : biathlon, ski de fond, cyclisme (route, cyclo-cross **tous circuits** : Coupe du monde, Superprestige, X²O, HG Cross ex-Exact Cross, championnats, Coupe de France ; VTT), trail (grosses épreuves), athlétisme (Diamond League, championnats).
+- Sports : biathlon, ski de fond (+ courses mythiques : Marcialonga, König-Ludwig-Lauf, Transjurassienne, Jizerská 50, Vasaloppet, Engadin, Birkebeiner ; + événements show : Biathlon auf Schalke, Blink Festival, Martin Fourcade Nordic Festival s'il revient), cyclisme (route, cyclo-cross **tous circuits** : Coupe du monde, Superprestige, X²O, HG Cross ex-Exact Cross, championnats, Coupe de France ; VTT), trail (grosses épreuves), athlétisme (Diamond League, championnats).
 - Toutes les épreuves (gratuites et payantes), hommes et femmes.
 - Appareils : Android, MacBook Pro, PC Windows → vue dans Google Agenda (flux .ics), alertes via bot Telegram.
 - Alertes : récap à 7 h, rappels 30 min et 15 min avant.
@@ -20,7 +20,7 @@ Calendrier des épreuves d'endurance diffusées en France + alertes Telegram. R�
 - 246 épreuves de fin nov. 2026 à oct. 2027. 10 diffuseurs confirmés, ~210 probables (déduits des contrats : L'Équipe biathlon jusqu'en 2030, France TV–ASO 2026-2030, L'Équipe Diamond League jusqu'en 2028), 26 à confirmer (surtout cyclo-cross).
 - Heures connues pour le biathlon, le ski de fond de Trondheim au Tour de Ski (Trondheim confirmé FIS ; Davos et Tour de Ski d'après etusuora, à revérifier ; courses séparées F/H, sprints = heure des qualifs), les Mondiaux de Falun et les 10 manches de Coupe du monde de cyclo-cross de déc.–janv. (séparées en élite femmes 13:40 / élite hommes 15:10, relevées sur cyclocross24 le 30/11, à revérifier) → les autres épreuves n'ont que le récap du matin.
 - Diffuseurs : « Max » retiré partout à la demande de l'utilisateur (Max = Eurosport), on écrit seulement « Eurosport ».
-- Manquants (non publiés) : Golden Trail Series 2027, date Vuelta Femenina, finale Diamond League 2027, Mondiaux de cross 2027, enduro VTT 2027, dates de la Coupe de France de cyclo-cross (Issoire).
+- Manquants (non publiés) : Blink Festival 2027 (Sandnes, d'habitude début août), retour du Martin Fourcade Nordic Festival (visé 2027 ou 2028), Golden Trail Series 2027, date Vuelta Femenina, finale Diamond League 2027, Mondiaux de cross 2027, enduro VTT 2027, dates de la Coupe de France de cyclo-cross (Issoire).
 - Secrets Telegram : en cours d'ajout par l'utilisateur ; ensuite lancer `alertes.yml` à la main pour vérifier la réception.
 
 ## Pistes suivantes

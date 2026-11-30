@@ -799,6 +799,23 @@
   "source": "sporza.be calendrier 2026-27 + cyclo-cross.fr (TV France au 29/10/2026)"
  },
  {
+  "id": "evt-0248",
+  "sport": "Biathlon",
+  "discipline": "Biathlon",
+  "circuit": "Événement show",
+  "debut": "2026-12-30",
+  "fin": "2026-12-30",
+  "heure_fr": "",
+  "lieu": "Gelsenkirchen",
+  "pays": "Allemagne",
+  "genre": "H+F",
+  "epreuve": "Biathlon auf Schalke (World Team Challenge, mass start + poursuite en duos)",
+  "diffuseur_fr": "Non communiqué (ARD/ZDF en Allemagne)",
+  "acces": "à confirmer",
+  "fiabilite_diffuseur": "à confirmer (aucune diffusion France annoncée au 30/11/2026) ; horaire publié quelques semaines avant",
+  "source": "veltins-arena.de (relevé le 30/11/2026)"
+ },
+ {
   "id": "evt-0037",
   "sport": "Cyclisme",
   "discipline": "Cyclo-cross",
@@ -1819,6 +1836,23 @@
   "source": "wikipedia 2026-27 FIS Cross-Country World Cup + fis-ski.com"
  },
  {
+  "id": "evt-0249",
+  "sport": "Ski de fond",
+  "discipline": "Ski de fond",
+  "circuit": "Courses mythiques",
+  "debut": "2027-01-31",
+  "fin": "2027-01-31",
+  "heure_fr": "",
+  "lieu": "Val di Fiemme – Val di Fassa",
+  "pays": "Italie",
+  "genre": "H+F",
+  "epreuve": "Marcialonga 70 km classique (Ski Classics)",
+  "diffuseur_fr": "Non communiqué (stream Ski Classics ?)",
+  "acces": "à confirmer",
+  "fiabilite_diffuseur": "à confirmer (aucune diffusion France annoncée au 30/11/2026)",
+  "source": "skiclassics.com + worldloppet.com (relevé le 30/11/2026)"
+ },
+ {
   "id": "evt-0086",
   "sport": "Cyclisme",
   "discipline": "Cyclo-cross",
@@ -1851,6 +1885,23 @@
   "acces": "payant",
   "fiabilite_diffuseur": "probable",
   "source": "cyclingnews.com 06/06/2026"
+ },
+ {
+  "id": "evt-0250",
+  "sport": "Ski de fond",
+  "discipline": "Ski de fond",
+  "circuit": "Courses mythiques",
+  "debut": "2027-02-06",
+  "fin": "2027-02-07",
+  "heure_fr": "",
+  "lieu": "Oberammergau",
+  "pays": "Allemagne",
+  "genre": "H+F",
+  "epreuve": "König-Ludwig-Lauf 50 km (Ski Classics)",
+  "diffuseur_fr": "Non communiqué (stream Ski Classics ?)",
+  "acces": "à confirmer",
+  "fiabilite_diffuseur": "à confirmer (aucune diffusion France annoncée au 30/11/2026)",
+  "source": "ammergauer-alpen.de (relevé le 30/11/2026)"
  },
  {
   "id": "evt-0088",
@@ -1989,6 +2040,23 @@
   "source": "utmb.world, wser.org, hardrock100.com, grandraid-reunion.com, festivaldestempliers.com"
  },
  {
+  "id": "evt-0251",
+  "sport": "Ski de fond",
+  "discipline": "Ski de fond",
+  "circuit": "Courses mythiques",
+  "debut": "2027-02-13",
+  "fin": "2027-02-14",
+  "heure_fr": "",
+  "lieu": "Jura (Lamoura – Mouthe)",
+  "pays": "France",
+  "genre": "H+F",
+  "epreuve": "Transjurassienne",
+  "diffuseur_fr": "Non communiqué (France 3 régional ?)",
+  "acces": "à confirmer",
+  "fiabilite_diffuseur": "à confirmer (aucune diffusion France annoncée au 30/11/2026)",
+  "source": "suomenurheilu.fi + worldloppet.com (relevé le 30/11/2026)"
+ },
+ {
   "id": "evt-0096",
   "sport": "Biathlon",
   "discipline": "Biathlon",
@@ -2055,6 +2123,23 @@
   "acces": "payant",
   "fiabilite_diffuseur": "probable",
   "source": "wikipedia 2026-27 FIS Cross-Country World Cup + fis-ski.com"
+ },
+ {
+  "id": "evt-0252",
+  "sport": "Ski de fond",
+  "discipline": "Ski de fond",
+  "circuit": "Courses mythiques",
+  "debut": "2027-02-14",
+  "fin": "2027-02-14",
+  "heure_fr": "08:30",
+  "lieu": "Bedřichov",
+  "pays": "Tchéquie",
+  "genre": "H+F",
+  "epreuve": "Jizerská 50 – 50 km classique (Ski Classics)",
+  "diffuseur_fr": "Non communiqué (stream Ski Classics ?)",
+  "acces": "à confirmer",
+  "fiabilite_diffuseur": "à confirmer (aucune diffusion France annoncée au 30/11/2026)",
+  "source": "jiz50.cz + skiclassics.com (relevé le 30/11/2026)"
  },
  {
   "id": "evt-0100",
@@ -2567,6 +2652,23 @@
   "source": "wikipedia 2027 UCI World Tour"
  },
  {
+  "id": "evt-0253",
+  "sport": "Ski de fond",
+  "discipline": "Ski de fond",
+  "circuit": "Courses mythiques",
+  "debut": "2027-03-07",
+  "fin": "2027-03-07",
+  "heure_fr": "08:00",
+  "lieu": "Sälen → Mora",
+  "pays": "Suède",
+  "genre": "H+F",
+  "epreuve": "Vasaloppet 90 km classique (Ski Classics)",
+  "diffuseur_fr": "Non communiqué (stream Ski Classics ?)",
+  "acces": "à confirmer",
+  "fiabilite_diffuseur": "à confirmer (aucune diffusion France annoncée au 30/11/2026) ; en Suède : SVT",
+  "source": "vasaloppet.se (relevé le 30/11/2026)"
+ },
+ {
   "id": "evt-0130",
   "sport": "Cyclisme",
   "discipline": "Route",
@@ -2737,6 +2839,23 @@
   "source": "wikipedia 2026-27 FIS Cross-Country World Cup + fis-ski.com"
  },
  {
+  "id": "evt-0254",
+  "sport": "Ski de fond",
+  "discipline": "Ski de fond",
+  "circuit": "Courses mythiques",
+  "debut": "2027-03-14",
+  "fin": "2027-03-14",
+  "heure_fr": "08:25",
+  "lieu": "Maloja → S-chanf",
+  "pays": "Suisse",
+  "genre": "H+F",
+  "epreuve": "Engadin Skimarathon 42 km libre",
+  "diffuseur_fr": "Non communiqué (SRF en Suisse)",
+  "acces": "à confirmer",
+  "fiabilite_diffuseur": "à confirmer (aucune diffusion France annoncée au 30/11/2026)",
+  "source": "graubuenden.ch + myswitzerland.com (relevé le 30/11/2026)"
+ },
+ {
   "id": "evt-0140",
   "sport": "Ski de fond",
   "discipline": "Ski de fond",
@@ -2905,6 +3024,23 @@
   "acces": "payant",
   "fiabilite_diffuseur": "probable",
   "source": "wikipedia 2026-27 FIS Cross-Country World Cup + fis-ski.com"
+ },
+ {
+  "id": "evt-0255",
+  "sport": "Ski de fond",
+  "discipline": "Ski de fond",
+  "circuit": "Courses mythiques",
+  "debut": "2027-03-20",
+  "fin": "2027-03-20",
+  "heure_fr": "",
+  "lieu": "Rena → Lillehammer",
+  "pays": "Norvège",
+  "genre": "H+F",
+  "epreuve": "Birkebeinerrennet 54 km classique (Ski Classics)",
+  "diffuseur_fr": "Non communiqué (stream Ski Classics ?)",
+  "acces": "à confirmer",
+  "fiabilite_diffuseur": "à confirmer (aucune diffusion France annoncée au 30/11/2026) ; en Norvège : NRK",
+  "source": "skiclassics.com + nordicmag.info (relevé le 30/11/2026)"
  },
  {
   "id": "evt-0150",
