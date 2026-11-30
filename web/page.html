@@ -16,10 +16,6 @@ body { background: var(--bg); color: var(--ink); font: 400 15px/1.5 var(--f); -w
 button { font: inherit; color: inherit; background: none; border: 0; padding: 0; cursor: pointer; }
 button:focus-visible, a:focus-visible { outline: 2px solid var(--accent); outline-offset: 2px; border-radius: 3px; }
 
-header.top { padding-block: max(32px, env(safe-area-inset-top, 0px)) 20px; }
-h1 { font-size: 26px; font-weight: 700; letter-spacing: -.01em; margin: 0; }
-.lede { margin: 4px 0 0; color: var(--muted); }
-.stats { margin-top: 10px; color: var(--faint); font-size: 13px; font-variant-numeric: tabular-nums; }
 
 .bar { position: sticky; top: 0; z-index: 5; background: color-mix(in srgb, var(--bg) 92%, transparent); backdrop-filter: blur(8px); -webkit-backdrop-filter: blur(8px); border-bottom: 1px solid var(--line); padding-top: env(safe-area-inset-top, 0px); }
 .bar .wrap { padding-block: 10px; display: flex; flex-wrap: wrap; gap: 6px 16px; align-items: center; font-size: 14px; }
@@ -86,12 +82,6 @@ footer { padding-block: 0 40px; color: var(--faint); font-size: 13px; }
 }
 @media (prefers-reduced-motion: no-preference) { html { scroll-behavior: smooth; } }
 </style>
-
-<header class="wrap top">
-  <h1>Grille Endurance</h1>
-  <p class="lede">Biathlon, ski de fond, cyclisme, trail et athlétisme : quand ça se court, et sur quelle chaîne en France.</p>
-  <div class="stats" id="stats"></div>
-</header>
 
 <nav class="bar" aria-label="Filtres">
   <div class="wrap" id="filters"></div>
@@ -247,14 +237,6 @@ function renderList() {
   el.innerHTML = html;
 }
 
-function renderStats() {
-  const today = iso(new Date());
-  const up = EVENTS.filter(e => e.fin >= today);
-  const week = new Date(); week.setDate(week.getDate() + 7);
-  const thisWeek = up.filter(e => e.debut <= iso(week)).length;
-  document.getElementById("stats").textContent = `${up.length} épreuves à venir · ${thisWeek} dans les 7 jours`;
-}
-
 document.addEventListener("click", ev => {
   const b = ev.target.closest("button");
   if (!b) return;
@@ -287,7 +269,7 @@ document.addEventListener("click", ev => {
 });
 
 fetch("events.json").then(r => { if (!r.ok) throw new Error(r.status); return r.json(); }).then(data => {
-  EVENTS = data; renderStats(); renderFilters(); renderFavs(); renderList();
+  EVENTS = data; renderFilters(); renderFavs(); renderList();
 }).catch(() => {
   document.getElementById("list").innerHTML = '<p class="empty">Le programme n\'a pas pu être chargé : le fichier events.json est introuvable à côté de cette page.</p>';
 });
