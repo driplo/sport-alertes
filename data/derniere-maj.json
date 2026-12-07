@@ -1,28 +1,24 @@
 {
- "date": "2026-11-30",
+ "date": "2026-12-07",
  "modifications": [
-  "Diamond League Zurich (25-26/08/2027) : confirmé comme finale de la Diamond League (communiqué World Athletics du 13/10/2026 + Keystone-SDA).",
-  "Biathlon Hochfilzen (4-6/12) : L'Équipe (clair) + Eurosport confirmé (programme tvsports.fr) ; horaires confirmés par l'IBU.",
-  "Ski de fond Trondheim (4-6/12) : Eurosport confirmé (programme tvsports.fr) ; horaires confirmés par la FIS.",
-  "Ski de fond Davos (11/12) : team sprint hommes 16:30 → 16:00 (finale 18:30 → 18:00), même heure que les femmes (FIS).",
-  "Ski de fond Davos (12/12) : sprint hommes qualif 15:00 → 14:30, finales 17:30 → 17:00 (FIS).",
-  "Ski de fond Davos (13/12) : mass start 5 km inversés, hommes 14:00 → 11:00 et femmes 11:00 → 14:00 (FIS).",
-  "Cyclo-cross Ruddervoorde (6/12) : séparé en élite femmes 13:40 / élite hommes 15:10 (site Superprestige + Sporza), Eurosport 2 confirmé (tvsports.fr).",
-  "Euro de cross Belgrade (13/12) : séparé en élite femmes 12:36 / élite hommes 13:15 (horaire officiel European Athletics) ; lien vers le direct gratuit Eurovision Sport ajouté.",
-  "Coupe du monde de cyclo-cross Anvers (19/12) et Coxyde (20/12) : horaires 13:40 / 15:10 confirmés par le site officiel de la Coupe du monde.",
-  "Vuelta a España 2027 : arrivée le 26/09 au lieu du 24/09 (calendrier UCI 2027, cyclingnews)."
+  "Biathlon Le Grand-Bornand (10-13/12) : L'Équipe (clair) + Eurosport confirmé pour les 6 courses (programme tvsports.fr) ; horaires confirmés par l'IBU.",
+  "Ski de fond Davos (11-13/12) : Eurosport confirmé (programme tvsports.fr : finales sur Eurosport 1, mass start hommes sur Eurosport 2, le reste en streaming Eurosport) ; horaires revérifiés sur la FIS, finales du sprint à 17:00.",
+  "Cyclo-cross Saint-Prouant (12-13/12) : finales de la Coupe de France le dimanche 13/12, élite femmes 14:05 et élite hommes 15:25, en direct gratuit sur ICI Pays de la Loire et france.tv (communiqué France Télévisions) ; manche 5 du samedi gardée sans direct.",
+  "Coupe du monde de cyclo-cross Glasgow (13/12) : Eurosport confirmé (Eurosport 2 + streaming, programme tvsports.fr).",
+  "Cyclo-cross Mol (17/12) : cross en nocturne, élite femmes 17:00 et élite hommes 18:40 (site officiel HG Cross).",
+  "Cyclo-cross Hofstade (22/12) et Loenhout (23/12) : élite femmes 13:45, élite hommes 15:00 (sites des organisateurs + Sporza).",
+  "Cyclo-cross Heusden-Zolder (25/12) : élite femmes 13:40, élite hommes 15:10 (site Superprestige + Sporza).",
+  "Cyclo-cross Diegem (30/12) : élite femmes 18:30, élite hommes 20:00 (site Superprestige + Sporza).",
+  "Coupe du monde de cyclo-cross Gavere (26/12), Namur (27/12) et Besançon (29/12) : horaires 13:40 / 15:10 confirmés par une deuxième source (Sporza)."
  ],
- "ajouts": [
-  "La Vuelta Femenina du 3 au 10 octobre 2027 (8 étapes), dates approuvées par l'UCI (cyclingnews, Domestique, Brujula) ; diffuseur à confirmer."
- ],
+ "ajouts": [],
  "incertains": [
-  "Glasgow (13/12) : le site officiel donne 12:40 / 14:10 « heure locale » (13:40 / 15:10 à Paris, comme en base), mais Sporza et Velora donnent 13:00 / 14:30 heure de Paris ; laissé tel quel.",
-  "Davos (12/12) : finales du sprint à 17:00 sur la page FIS et chez l'organisateur, mais 17:15 dans le PDF FIS ; 17:00 conservé.",
-  "HG Cross Mol : date du 17/12 confirmée par 3 sources ; heures 13:45 / 15:00 données par Sporza seul, pas encore ajoutées ; diffuseur français inconnu.",
-  "Saint-Prouant (12-13/12) : ni horaires ni direct annoncés.",
-  "Euro de cross Belgrade : aucune chaîne française annoncée, seulement le stream gratuit Eurovision Sport.",
-  "Vuelta a Burgos Féminas 2027 : avancée au 6 mai selon cyclingnews et Domestique (fin le 9 ou le 10/05), pas encore d'officiel ; laissé au 20-23/05.",
-  "Le Grand-Bornand (10-13/12) : horaires confirmés par l'organisateur ; programme TV pas encore publié.",
-  "Manquants toujours non publiés : Blink Festival 2027, retour du Martin Fourcade Nordic Festival, Golden Trail Series 2027, Mondiaux de cross 2027 (aucune édition attribuée)."
+  "Glasgow (13/12) : horaires toujours contradictoires (site officiel 12:40 / 14:10 « heure locale », Sporza et Velora 13:00 / 14:30 heure de Paris ; la grille TV française colle plutôt à 13:40 / 15:10) ; laissé à 13:40 / 15:10.",
+  "Mol (17/12) : Sporza annonçait 13:45 / 15:00 en septembre, l'organisateur donne maintenant 17:00 / 18:40 ; horaires de l'organisateur retenus. Diffuseur français toujours à confirmer.",
+  "Hofstade, Loenhout (22-23/12) : diffuseur français pas encore publié (Eurosport à confirmer).",
+  "Euro de cross Belgrade (13/12) : toujours aucune chaîne française au programme, seulement le stream gratuit Eurovision Sport.",
+  "Coupe du monde Anvers (19/12) et Coxyde (20/12) : programme TV pas encore publié.",
+  "Vuelta a Burgos Féminas 2027 : tour-magazin.de (23/11) donne 6-10 mai, cyclingnews le 6 mai, FloBikes 21-24 mai ; rien d'officiel, laissé au 20-23/05.",
+  "Manquants toujours non publiés : Blink Festival 2027 (le site affiche encore 2026), retour du Martin Fourcade Nordic Festival, Golden Trail Series 2027, Mondiaux de cross 2027 (aucune édition attribuée)."
  ]
 }

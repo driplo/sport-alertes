@@ -26,7 +26,7 @@ END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
 UID:evt-0003@sport-alertes
-DTSTAMP:20261206T125507Z
+DTSTAMP:20261207T041505Z
 DTSTART;VALUE=DATE:20261129
 DTEND;VALUE=DATE:20261130
 TRANSP:TRANSPARENT
@@ -41,7 +41,7 @@ URL:https://www.eurosport.fr/
 END:VEVENT
 BEGIN:VEVENT
 UID:evt-0013@sport-alertes
-DTSTAMP:20261206T125507Z
+DTSTAMP:20261207T041505Z
 DTSTART;TZID=Europe/Paris:20261206T134000
 DTEND;TZID=Europe/Paris:20261206T154000
 SUMMARY:🚴 Élite femmes · Ruddervoorde (F) — Eurosport 2 💳
@@ -67,7 +67,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:evt-0013-h@sport-alertes
-DTSTAMP:20261206T125507Z
+DTSTAMP:20261207T041505Z
 DTSTART;TZID=Europe/Paris:20261206T151000
 DTEND;TZID=Europe/Paris:20261206T171000
 SUMMARY:🚴 Élite hommes · Ruddervoorde (H) — Eurosport 2 💳
@@ -92,34 +92,96 @@ TRIGGER:-PT15M
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
-UID:evt-0020@sport-alertes
-DTSTAMP:20261206T125507Z
+UID:evt-0257@sport-alertes
+DTSTAMP:20261207T041505Z
 DTSTART;VALUE=DATE:20261212
-DTEND;VALUE=DATE:20261214
+DTEND;VALUE=DATE:20261213
 TRANSP:TRANSPARENT
-SUMMARY:🚴 Manches 5 et 6 · Saint-Prouant — Pas de direct annoncé (V
- élo+TV FFC ?) ❔
+SUMMARY:🚴 Manche 5 · Saint-Prouant — Pas de direct annoncé ❔
 LOCATION:Saint-Prouant\, France
 DESCRIPTION:Cyclisme · Cyclo-cross · Coupe de France FFC\nÉpreuve : Manc
- hes 5 et 6\nDiffusion : Pas de direct annoncé (Vélo+TV FFC ?) (inconnu)\
- nFiabilité : à confirmer\nHoraire : non publié\nSource : dicodusport.fr
-  + cyclo-cross.fr
+ he 5\nDiffusion : Pas de direct annoncé (inconnu)\nFiabilité : à confir
+ mer (le communiqué France TV ne couvre que la manche du dimanche)\nHorair
+ e : non publié\nSource : dicodusport.fr + cyclo-cross.fr \; communiqué F
+ rance Télévisions du 23/11/2026 (francetvpro.fr) relevé le 07/12/2026
 CATEGORIES:Cyclisme
 END:VEVENT
 BEGIN:VEVENT
+UID:evt-0020@sport-alertes
+DTSTAMP:20261207T041505Z
+DTSTART;TZID=Europe/Paris:20261213T140500
+DTEND;TZID=Europe/Paris:20261213T160500
+SUMMARY:🚴 Manche 6 (finale) – Élite femmes · Saint-Prouant (F) — F
+ rance TV (ICI Pays de la Loire\, france.tv) 🆓
+LOCATION:Saint-Prouant\, France
+DESCRIPTION:Cyclisme · Cyclo-cross · Coupe de France FFC\nÉpreuve : Manc
+ he 6 (finale) – Élite femmes\nDiffusion : France TV (ICI Pays de la Loi
+ re\, france.tv) (gratuit)\nFiabilité : confirmé (communiqué France Tél
+ évisions\, relevé le 07/12/2026 : direct dès 13:50 sur ICI Pays de la L
+ oire\, france.tv\, YouTube et Facebook)\nRegarder : France TV https://www.
+ france.tv/sport/\nSource : dicodusport.fr + cyclo-cross.fr \; communiqué 
+ France Télévisions du 23/11/2026 (francetvpro.fr) relevé le 07/12/2026
+CATEGORIES:Cyclisme
+URL:https://www.france.tv/sport/
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:🚴 Manche 6 (finale) – Élite femmes · Saint-Prouant (F) 
+ — France TV (ICI Pays de la Loire\, france.tv) 🆓
+TRIGGER:-PT30M
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:🚴 Manche 6 (finale) – Élite femmes · Saint-Prouant (F) 
+ — France TV (ICI Pays de la Loire\, france.tv) 🆓
+TRIGGER:-PT15M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:evt-0020-h@sport-alertes
+DTSTAMP:20261207T041505Z
+DTSTART;TZID=Europe/Paris:20261213T152500
+DTEND;TZID=Europe/Paris:20261213T172500
+SUMMARY:🚴 Manche 6 (finale) – Élite hommes · Saint-Prouant (H) — F
+ rance TV (ICI Pays de la Loire\, france.tv) 🆓
+LOCATION:Saint-Prouant\, France
+DESCRIPTION:Cyclisme · Cyclo-cross · Coupe de France FFC\nÉpreuve : Manc
+ he 6 (finale) – Élite hommes\nDiffusion : France TV (ICI Pays de la Loi
+ re\, france.tv) (gratuit)\nFiabilité : confirmé (communiqué France Tél
+ évisions\, relevé le 07/12/2026 : direct dès 13:50 sur ICI Pays de la L
+ oire\, france.tv\, YouTube et Facebook)\nRegarder : France TV https://www.
+ france.tv/sport/\nSource : dicodusport.fr + cyclo-cross.fr \; communiqué 
+ France Télévisions du 23/11/2026 (francetvpro.fr) relevé le 07/12/2026
+CATEGORIES:Cyclisme
+URL:https://www.france.tv/sport/
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:🚴 Manche 6 (finale) – Élite hommes · Saint-Prouant (H) 
+ — France TV (ICI Pays de la Loire\, france.tv) 🆓
+TRIGGER:-PT30M
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:🚴 Manche 6 (finale) – Élite hommes · Saint-Prouant (H) 
+ — France TV (ICI Pays de la Loire\, france.tv) 🆓
+TRIGGER:-PT15M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
 UID:evt-0025@sport-alertes
-DTSTAMP:20261206T125507Z
+DTSTAMP:20261207T041505Z
 DTSTART;TZID=Europe/Paris:20261213T134000
 DTEND;TZID=Europe/Paris:20261213T154000
 SUMMARY:🚴 Élite femmes · Glasgow (F) — Eurosport 💳
 LOCATION:Glasgow\, Royaume-Uni
 DESCRIPTION:Cyclisme · Cyclo-cross · Coupe du monde UCI\nÉpreuve : Élit
- e femmes\nDiffusion : Eurosport (payant)\nFiabilité : probable (Eurosport
-  diffuse les manches de Coupe du monde \; programme France non publié au 
- 30/11/2026)\nRegarder : Eurosport https://www.eurosport.fr/\nSource : spor
- za.be calendrier 2026-27 + cyclo-cross.fr (TV France au 29/10/2026) \; hor
- aires cyclocross24.com/race/glasgow/ (relevés le 30/11/2026\, à revérif
- ier)
+ e femmes\nDiffusion : Eurosport (payant)\nFiabilité : confirmé (programm
+ e TV relevé le 07/12/2026 : Eurosport 2 dès 13:30\, course en streaming 
+ Eurosport à 13:50)\nRegarder : Eurosport https://www.eurosport.fr/\nSourc
+ e : sporza.be calendrier 2026-27 + cyclo-cross.fr (TV France au 29/10/2026
+ ) \; horaires cyclocross24.com/race/glasgow/ (relevés le 30/11/2026) \; p
+ rogramme TV tvsports.fr relevé le 07/12/2026 \; horaires contradictoires 
+ : ucicyclocrossworldcup.com 12:40/14:10 « heure locale (GMT+1) »\, Sporz
+ a/Velora 13:00/14:30 heure de Paris\, à revérifier
 CATEGORIES:Cyclisme
 URL:https://www.eurosport.fr/
 BEGIN:VALARM
@@ -135,18 +197,20 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:evt-0025-h@sport-alertes
-DTSTAMP:20261206T125507Z
+DTSTAMP:20261207T041505Z
 DTSTART;TZID=Europe/Paris:20261213T151000
 DTEND;TZID=Europe/Paris:20261213T171000
 SUMMARY:🚴 Élite hommes · Glasgow (H) — Eurosport 💳
 LOCATION:Glasgow\, Royaume-Uni
 DESCRIPTION:Cyclisme · Cyclo-cross · Coupe du monde UCI\nÉpreuve : Élit
- e hommes\nDiffusion : Eurosport (payant)\nFiabilité : probable (Eurosport
-  diffuse les manches de Coupe du monde \; programme France non publié au 
- 30/11/2026)\nRegarder : Eurosport https://www.eurosport.fr/\nSource : spor
- za.be calendrier 2026-27 + cyclo-cross.fr (TV France au 29/10/2026) \; hor
- aires cyclocross24.com/race/glasgow/ (relevés le 30/11/2026\, à revérif
- ier)
+ e hommes\nDiffusion : Eurosport (payant)\nFiabilité : confirmé (programm
+ e TV relevé le 07/12/2026 : Eurosport 2 à 15:00\, streaming Eurosport à
+  15:20)\nRegarder : Eurosport https://www.eurosport.fr/\nSource : sporza.b
+ e calendrier 2026-27 + cyclo-cross.fr (TV France au 29/10/2026) \; horaire
+ s cyclocross24.com/race/glasgow/ (relevés le 30/11/2026) \; programme TV 
+ tvsports.fr relevé le 07/12/2026 \; horaires contradictoires : ucicyclocr
+ ossworldcup.com 12:40/14:10 « heure locale (GMT+1) »\, Sporza/Velora 13:
+ 00/14:30 heure de Paris\, à revérifier
 CATEGORIES:Cyclisme
 URL:https://www.eurosport.fr/
 BEGIN:VALARM
@@ -162,22 +226,57 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:evt-0027@sport-alertes
-DTSTAMP:20261206T125507Z
-DTSTART;VALUE=DATE:20261217
-DTEND;VALUE=DATE:20261218
-TRANSP:TRANSPARENT
-SUMMARY:🚴 HG Cross · Mol — Eurosport 💳
+DTSTAMP:20261207T041505Z
+DTSTART;TZID=Europe/Paris:20261217T170000
+DTEND;TZID=Europe/Paris:20261217T190000
+SUMMARY:🚴 Élite femmes · Mol (F) — Eurosport 💳
 LOCATION:Mol\, Belgique
-DESCRIPTION:Cyclisme · Cyclo-cross · HG Cross\nÉpreuve : Course élite\n
- Diffusion : Eurosport (payant)\nFiabilité : à confirmer\nHoraire : non p
- ublié\nRegarder : Eurosport https://www.eurosport.fr/\nSource : sporza.be
-  calendrier 2026-27 + cyclo-cross.fr (TV France au 29/10/2026)
+DESCRIPTION:Cyclisme · Cyclo-cross · HG Cross\nÉpreuve : Élite femmes\n
+ Diffusion : Eurosport (payant)\nFiabilité : à confirmer\nRegarder : Euro
+ sport https://www.eurosport.fr/\nSource : sporza.be calendrier 2026-27 + c
+ yclo-cross.fr (TV France au 29/10/2026) \; horaires hgcross.be/mol/ (cross
+  en nocturne) relevés le 07/12/2026 \; Sporza annonçait 13:45/15:00
 CATEGORIES:Cyclisme
 URL:https://www.eurosport.fr/
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:🚴 Élite femmes · Mol (F) — Eurosport 💳
+TRIGGER:-PT30M
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:🚴 Élite femmes · Mol (F) — Eurosport 💳
+TRIGGER:-PT15M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:evt-0027-h@sport-alertes
+DTSTAMP:20261207T041505Z
+DTSTART;TZID=Europe/Paris:20261217T184000
+DTEND;TZID=Europe/Paris:20261217T204000
+SUMMARY:🚴 Élite hommes · Mol (H) — Eurosport 💳
+LOCATION:Mol\, Belgique
+DESCRIPTION:Cyclisme · Cyclo-cross · HG Cross\nÉpreuve : Élite hommes\n
+ Diffusion : Eurosport (payant)\nFiabilité : à confirmer\nRegarder : Euro
+ sport https://www.eurosport.fr/\nSource : sporza.be calendrier 2026-27 + c
+ yclo-cross.fr (TV France au 29/10/2026) \; horaires hgcross.be/mol/ (cross
+  en nocturne) relevés le 07/12/2026 \; Sporza annonçait 13:45/15:00
+CATEGORIES:Cyclisme
+URL:https://www.eurosport.fr/
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:🚴 Élite hommes · Mol (H) — Eurosport 💳
+TRIGGER:-PT30M
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:🚴 Élite hommes · Mol (H) — Eurosport 💳
+TRIGGER:-PT15M
+END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:evt-0028@sport-alertes
-DTSTAMP:20261206T125507Z
+DTSTAMP:20261207T041505Z
 DTSTART;TZID=Europe/Paris:20261219T134000
 DTEND;TZID=Europe/Paris:20261219T154000
 SUMMARY:🚴 Élite femmes · Anvers (F) — Eurosport 💳
@@ -204,7 +303,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:evt-0028-h@sport-alertes
-DTSTAMP:20261206T125507Z
+DTSTAMP:20261207T041505Z
 DTSTART;TZID=Europe/Paris:20261219T151000
 DTEND;TZID=Europe/Paris:20261219T171000
 SUMMARY:🚴 Élite hommes · Anvers (H) — Eurosport 💳
@@ -231,7 +330,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:evt-0029@sport-alertes
-DTSTAMP:20261206T125507Z
+DTSTAMP:20261207T041505Z
 DTSTART;TZID=Europe/Paris:20261220T134000
 DTEND;TZID=Europe/Paris:20261220T154000
 SUMMARY:🚴 Élite femmes · Koksijde (F) — Eurosport 💳
@@ -258,7 +357,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:evt-0029-h@sport-alertes
-DTSTAMP:20261206T125507Z
+DTSTAMP:20261207T041505Z
 DTSTART;TZID=Europe/Paris:20261220T151000
 DTEND;TZID=Europe/Paris:20261220T171000
 SUMMARY:🚴 Élite hommes · Koksijde (H) — Eurosport 💳
@@ -285,54 +384,157 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:evt-0030@sport-alertes
-DTSTAMP:20261206T125507Z
-DTSTART;VALUE=DATE:20261222
-DTEND;VALUE=DATE:20261223
-TRANSP:TRANSPARENT
-SUMMARY:🚴 X²O Badkamers Trofee · Hofstade — Eurosport 💳
+DTSTAMP:20261207T041505Z
+DTSTART;TZID=Europe/Paris:20261222T134500
+DTEND;TZID=Europe/Paris:20261222T154500
+SUMMARY:🚴 Élite femmes · Hofstade (F) — Eurosport 💳
 LOCATION:Hofstade\, Belgique
-DESCRIPTION:Cyclisme · Cyclo-cross · X²O Badkamers Trofee\nÉpreuve : Co
- urse élite\nDiffusion : Eurosport (payant)\nFiabilité : à confirmer\nHo
- raire : non publié\nRegarder : Eurosport https://www.eurosport.fr/\nSourc
- e : sporza.be calendrier 2026-27 + cyclo-cross.fr (TV France au 29/10/2026
- )
+DESCRIPTION:Cyclisme · Cyclo-cross · X²O Badkamers Trofee\nÉpreuve : É
+ lite femmes\nDiffusion : Eurosport (payant)\nFiabilité : à confirmer\nRe
+ garder : Eurosport https://www.eurosport.fr/\nSource : sporza.be calendrie
+ r 2026-27 + cyclo-cross.fr (TV France au 29/10/2026) \; horaires plagecros
+ s.be/programma/ (organisateur) + Sporza relevés le 07/12/2026
 CATEGORIES:Cyclisme
 URL:https://www.eurosport.fr/
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:🚴 Élite femmes · Hofstade (F) — Eurosport 💳
+TRIGGER:-PT30M
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:🚴 Élite femmes · Hofstade (F) — Eurosport 💳
+TRIGGER:-PT15M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:evt-0030-h@sport-alertes
+DTSTAMP:20261207T041505Z
+DTSTART;TZID=Europe/Paris:20261222T150000
+DTEND;TZID=Europe/Paris:20261222T170000
+SUMMARY:🚴 Élite hommes · Hofstade (H) — Eurosport 💳
+LOCATION:Hofstade\, Belgique
+DESCRIPTION:Cyclisme · Cyclo-cross · X²O Badkamers Trofee\nÉpreuve : É
+ lite hommes\nDiffusion : Eurosport (payant)\nFiabilité : à confirmer\nRe
+ garder : Eurosport https://www.eurosport.fr/\nSource : sporza.be calendrie
+ r 2026-27 + cyclo-cross.fr (TV France au 29/10/2026) \; horaires plagecros
+ s.be/programma/ (organisateur) + Sporza relevés le 07/12/2026
+CATEGORIES:Cyclisme
+URL:https://www.eurosport.fr/
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:🚴 Élite hommes · Hofstade (H) — Eurosport 💳
+TRIGGER:-PT30M
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:🚴 Élite hommes · Hofstade (H) — Eurosport 💳
+TRIGGER:-PT15M
+END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:evt-0031@sport-alertes
-DTSTAMP:20261206T125507Z
-DTSTART;VALUE=DATE:20261223
-DTEND;VALUE=DATE:20261224
-TRANSP:TRANSPARENT
-SUMMARY:🚴 X²O Badkamers Trofee · Loenhout — Eurosport 💳
+DTSTAMP:20261207T041505Z
+DTSTART;TZID=Europe/Paris:20261223T134500
+DTEND;TZID=Europe/Paris:20261223T154500
+SUMMARY:🚴 Élite femmes · Loenhout (F) — Eurosport 💳
 LOCATION:Loenhout\, Belgique
-DESCRIPTION:Cyclisme · Cyclo-cross · X²O Badkamers Trofee\nÉpreuve : Co
- urse élite\nDiffusion : Eurosport (payant)\nFiabilité : à confirmer\nHo
- raire : non publié\nRegarder : Eurosport https://www.eurosport.fr/\nSourc
- e : sporza.be calendrier 2026-27 + cyclo-cross.fr (TV France au 29/10/2026
- )
+DESCRIPTION:Cyclisme · Cyclo-cross · X²O Badkamers Trofee\nÉpreuve : É
+ lite femmes\nDiffusion : Eurosport (payant)\nFiabilité : à confirmer\nRe
+ garder : Eurosport https://www.eurosport.fr/\nSource : sporza.be calendrie
+ r 2026-27 + cyclo-cross.fr (TV France au 29/10/2026) \; horaires azencross
+ .be/programma/ (organisateur) + Sporza relevés le 07/12/2026
 CATEGORIES:Cyclisme
 URL:https://www.eurosport.fr/
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:🚴 Élite femmes · Loenhout (F) — Eurosport 💳
+TRIGGER:-PT30M
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:🚴 Élite femmes · Loenhout (F) — Eurosport 💳
+TRIGGER:-PT15M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:evt-0031-h@sport-alertes
+DTSTAMP:20261207T041505Z
+DTSTART;TZID=Europe/Paris:20261223T150000
+DTEND;TZID=Europe/Paris:20261223T170000
+SUMMARY:🚴 Élite hommes · Loenhout (H) — Eurosport 💳
+LOCATION:Loenhout\, Belgique
+DESCRIPTION:Cyclisme · Cyclo-cross · X²O Badkamers Trofee\nÉpreuve : É
+ lite hommes\nDiffusion : Eurosport (payant)\nFiabilité : à confirmer\nRe
+ garder : Eurosport https://www.eurosport.fr/\nSource : sporza.be calendrie
+ r 2026-27 + cyclo-cross.fr (TV France au 29/10/2026) \; horaires azencross
+ .be/programma/ (organisateur) + Sporza relevés le 07/12/2026
+CATEGORIES:Cyclisme
+URL:https://www.eurosport.fr/
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:🚴 Élite hommes · Loenhout (H) — Eurosport 💳
+TRIGGER:-PT30M
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:🚴 Élite hommes · Loenhout (H) — Eurosport 💳
+TRIGGER:-PT15M
+END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:evt-0032@sport-alertes
-DTSTAMP:20261206T125507Z
-DTSTART;VALUE=DATE:20261225
-DTEND;VALUE=DATE:20261226
-TRANSP:TRANSPARENT
-SUMMARY:🚴 Superprestige · Heusden-Zolder — Eurosport 1 💳
+DTSTAMP:20261207T041505Z
+DTSTART;TZID=Europe/Paris:20261225T134000
+DTEND;TZID=Europe/Paris:20261225T154000
+SUMMARY:🚴 Élite femmes · Heusden-Zolder (F) — Eurosport 1 💳
 LOCATION:Heusden-Zolder\, Belgique
-DESCRIPTION:Cyclisme · Cyclo-cross · Superprestige\nÉpreuve : Course él
- ite\nDiffusion : Eurosport 1 (payant)\nFiabilité : confirmé\nHoraire : n
- on publié\nRegarder : Eurosport https://www.eurosport.fr/\nSource : sporz
- a.be calendrier 2026-27 + cyclo-cross.fr (TV France au 29/10/2026)
+DESCRIPTION:Cyclisme · Cyclo-cross · Superprestige\nÉpreuve : Élite fem
+ mes\nDiffusion : Eurosport 1 (payant)\nFiabilité : confirmé\nRegarder : 
+ Eurosport https://www.eurosport.fr/\nSource : sporza.be calendrier 2026-27
+  + cyclo-cross.fr (TV France au 29/10/2026) \; horaires superprestigecyclo
+ cross.be + Sporza relevés le 07/12/2026
 CATEGORIES:Cyclisme
 URL:https://www.eurosport.fr/
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:🚴 Élite femmes · Heusden-Zolder (F) — Eurosport 1 💳
+TRIGGER:-PT30M
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:🚴 Élite femmes · Heusden-Zolder (F) — Eurosport 1 💳
+TRIGGER:-PT15M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:evt-0032-h@sport-alertes
+DTSTAMP:20261207T041505Z
+DTSTART;TZID=Europe/Paris:20261225T151000
+DTEND;TZID=Europe/Paris:20261225T171000
+SUMMARY:🚴 Élite hommes · Heusden-Zolder (H) — Eurosport 1 💳
+LOCATION:Heusden-Zolder\, Belgique
+DESCRIPTION:Cyclisme · Cyclo-cross · Superprestige\nÉpreuve : Élite hom
+ mes\nDiffusion : Eurosport 1 (payant)\nFiabilité : confirmé\nRegarder : 
+ Eurosport https://www.eurosport.fr/\nSource : sporza.be calendrier 2026-27
+  + cyclo-cross.fr (TV France au 29/10/2026) \; horaires superprestigecyclo
+ cross.be + Sporza relevés le 07/12/2026
+CATEGORIES:Cyclisme
+URL:https://www.eurosport.fr/
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:🚴 Élite hommes · Heusden-Zolder (H) — Eurosport 1 💳
+TRIGGER:-PT30M
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:🚴 Élite hommes · Heusden-Zolder (H) — Eurosport 1 💳
+TRIGGER:-PT15M
+END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:evt-0033@sport-alertes
-DTSTAMP:20261206T125507Z
+DTSTAMP:20261207T041505Z
 DTSTART;TZID=Europe/Paris:20261226T134000
 DTEND;TZID=Europe/Paris:20261226T154000
 SUMMARY:🚴 Élite femmes · Gavere (F) — Eurosport 💳
@@ -342,8 +544,9 @@ DESCRIPTION:Cyclisme · Cyclo-cross · Coupe du monde UCI\nÉpreuve : Élit
   diffuse les manches de Coupe du monde \; programme France non publié au 
  30/11/2026)\nRegarder : Eurosport https://www.eurosport.fr/\nSource : spor
  za.be calendrier 2026-27 + cyclo-cross.fr (TV France au 29/10/2026) \; hor
- aires cyclocross24.com/race/gavere/ (relevés le 30/11/2026\, à revérifi
- er)
+ aires cyclocross24.com/race/gavere/ (relevés le 30/11/2026) \; horaires 1
+ 3:40/15:10 concordants sur le calendrier Sporza 2026-27 (relu le 07/12/202
+ 6)
 CATEGORIES:Cyclisme
 URL:https://www.eurosport.fr/
 BEGIN:VALARM
@@ -359,7 +562,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:evt-0033-h@sport-alertes
-DTSTAMP:20261206T125507Z
+DTSTAMP:20261207T041505Z
 DTSTART;TZID=Europe/Paris:20261226T151000
 DTEND;TZID=Europe/Paris:20261226T171000
 SUMMARY:🚴 Élite hommes · Gavere (H) — Eurosport 💳
@@ -369,8 +572,9 @@ DESCRIPTION:Cyclisme · Cyclo-cross · Coupe du monde UCI\nÉpreuve : Élit
   diffuse les manches de Coupe du monde \; programme France non publié au 
  30/11/2026)\nRegarder : Eurosport https://www.eurosport.fr/\nSource : spor
  za.be calendrier 2026-27 + cyclo-cross.fr (TV France au 29/10/2026) \; hor
- aires cyclocross24.com/race/gavere/ (relevés le 30/11/2026\, à revérifi
- er)
+ aires cyclocross24.com/race/gavere/ (relevés le 30/11/2026) \; horaires 1
+ 3:40/15:10 concordants sur le calendrier Sporza 2026-27 (relu le 07/12/202
+ 6)
 CATEGORIES:Cyclisme
 URL:https://www.eurosport.fr/
 BEGIN:VALARM
@@ -386,7 +590,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:evt-0034@sport-alertes
-DTSTAMP:20261206T125507Z
+DTSTAMP:20261207T041505Z
 DTSTART;TZID=Europe/Paris:20261227T134000
 DTEND;TZID=Europe/Paris:20261227T154000
 SUMMARY:🚴 Élite femmes · Namur (F) — Eurosport 💳
@@ -396,8 +600,9 @@ DESCRIPTION:Cyclisme · Cyclo-cross · Coupe du monde UCI\nÉpreuve : Élit
   diffuse les manches de Coupe du monde \; programme France non publié au 
  30/11/2026)\nRegarder : Eurosport https://www.eurosport.fr/\nSource : spor
  za.be calendrier 2026-27 + cyclo-cross.fr (TV France au 29/10/2026) \; hor
- aires cyclocross24.com/race/namur/ (relevés le 30/11/2026\, à revérifie
- r)
+ aires cyclocross24.com/race/namur/ (relevés le 30/11/2026) \; horaires 13
+ :40/15:10 concordants sur le calendrier Sporza 2026-27 (relu le 07/12/2026
+ )
 CATEGORIES:Cyclisme
 URL:https://www.eurosport.fr/
 BEGIN:VALARM
@@ -413,7 +618,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:evt-0034-h@sport-alertes
-DTSTAMP:20261206T125507Z
+DTSTAMP:20261207T041505Z
 DTSTART;TZID=Europe/Paris:20261227T151000
 DTEND;TZID=Europe/Paris:20261227T171000
 SUMMARY:🚴 Élite hommes · Namur (H) — Eurosport 💳
@@ -423,8 +628,9 @@ DESCRIPTION:Cyclisme · Cyclo-cross · Coupe du monde UCI\nÉpreuve : Élit
   diffuse les manches de Coupe du monde \; programme France non publié au 
  30/11/2026)\nRegarder : Eurosport https://www.eurosport.fr/\nSource : spor
  za.be calendrier 2026-27 + cyclo-cross.fr (TV France au 29/10/2026) \; hor
- aires cyclocross24.com/race/namur/ (relevés le 30/11/2026\, à revérifie
- r)
+ aires cyclocross24.com/race/namur/ (relevés le 30/11/2026) \; horaires 13
+ :40/15:10 concordants sur le calendrier Sporza 2026-27 (relu le 07/12/2026
+ )
 CATEGORIES:Cyclisme
 URL:https://www.eurosport.fr/
 BEGIN:VALARM
@@ -440,7 +646,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:evt-0035@sport-alertes
-DTSTAMP:20261206T125507Z
+DTSTAMP:20261207T041505Z
 DTSTART;TZID=Europe/Paris:20261229T134000
 DTEND;TZID=Europe/Paris:20261229T154000
 SUMMARY:🚴 Élite femmes · Besançon (F) — Eurosport 💳
@@ -450,8 +656,9 @@ DESCRIPTION:Cyclisme · Cyclo-cross · Coupe du monde UCI\nÉpreuve : Élit
   diffuse les manches de Coupe du monde \; programme France non publié au 
  30/11/2026)\nRegarder : Eurosport https://www.eurosport.fr/\nSource : spor
  za.be calendrier 2026-27 + cyclo-cross.fr (TV France au 29/10/2026) \; hor
- aires cyclocross24.com/race/besancon/ (relevés le 30/11/2026\, à revéri
- fier)
+ aires cyclocross24.com/race/besancon/ (relevés le 30/11/2026) \; horaires
+  13:40/15:10 concordants sur le calendrier Sporza 2026-27 (relu le 07/12/2
+ 026)
 CATEGORIES:Cyclisme
 URL:https://www.eurosport.fr/
 BEGIN:VALARM
@@ -467,7 +674,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:evt-0035-h@sport-alertes
-DTSTAMP:20261206T125507Z
+DTSTAMP:20261207T041505Z
 DTSTART;TZID=Europe/Paris:20261229T151000
 DTEND;TZID=Europe/Paris:20261229T171000
 SUMMARY:🚴 Élite hommes · Besançon (H) — Eurosport 💳
@@ -477,8 +684,9 @@ DESCRIPTION:Cyclisme · Cyclo-cross · Coupe du monde UCI\nÉpreuve : Élit
   diffuse les manches de Coupe du monde \; programme France non publié au 
  30/11/2026)\nRegarder : Eurosport https://www.eurosport.fr/\nSource : spor
  za.be calendrier 2026-27 + cyclo-cross.fr (TV France au 29/10/2026) \; hor
- aires cyclocross24.com/race/besancon/ (relevés le 30/11/2026\, à revéri
- fier)
+ aires cyclocross24.com/race/besancon/ (relevés le 30/11/2026) \; horaires
+  13:40/15:10 concordants sur le calendrier Sporza 2026-27 (relu le 07/12/2
+ 026)
 CATEGORIES:Cyclisme
 URL:https://www.eurosport.fr/
 BEGIN:VALARM
@@ -494,22 +702,57 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:evt-0036@sport-alertes
-DTSTAMP:20261206T125507Z
-DTSTART;VALUE=DATE:20261230
-DTEND;VALUE=DATE:20261231
-TRANSP:TRANSPARENT
-SUMMARY:🚴 Superprestige · Diegem — Eurosport 1 💳
+DTSTAMP:20261207T041505Z
+DTSTART;TZID=Europe/Paris:20261230T183000
+DTEND;TZID=Europe/Paris:20261230T203000
+SUMMARY:🚴 Élite femmes · Diegem (F) — Eurosport 1 💳
 LOCATION:Diegem\, Belgique
-DESCRIPTION:Cyclisme · Cyclo-cross · Superprestige\nÉpreuve : Course él
- ite\nDiffusion : Eurosport 1 (payant)\nFiabilité : confirmé\nHoraire : n
- on publié\nRegarder : Eurosport https://www.eurosport.fr/\nSource : sporz
- a.be calendrier 2026-27 + cyclo-cross.fr (TV France au 29/10/2026)
+DESCRIPTION:Cyclisme · Cyclo-cross · Superprestige\nÉpreuve : Élite fem
+ mes\nDiffusion : Eurosport 1 (payant)\nFiabilité : confirmé\nRegarder : 
+ Eurosport https://www.eurosport.fr/\nSource : sporza.be calendrier 2026-27
+  + cyclo-cross.fr (TV France au 29/10/2026) \; horaires superprestigecyclo
+ cross.be + Sporza relevés le 07/12/2026
 CATEGORIES:Cyclisme
 URL:https://www.eurosport.fr/
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:🚴 Élite femmes · Diegem (F) — Eurosport 1 💳
+TRIGGER:-PT30M
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:🚴 Élite femmes · Diegem (F) — Eurosport 1 💳
+TRIGGER:-PT15M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:evt-0036-h@sport-alertes
+DTSTAMP:20261207T041505Z
+DTSTART;TZID=Europe/Paris:20261230T200000
+DTEND;TZID=Europe/Paris:20261230T220000
+SUMMARY:🚴 Élite hommes · Diegem (H) — Eurosport 1 💳
+LOCATION:Diegem\, Belgique
+DESCRIPTION:Cyclisme · Cyclo-cross · Superprestige\nÉpreuve : Élite hom
+ mes\nDiffusion : Eurosport 1 (payant)\nFiabilité : confirmé\nRegarder : 
+ Eurosport https://www.eurosport.fr/\nSource : sporza.be calendrier 2026-27
+  + cyclo-cross.fr (TV France au 29/10/2026) \; horaires superprestigecyclo
+ cross.be + Sporza relevés le 07/12/2026
+CATEGORIES:Cyclisme
+URL:https://www.eurosport.fr/
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:🚴 Élite hommes · Diegem (H) — Eurosport 1 💳
+TRIGGER:-PT30M
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:🚴 Élite hommes · Diegem (H) — Eurosport 1 💳
+TRIGGER:-PT15M
+END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:evt-0037@sport-alertes
-DTSTAMP:20261206T125507Z
+DTSTAMP:20261207T041505Z
 DTSTART;VALUE=DATE:20270101
 DTEND;VALUE=DATE:20270102
 TRANSP:TRANSPARENT
@@ -525,7 +768,7 @@ URL:https://www.eurosport.fr/
 END:VEVENT
 BEGIN:VEVENT
 UID:evt-0041@sport-alertes
-DTSTAMP:20261206T125507Z
+DTSTAMP:20261207T041505Z
 DTSTART;VALUE=DATE:20270102
 DTEND;VALUE=DATE:20270103
 TRANSP:TRANSPARENT
@@ -540,7 +783,7 @@ URL:https://www.eurosport.fr/
 END:VEVENT
 BEGIN:VEVENT
 UID:evt-0045@sport-alertes
-DTSTAMP:20261206T125507Z
+DTSTAMP:20261207T041505Z
 DTSTART;TZID=Europe/Paris:20270103T134000
 DTEND;TZID=Europe/Paris:20270103T154000
 SUMMARY:🚴 Élite femmes · Zonhoven (F) — Eurosport 💳
@@ -567,7 +810,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:evt-0045-h@sport-alertes
-DTSTAMP:20261206T125507Z
+DTSTAMP:20261207T041505Z
 DTSTART;TZID=Europe/Paris:20270103T151000
 DTEND;TZID=Europe/Paris:20270103T171000
 SUMMARY:🚴 Élite hommes · Zonhoven (H) — Eurosport 💳
@@ -594,7 +837,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:evt-0054@sport-alertes
-DTSTAMP:20261206T125507Z
+DTSTAMP:20261207T041505Z
 DTSTART;VALUE=DATE:20270109
 DTEND;VALUE=DATE:20270110
 TRANSP:TRANSPARENT
@@ -611,7 +854,7 @@ URL:https://sporza.be/nl/livestream/
 END:VEVENT
 BEGIN:VEVENT
 UID:evt-0055@sport-alertes
-DTSTAMP:20261206T125507Z
+DTSTAMP:20261207T041505Z
 DTSTART;VALUE=DATE:20270109
 DTEND;VALUE=DATE:20270111
 TRANSP:TRANSPARENT
@@ -627,7 +870,7 @@ URL:https://www.france.tv/sport/
 END:VEVENT
 BEGIN:VEVENT
 UID:evt-0066@sport-alertes
-DTSTAMP:20261206T125507Z
+DTSTAMP:20261207T041505Z
 DTSTART;TZID=Europe/Paris:20270117T134000
 DTEND;TZID=Europe/Paris:20270117T154000
 SUMMARY:🚴 Élite femmes · Benidorm (F) — Eurosport 💳
@@ -654,7 +897,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:evt-0066-h@sport-alertes
-DTSTAMP:20261206T125507Z
+DTSTAMP:20261207T041505Z
 DTSTART;TZID=Europe/Paris:20270117T151000
 DTEND;TZID=Europe/Paris:20270117T171000
 SUMMARY:🚴 Élite hommes · Benidorm (H) — Eurosport 💳
@@ -681,7 +924,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:evt-0067@sport-alertes
-DTSTAMP:20261206T125507Z
+DTSTAMP:20261207T041505Z
 DTSTART;VALUE=DATE:20270119
 DTEND;VALUE=DATE:20270125
 TRANSP:TRANSPARENT
@@ -696,7 +939,7 @@ URL:https://www.eurosport.fr/
 END:VEVENT
 BEGIN:VEVENT
 UID:evt-0070@sport-alertes
-DTSTAMP:20261206T125507Z
+DTSTAMP:20261207T041505Z
 DTSTART;VALUE=DATE:20270122
 DTEND;VALUE=DATE:20270125
 TRANSP:TRANSPARENT
@@ -711,7 +954,7 @@ URL:https://www.eurosport.fr/
 END:VEVENT
 BEGIN:VEVENT
 UID:evt-0074@sport-alertes
-DTSTAMP:20261206T125507Z
+DTSTAMP:20261207T041505Z
 DTSTART;TZID=Europe/Paris:20270123T134000
 DTEND;TZID=Europe/Paris:20270123T154000
 SUMMARY:🚴 Élite femmes · Hamme (F) — Eurosport 💳
@@ -738,7 +981,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:evt-0074-h@sport-alertes
-DTSTAMP:20261206T125507Z
+DTSTAMP:20261207T041505Z
 DTSTART;TZID=Europe/Paris:20270123T151000
 DTEND;TZID=Europe/Paris:20270123T171000
 SUMMARY:🚴 Élite hommes · Hamme (H) — Eurosport 💳
@@ -765,7 +1008,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:evt-0078@sport-alertes
-DTSTAMP:20261206T125507Z
+DTSTAMP:20261207T041505Z
 DTSTART;TZID=Europe/Paris:20270124T134000
 DTEND;TZID=Europe/Paris:20270124T154000
 SUMMARY:🚴 Élite femmes · Hoogerheide (F) — Eurosport 💳
@@ -792,7 +1035,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:evt-0078-h@sport-alertes
-DTSTAMP:20261206T125507Z
+DTSTAMP:20261207T041505Z
 DTSTART;TZID=Europe/Paris:20270124T151000
 DTEND;TZID=Europe/Paris:20270124T171000
 SUMMARY:🚴 Élite hommes · Hoogerheide (H) — Eurosport 💳
@@ -819,7 +1062,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:evt-0080@sport-alertes
-DTSTAMP:20261206T125507Z
+DTSTAMP:20261207T041505Z
 DTSTART;VALUE=DATE:20270129
 DTEND;VALUE=DATE:20270201
 TRANSP:TRANSPARENT
@@ -837,7 +1080,7 @@ URL:https://www.france.tv/sport/
 END:VEVENT
 BEGIN:VEVENT
 UID:evt-0082@sport-alertes
-DTSTAMP:20261206T125507Z
+DTSTAMP:20261207T041505Z
 DTSTART;VALUE=DATE:20270130
 DTEND;VALUE=DATE:20270131
 TRANSP:TRANSPARENT
@@ -853,7 +1096,7 @@ URL:https://www.eurosport.fr/
 END:VEVENT
 BEGIN:VEVENT
 UID:evt-0084@sport-alertes
-DTSTAMP:20261206T125507Z
+DTSTAMP:20261207T041505Z
 DTSTART;VALUE=DATE:20270131
 DTEND;VALUE=DATE:20270201
 TRANSP:TRANSPARENT
@@ -869,7 +1112,7 @@ URL:https://www.eurosport.fr/
 END:VEVENT
 BEGIN:VEVENT
 UID:evt-0086@sport-alertes
-DTSTAMP:20261206T125507Z
+DTSTAMP:20261207T041505Z
 DTSTART;VALUE=DATE:20270203
 DTEND;VALUE=DATE:20270204
 TRANSP:TRANSPARENT
@@ -884,7 +1127,7 @@ URL:https://www.eurosport.fr/
 END:VEVENT
 BEGIN:VEVENT
 UID:evt-0087@sport-alertes
-DTSTAMP:20261206T125507Z
+DTSTAMP:20261207T041505Z
 DTSTART;VALUE=DATE:20270203
 DTEND;VALUE=DATE:20270207
 TRANSP:TRANSPARENT
@@ -899,7 +1142,7 @@ URL:https://www.eurosport.fr/
 END:VEVENT
 BEGIN:VEVENT
 UID:evt-0088@sport-alertes
-DTSTAMP:20261206T125507Z
+DTSTAMP:20261207T041505Z
 DTSTART;VALUE=DATE:20270207
 DTEND;VALUE=DATE:20270208
 TRANSP:TRANSPARENT
@@ -915,7 +1158,7 @@ URL:https://www.eurosport.fr/
 END:VEVENT
 BEGIN:VEVENT
 UID:evt-0093@sport-alertes
-DTSTAMP:20261206T125507Z
+DTSTAMP:20261207T041505Z
 DTSTART;VALUE=DATE:20270213
 DTEND;VALUE=DATE:20270214
 TRANSP:TRANSPARENT
@@ -930,7 +1173,7 @@ URL:https://www.eurosport.fr/
 END:VEVENT
 BEGIN:VEVENT
 UID:evt-0098@sport-alertes
-DTSTAMP:20261206T125507Z
+DTSTAMP:20261207T041505Z
 DTSTART;VALUE=DATE:20270214
 DTEND;VALUE=DATE:20270215
 TRANSP:TRANSPARENT
@@ -946,7 +1189,7 @@ URL:https://www.eurosport.fr/
 END:VEVENT
 BEGIN:VEVENT
 UID:evt-0100@sport-alertes
-DTSTAMP:20261206T125507Z
+DTSTAMP:20261207T041505Z
 DTSTART;VALUE=DATE:20270215
 DTEND;VALUE=DATE:20270222
 TRANSP:TRANSPARENT
@@ -961,7 +1204,7 @@ URL:https://www.eurosport.fr/
 END:VEVENT
 BEGIN:VEVENT
 UID:evt-0110@sport-alertes
-DTSTAMP:20261206T125507Z
+DTSTAMP:20261207T041505Z
 DTSTART;VALUE=DATE:20270227
 DTEND;VALUE=DATE:20270228
 TRANSP:TRANSPARENT
@@ -976,7 +1219,7 @@ URL:https://www.eurosport.fr/
 END:VEVENT
 BEGIN:VEVENT
 UID:evt-0111@sport-alertes
-DTSTAMP:20261206T125507Z
+DTSTAMP:20261207T041505Z
 DTSTART;VALUE=DATE:20270227
 DTEND;VALUE=DATE:20270228
 TRANSP:TRANSPARENT
@@ -991,7 +1234,7 @@ URL:https://www.eurosport.fr/
 END:VEVENT
 BEGIN:VEVENT
 UID:evt-0124@sport-alertes
-DTSTAMP:20261206T125507Z
+DTSTAMP:20261207T041505Z
 DTSTART;VALUE=DATE:20270306
 DTEND;VALUE=DATE:20270307
 TRANSP:TRANSPARENT
@@ -1006,7 +1249,7 @@ URL:https://www.eurosport.fr/
 END:VEVENT
 BEGIN:VEVENT
 UID:evt-0125@sport-alertes
-DTSTAMP:20261206T125507Z
+DTSTAMP:20261207T041505Z
 DTSTART;VALUE=DATE:20270306
 DTEND;VALUE=DATE:20270307
 TRANSP:TRANSPARENT
@@ -1021,7 +1264,7 @@ URL:https://www.eurosport.fr/
 END:VEVENT
 BEGIN:VEVENT
 UID:evt-0129@sport-alertes
-DTSTAMP:20261206T125507Z
+DTSTAMP:20261207T041505Z
 DTSTART;VALUE=DATE:20270307
 DTEND;VALUE=DATE:20270315
 TRANSP:TRANSPARENT
@@ -1038,7 +1281,7 @@ URL:https://www.france.tv/sport/
 END:VEVENT
 BEGIN:VEVENT
 UID:evt-0130@sport-alertes
-DTSTAMP:20261206T125507Z
+DTSTAMP:20261207T041505Z
 DTSTART;VALUE=DATE:20270308
 DTEND;VALUE=DATE:20270315
 TRANSP:TRANSPARENT
@@ -1054,7 +1297,7 @@ URL:https://www.eurosport.fr/
 END:VEVENT
 BEGIN:VEVENT
 UID:evt-0138@sport-alertes
-DTSTAMP:20261206T125507Z
+DTSTAMP:20261207T041505Z
 DTSTART;VALUE=DATE:20270314
 DTEND;VALUE=DATE:20270315
 TRANSP:TRANSPARENT
@@ -1069,7 +1312,7 @@ URL:https://www.eurosport.fr/
 END:VEVENT
 BEGIN:VEVENT
 UID:evt-0147@sport-alertes
-DTSTAMP:20261206T125507Z
+DTSTAMP:20261207T041505Z
 DTSTART;VALUE=DATE:20270320
 DTEND;VALUE=DATE:20270321
 TRANSP:TRANSPARENT
@@ -1084,7 +1327,7 @@ URL:https://www.eurosport.fr/
 END:VEVENT
 BEGIN:VEVENT
 UID:evt-0148@sport-alertes
-DTSTAMP:20261206T125507Z
+DTSTAMP:20261207T041505Z
 DTSTART;VALUE=DATE:20270320
 DTEND;VALUE=DATE:20270321
 TRANSP:TRANSPARENT
@@ -1099,7 +1342,7 @@ URL:https://www.eurosport.fr/
 END:VEVENT
 BEGIN:VEVENT
 UID:evt-0153@sport-alertes
-DTSTAMP:20261206T125507Z
+DTSTAMP:20261207T041505Z
 DTSTART;VALUE=DATE:20270322
 DTEND;VALUE=DATE:20270329
 TRANSP:TRANSPARENT
@@ -1114,7 +1357,7 @@ URL:https://www.eurosport.fr/
 END:VEVENT
 BEGIN:VEVENT
 UID:evt-0154@sport-alertes
-DTSTAMP:20261206T125507Z
+DTSTAMP:20261207T041505Z
 DTSTART;VALUE=DATE:20270324
 DTEND;VALUE=DATE:20270325
 TRANSP:TRANSPARENT
@@ -1129,7 +1372,7 @@ URL:https://www.eurosport.fr/
 END:VEVENT
 BEGIN:VEVENT
 UID:evt-0155@sport-alertes
-DTSTAMP:20261206T125507Z
+DTSTAMP:20261207T041505Z
 DTSTART;VALUE=DATE:20270325
 DTEND;VALUE=DATE:20270326
 TRANSP:TRANSPARENT
@@ -1144,7 +1387,7 @@ URL:https://www.eurosport.fr/
 END:VEVENT
 BEGIN:VEVENT
 UID:evt-0156@sport-alertes
-DTSTAMP:20261206T125507Z
+DTSTAMP:20261207T041505Z
 DTSTART;VALUE=DATE:20270326
 DTEND;VALUE=DATE:20270327
 TRANSP:TRANSPARENT
@@ -1159,7 +1402,7 @@ URL:https://www.eurosport.fr/
 END:VEVENT
 BEGIN:VEVENT
 UID:evt-0157@sport-alertes
-DTSTAMP:20261206T125507Z
+DTSTAMP:20261207T041505Z
 DTSTART;VALUE=DATE:20270328
 DTEND;VALUE=DATE:20270329
 TRANSP:TRANSPARENT
@@ -1174,7 +1417,7 @@ URL:https://www.eurosport.fr/
 END:VEVENT
 BEGIN:VEVENT
 UID:evt-0158@sport-alertes
-DTSTAMP:20261206T125507Z
+DTSTAMP:20261207T041505Z
 DTSTART;VALUE=DATE:20270328
 DTEND;VALUE=DATE:20270329
 TRANSP:TRANSPARENT
@@ -1189,7 +1432,7 @@ URL:https://www.eurosport.fr/
 END:VEVENT
 BEGIN:VEVENT
 UID:evt-0159@sport-alertes
-DTSTAMP:20261206T125507Z
+DTSTAMP:20261207T041505Z
 DTSTART;VALUE=DATE:20270331
 DTEND;VALUE=DATE:20270401
 TRANSP:TRANSPARENT
@@ -1204,7 +1447,7 @@ URL:https://www.eurosport.fr/
 END:VEVENT
 BEGIN:VEVENT
 UID:evt-0160@sport-alertes
-DTSTAMP:20261206T125507Z
+DTSTAMP:20261207T041505Z
 DTSTART;VALUE=DATE:20270331
 DTEND;VALUE=DATE:20270401
 TRANSP:TRANSPARENT
@@ -1219,7 +1462,7 @@ URL:https://www.eurosport.fr/
 END:VEVENT
 BEGIN:VEVENT
 UID:evt-0162@sport-alertes
-DTSTAMP:20261206T125507Z
+DTSTAMP:20261207T041505Z
 DTSTART;VALUE=DATE:20270404
 DTEND;VALUE=DATE:20270405
 TRANSP:TRANSPARENT
@@ -1234,7 +1477,7 @@ URL:https://www.eurosport.fr/
 END:VEVENT
 BEGIN:VEVENT
 UID:evt-0163@sport-alertes
-DTSTAMP:20261206T125507Z
+DTSTAMP:20261207T041505Z
 DTSTART;VALUE=DATE:20270404
 DTEND;VALUE=DATE:20270405
 TRANSP:TRANSPARENT
@@ -1249,7 +1492,7 @@ URL:https://www.eurosport.fr/
 END:VEVENT
 BEGIN:VEVENT
 UID:evt-0164@sport-alertes
-DTSTAMP:20261206T125507Z
+DTSTAMP:20261207T041505Z
 DTSTART;VALUE=DATE:20270405
 DTEND;VALUE=DATE:20270411
 TRANSP:TRANSPARENT
@@ -1265,7 +1508,7 @@ URL:https://www.eurosport.fr/
 END:VEVENT
 BEGIN:VEVENT
 UID:evt-0165@sport-alertes
-DTSTAMP:20261206T125507Z
+DTSTAMP:20261207T041505Z
 DTSTART;VALUE=DATE:20270411
 DTEND;VALUE=DATE:20270412
 TRANSP:TRANSPARENT
@@ -1281,7 +1524,7 @@ URL:https://www.france.tv/sport/
 END:VEVENT
 BEGIN:VEVENT
 UID:evt-0166@sport-alertes
-DTSTAMP:20261206T125507Z
+DTSTAMP:20261207T041505Z
 DTSTART;VALUE=DATE:20270411
 DTEND;VALUE=DATE:20270412
 TRANSP:TRANSPARENT
@@ -1298,7 +1541,7 @@ URL:https://www.france.tv/sport/
 END:VEVENT
 BEGIN:VEVENT
 UID:evt-0167@sport-alertes
-DTSTAMP:20261206T125507Z
+DTSTAMP:20261207T041505Z
 DTSTART;VALUE=DATE:20270418
 DTEND;VALUE=DATE:20270419
 TRANSP:TRANSPARENT
@@ -1313,7 +1556,7 @@ URL:https://www.eurosport.fr/
 END:VEVENT
 BEGIN:VEVENT
 UID:evt-0168@sport-alertes
-DTSTAMP:20261206T125507Z
+DTSTAMP:20261207T041505Z
 DTSTART;VALUE=DATE:20270418
 DTEND;VALUE=DATE:20270419
 TRANSP:TRANSPARENT
@@ -1328,7 +1571,7 @@ URL:https://www.eurosport.fr/
 END:VEVENT
 BEGIN:VEVENT
 UID:evt-0169@sport-alertes
-DTSTAMP:20261206T125507Z
+DTSTAMP:20261207T041505Z
 DTSTART;VALUE=DATE:20270421
 DTEND;VALUE=DATE:20270422
 TRANSP:TRANSPARENT
@@ -1345,7 +1588,7 @@ URL:https://www.france.tv/sport/
 END:VEVENT
 BEGIN:VEVENT
 UID:evt-0170@sport-alertes
-DTSTAMP:20261206T125507Z
+DTSTAMP:20261207T041505Z
 DTSTART;VALUE=DATE:20270421
 DTEND;VALUE=DATE:20270422
 TRANSP:TRANSPARENT
@@ -1362,7 +1605,7 @@ URL:https://www.france.tv/sport/
 END:VEVENT
 BEGIN:VEVENT
 UID:evt-0173@sport-alertes
-DTSTAMP:20261206T125507Z
+DTSTAMP:20261207T041505Z
 DTSTART;VALUE=DATE:20270425
 DTEND;VALUE=DATE:20270426
 TRANSP:TRANSPARENT
@@ -1379,7 +1622,7 @@ URL:https://www.france.tv/sport/
 END:VEVENT
 BEGIN:VEVENT
 UID:evt-0174@sport-alertes
-DTSTAMP:20261206T125507Z
+DTSTAMP:20261207T041505Z
 DTSTART;VALUE=DATE:20270425
 DTEND;VALUE=DATE:20270426
 TRANSP:TRANSPARENT
@@ -1396,7 +1639,7 @@ URL:https://www.france.tv/sport/
 END:VEVENT
 BEGIN:VEVENT
 UID:evt-0175@sport-alertes
-DTSTAMP:20261206T125507Z
+DTSTAMP:20261207T041505Z
 DTSTART;VALUE=DATE:20270427
 DTEND;VALUE=DATE:20270503
 TRANSP:TRANSPARENT
@@ -1411,7 +1654,7 @@ URL:https://www.eurosport.fr/
 END:VEVENT
 BEGIN:VEVENT
 UID:evt-0176@sport-alertes
-DTSTAMP:20261206T125507Z
+DTSTAMP:20261207T041505Z
 DTSTART;VALUE=DATE:20270501
 DTEND;VALUE=DATE:20270502
 TRANSP:TRANSPARENT
@@ -1426,7 +1669,7 @@ URL:https://www.eurosport.fr/
 END:VEVENT
 BEGIN:VEVENT
 UID:evt-0179@sport-alertes
-DTSTAMP:20261206T125507Z
+DTSTAMP:20261207T041505Z
 DTSTART;VALUE=DATE:20270508
 DTEND;VALUE=DATE:20270531
 TRANSP:TRANSPARENT
@@ -1441,7 +1684,7 @@ URL:https://www.eurosport.fr/
 END:VEVENT
 BEGIN:VEVENT
 UID:evt-0181@sport-alertes
-DTSTAMP:20261206T125507Z
+DTSTAMP:20261207T041505Z
 DTSTART;VALUE=DATE:20270514
 DTEND;VALUE=DATE:20270517
 TRANSP:TRANSPARENT
@@ -1456,7 +1699,7 @@ URL:https://www.eurosport.fr/
 END:VEVENT
 BEGIN:VEVENT
 UID:evt-0183@sport-alertes
-DTSTAMP:20261206T125507Z
+DTSTAMP:20261207T041505Z
 DTSTART;VALUE=DATE:20270520
 DTEND;VALUE=DATE:20270524
 TRANSP:TRANSPARENT
@@ -1472,7 +1715,7 @@ URL:https://www.eurosport.fr/
 END:VEVENT
 BEGIN:VEVENT
 UID:evt-0184@sport-alertes
-DTSTAMP:20261206T125507Z
+DTSTAMP:20261207T041505Z
 DTSTART;VALUE=DATE:20270521
 DTEND;VALUE=DATE:20270524
 TRANSP:TRANSPARENT
@@ -1488,7 +1731,7 @@ URL:https://www.eurosport.fr/
 END:VEVENT
 BEGIN:VEVENT
 UID:evt-0187@sport-alertes
-DTSTAMP:20261206T125507Z
+DTSTAMP:20261207T041505Z
 DTSTART;VALUE=DATE:20270529
 DTEND;VALUE=DATE:20270607
 TRANSP:TRANSPARENT
@@ -1503,7 +1746,7 @@ URL:https://www.eurosport.fr/
 END:VEVENT
 BEGIN:VEVENT
 UID:evt-0192@sport-alertes
-DTSTAMP:20261206T125507Z
+DTSTAMP:20261207T041505Z
 DTSTART;VALUE=DATE:20270606
 DTEND;VALUE=DATE:20270614
 TRANSP:TRANSPARENT
@@ -1520,7 +1763,7 @@ URL:https://www.france.tv/sport/
 END:VEVENT
 BEGIN:VEVENT
 UID:evt-0193@sport-alertes
-DTSTAMP:20261206T125507Z
+DTSTAMP:20261207T041505Z
 DTSTART;VALUE=DATE:20270611
 DTEND;VALUE=DATE:20270614
 TRANSP:TRANSPARENT
@@ -1535,7 +1778,7 @@ URL:https://www.eurosport.fr/
 END:VEVENT
 BEGIN:VEVENT
 UID:evt-0194@sport-alertes
-DTSTAMP:20261206T125507Z
+DTSTAMP:20261207T041505Z
 DTSTART;VALUE=DATE:20270612
 DTEND;VALUE=DATE:20270613
 TRANSP:TRANSPARENT
@@ -1550,7 +1793,7 @@ URL:https://www.eurosport.fr/
 END:VEVENT
 BEGIN:VEVENT
 UID:evt-0195@sport-alertes
-DTSTAMP:20261206T125507Z
+DTSTAMP:20261207T041505Z
 DTSTART;VALUE=DATE:20270613
 DTEND;VALUE=DATE:20270614
 TRANSP:TRANSPARENT
@@ -1565,7 +1808,7 @@ URL:https://www.eurosport.fr/
 END:VEVENT
 BEGIN:VEVENT
 UID:evt-0196@sport-alertes
-DTSTAMP:20261206T125507Z
+DTSTAMP:20261207T041505Z
 DTSTART;VALUE=DATE:20270616
 DTEND;VALUE=DATE:20270621
 TRANSP:TRANSPARENT
@@ -1580,7 +1823,7 @@ URL:https://www.eurosport.fr/
 END:VEVENT
 BEGIN:VEVENT
 UID:evt-0197@sport-alertes
-DTSTAMP:20261206T125507Z
+DTSTAMP:20261207T041505Z
 DTSTART;VALUE=DATE:20270616
 DTEND;VALUE=DATE:20270621
 TRANSP:TRANSPARENT
@@ -1596,7 +1839,7 @@ URL:https://www.eurosport.fr/
 END:VEVENT
 BEGIN:VEVENT
 UID:evt-0198@sport-alertes
-DTSTAMP:20261206T125507Z
+DTSTAMP:20261207T041505Z
 DTSTART;VALUE=DATE:20270618
 DTEND;VALUE=DATE:20270621
 TRANSP:TRANSPARENT
@@ -1611,7 +1854,7 @@ URL:https://www.eurosport.fr/
 END:VEVENT
 BEGIN:VEVENT
 UID:evt-0202@sport-alertes
-DTSTAMP:20261206T125507Z
+DTSTAMP:20261207T041505Z
 DTSTART;VALUE=DATE:20270702
 DTEND;VALUE=DATE:20270726
 TRANSP:TRANSPARENT
@@ -1627,7 +1870,7 @@ URL:https://www.france.tv/sport/
 END:VEVENT
 BEGIN:VEVENT
 UID:evt-0203@sport-alertes
-DTSTAMP:20261206T125507Z
+DTSTAMP:20261207T041505Z
 DTSTART;VALUE=DATE:20270702
 DTEND;VALUE=DATE:20270705
 TRANSP:TRANSPARENT
@@ -1642,7 +1885,7 @@ URL:https://www.eurosport.fr/
 END:VEVENT
 BEGIN:VEVENT
 UID:evt-0207@sport-alertes
-DTSTAMP:20261206T125507Z
+DTSTAMP:20261207T041505Z
 DTSTART;VALUE=DATE:20270709
 DTEND;VALUE=DATE:20270712
 TRANSP:TRANSPARENT
@@ -1657,7 +1900,7 @@ URL:https://www.eurosport.fr/
 END:VEVENT
 BEGIN:VEVENT
 UID:evt-0212@sport-alertes
-DTSTAMP:20261206T125507Z
+DTSTAMP:20261207T041505Z
 DTSTART;VALUE=DATE:20270730
 DTEND;VALUE=DATE:20270808
 TRANSP:TRANSPARENT
@@ -1674,7 +1917,7 @@ URL:https://www.france.tv/sport/
 END:VEVENT
 BEGIN:VEVENT
 UID:evt-0213@sport-alertes
-DTSTAMP:20261206T125507Z
+DTSTAMP:20261207T041505Z
 DTSTART;VALUE=DATE:20270731
 DTEND;VALUE=DATE:20270801
 TRANSP:TRANSPARENT
@@ -1689,7 +1932,7 @@ URL:https://www.eurosport.fr/
 END:VEVENT
 BEGIN:VEVENT
 UID:evt-0214@sport-alertes
-DTSTAMP:20261206T125507Z
+DTSTAMP:20261207T041505Z
 DTSTART;VALUE=DATE:20270802
 DTEND;VALUE=DATE:20270809
 TRANSP:TRANSPARENT
@@ -1704,7 +1947,7 @@ URL:https://www.eurosport.fr/
 END:VEVENT
 BEGIN:VEVENT
 UID:evt-0215@sport-alertes
-DTSTAMP:20261206T125507Z
+DTSTAMP:20261207T041505Z
 DTSTART;VALUE=DATE:20270811
 DTEND;VALUE=DATE:20270816
 TRANSP:TRANSPARENT
@@ -1720,7 +1963,7 @@ URL:https://www.eurosport.fr/
 END:VEVENT
 BEGIN:VEVENT
 UID:evt-0217@sport-alertes
-DTSTAMP:20261206T125507Z
+DTSTAMP:20261207T041505Z
 DTSTART;VALUE=DATE:20270815
 DTEND;VALUE=DATE:20270816
 TRANSP:TRANSPARENT
@@ -1735,7 +1978,7 @@ URL:https://www.eurosport.fr/
 END:VEVENT
 BEGIN:VEVENT
 UID:evt-0218@sport-alertes
-DTSTAMP:20261206T125507Z
+DTSTAMP:20261207T041505Z
 DTSTART;VALUE=DATE:20270818
 DTEND;VALUE=DATE:20270823
 TRANSP:TRANSPARENT
@@ -1750,7 +1993,7 @@ URL:https://www.eurosport.fr/
 END:VEVENT
 BEGIN:VEVENT
 UID:evt-0220@sport-alertes
-DTSTAMP:20261206T125507Z
+DTSTAMP:20261207T041505Z
 DTSTART;VALUE=DATE:20270820
 DTEND;VALUE=DATE:20270823
 TRANSP:TRANSPARENT
@@ -1765,7 +2008,7 @@ URL:https://www.eurosport.fr/
 END:VEVENT
 BEGIN:VEVENT
 UID:evt-0221@sport-alertes
-DTSTAMP:20261206T125507Z
+DTSTAMP:20261207T041505Z
 DTSTART;VALUE=DATE:20270821
 DTEND;VALUE=DATE:20270822
 TRANSP:TRANSPARENT
@@ -1781,7 +2024,7 @@ URL:https://www.eurosport.fr/
 END:VEVENT
 BEGIN:VEVENT
 UID:evt-0222@sport-alertes
-DTSTAMP:20261206T125507Z
+DTSTAMP:20261207T041505Z
 DTSTART;VALUE=DATE:20270822
 DTEND;VALUE=DATE:20270823
 TRANSP:TRANSPARENT
@@ -1796,7 +2039,7 @@ URL:https://www.eurosport.fr/
 END:VEVENT
 BEGIN:VEVENT
 UID:evt-0225@sport-alertes
-DTSTAMP:20261206T125507Z
+DTSTAMP:20261207T041505Z
 DTSTART;VALUE=DATE:20270826
 DTEND;VALUE=DATE:20270828
 TRANSP:TRANSPARENT
@@ -1812,7 +2055,7 @@ URL:https://www.france.tv/sport/
 END:VEVENT
 BEGIN:VEVENT
 UID:evt-0227@sport-alertes
-DTSTAMP:20261206T125507Z
+DTSTAMP:20261207T041505Z
 DTSTART;VALUE=DATE:20270829
 DTEND;VALUE=DATE:20270830
 TRANSP:TRANSPARENT
@@ -1829,7 +2072,7 @@ URL:https://www.france.tv/sport/
 END:VEVENT
 BEGIN:VEVENT
 UID:evt-0228@sport-alertes
-DTSTAMP:20261206T125507Z
+DTSTAMP:20261207T041505Z
 DTSTART;VALUE=DATE:20270901
 DTEND;VALUE=DATE:20270902
 TRANSP:TRANSPARENT
@@ -1846,7 +2089,7 @@ URL:https://www.france.tv/sport/
 END:VEVENT
 BEGIN:VEVENT
 UID:evt-0229@sport-alertes
-DTSTAMP:20261206T125507Z
+DTSTAMP:20261207T041505Z
 DTSTART;VALUE=DATE:20270902
 DTEND;VALUE=DATE:20270905
 TRANSP:TRANSPARENT
@@ -1863,7 +2106,7 @@ URL:https://www.france.tv/sport/
 END:VEVENT
 BEGIN:VEVENT
 UID:evt-0230@sport-alertes
-DTSTAMP:20261206T125507Z
+DTSTAMP:20261207T041505Z
 DTSTART;VALUE=DATE:20270904
 DTEND;VALUE=DATE:20270927
 TRANSP:TRANSPARENT
@@ -1880,7 +2123,7 @@ URL:https://www.eurosport.fr/
 END:VEVENT
 BEGIN:VEVENT
 UID:evt-0231@sport-alertes
-DTSTAMP:20261206T125507Z
+DTSTAMP:20261207T041505Z
 DTSTART;VALUE=DATE:20270905
 DTEND;VALUE=DATE:20270906
 TRANSP:TRANSPARENT
@@ -1897,7 +2140,7 @@ URL:https://www.france.tv/sport/
 END:VEVENT
 BEGIN:VEVENT
 UID:evt-0234@sport-alertes
-DTSTAMP:20261206T125507Z
+DTSTAMP:20261207T041505Z
 DTSTART;VALUE=DATE:20270910
 DTEND;VALUE=DATE:20270911
 TRANSP:TRANSPARENT
@@ -1912,7 +2155,7 @@ URL:https://www.eurosport.fr/
 END:VEVENT
 BEGIN:VEVENT
 UID:evt-0235@sport-alertes
-DTSTAMP:20261206T125507Z
+DTSTAMP:20261207T041505Z
 DTSTART;VALUE=DATE:20270910
 DTEND;VALUE=DATE:20270913
 TRANSP:TRANSPARENT
@@ -1928,7 +2171,7 @@ URL:https://www.eurosport.fr/
 END:VEVENT
 BEGIN:VEVENT
 UID:evt-0236@sport-alertes
-DTSTAMP:20261206T125507Z
+DTSTAMP:20261207T041505Z
 DTSTART;VALUE=DATE:20270910
 DTEND;VALUE=DATE:20270913
 TRANSP:TRANSPARENT
@@ -1943,7 +2186,7 @@ URL:https://www.eurosport.fr/
 END:VEVENT
 BEGIN:VEVENT
 UID:evt-0237@sport-alertes
-DTSTAMP:20261206T125507Z
+DTSTAMP:20261207T041505Z
 DTSTART;VALUE=DATE:20270912
 DTEND;VALUE=DATE:20270913
 TRANSP:TRANSPARENT
@@ -1958,7 +2201,7 @@ URL:https://www.eurosport.fr/
 END:VEVENT
 BEGIN:VEVENT
 UID:evt-0238@sport-alertes
-DTSTAMP:20261206T125507Z
+DTSTAMP:20261207T041505Z
 DTSTART;VALUE=DATE:20270925
 DTEND;VALUE=DATE:20270927
 TRANSP:TRANSPARENT
@@ -1973,7 +2216,7 @@ URL:https://www.eurosport.fr/
 END:VEVENT
 BEGIN:VEVENT
 UID:evt-0256@sport-alertes
-DTSTAMP:20261206T125507Z
+DTSTAMP:20261207T041505Z
 DTSTART;VALUE=DATE:20271003
 DTEND;VALUE=DATE:20271011
 TRANSP:TRANSPARENT
@@ -1991,7 +2234,7 @@ URL:https://www.eurosport.fr/
 END:VEVENT
 BEGIN:VEVENT
 UID:evt-0242@sport-alertes
-DTSTAMP:20261206T125507Z
+DTSTAMP:20261207T041505Z
 DTSTART;VALUE=DATE:20271009
 DTEND;VALUE=DATE:20271010
 TRANSP:TRANSPARENT
@@ -2006,7 +2249,7 @@ URL:https://www.eurosport.fr/
 END:VEVENT
 BEGIN:VEVENT
 UID:evt-0243@sport-alertes
-DTSTAMP:20261206T125507Z
+DTSTAMP:20261207T041505Z
 DTSTART;VALUE=DATE:20271012
 DTEND;VALUE=DATE:20271018
 TRANSP:TRANSPARENT
@@ -2021,7 +2264,7 @@ URL:https://www.eurosport.fr/
 END:VEVENT
 BEGIN:VEVENT
 UID:evt-0244@sport-alertes
-DTSTAMP:20261206T125507Z
+DTSTAMP:20261207T041505Z
 DTSTART;VALUE=DATE:20271012
 DTEND;VALUE=DATE:20271015
 TRANSP:TRANSPARENT
