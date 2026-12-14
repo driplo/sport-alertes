@@ -703,10 +703,10 @@
   "pays": "Belgique",
   "genre": "F",
   "epreuve": "Élite femmes",
-  "diffuseur_fr": "Eurosport",
+  "diffuseur_fr": "Eurosport 2",
   "acces": "payant",
-  "fiabilite_diffuseur": "à confirmer",
-  "source": "sporza.be calendrier 2026-27 + cyclo-cross.fr (TV France au 29/10/2026) ; horaires hgcross.be/mol/ (cross en nocturne) relevés le 07/12/2026 ; Sporza annonçait 13:45/15:00",
+  "fiabilite_diffuseur": "confirmé (programme TV relevé le 14/12/2026)",
+  "source": "sporza.be calendrier 2026-27 + cyclo-cross.fr (TV France au 29/10/2026) ; horaires hgcross.be/mol/ (cross en nocturne) relevés le 07/12/2026 ; horaires hgcross.be/mol/ + Sporza concordants relevés le 14/12/2026 ; programme TV tvsports.fr (Eurosport 2, 16:55 F / 18:35 H) relevé le 14/12/2026",
   "liens": []
  },
  {
@@ -721,10 +721,10 @@
   "pays": "Belgique",
   "genre": "H",
   "epreuve": "Élite hommes",
-  "diffuseur_fr": "Eurosport",
+  "diffuseur_fr": "Eurosport 2",
   "acces": "payant",
-  "fiabilite_diffuseur": "à confirmer",
-  "source": "sporza.be calendrier 2026-27 + cyclo-cross.fr (TV France au 29/10/2026) ; horaires hgcross.be/mol/ (cross en nocturne) relevés le 07/12/2026 ; Sporza annonçait 13:45/15:00",
+  "fiabilite_diffuseur": "confirmé (programme TV relevé le 14/12/2026)",
+  "source": "sporza.be calendrier 2026-27 + cyclo-cross.fr (TV France au 29/10/2026) ; horaires hgcross.be/mol/ (cross en nocturne) relevés le 07/12/2026 ; horaires hgcross.be/mol/ + Sporza concordants relevés le 14/12/2026 ; programme TV tvsports.fr (Eurosport 2, 16:55 F / 18:35 H) relevé le 14/12/2026",
   "liens": []
  },
  {
@@ -739,10 +739,10 @@
   "pays": "Belgique",
   "genre": "F",
   "epreuve": "Élite femmes",
-  "diffuseur_fr": "Eurosport",
+  "diffuseur_fr": "Eurosport 2",
   "acces": "payant",
-  "fiabilite_diffuseur": "probable (Eurosport diffuse les manches de Coupe du monde ; programme France non publié au 30/11/2026)",
-  "source": "sporza.be calendrier 2026-27 + cyclo-cross.fr (TV France au 29/10/2026) ; horaires cyclocross24.com/race/antwerpen/ ; confirmés par ucicyclocrossworldcup.com/en/calendar/2026-2027/antwerpen-2 + sporza.be le 30/11/2026",
+  "fiabilite_diffuseur": "confirmé (programme TV relevé le 14/12/2026)",
+  "source": "sporza.be calendrier 2026-27 + cyclo-cross.fr (TV France au 29/10/2026) ; horaires cyclocross24.com/race/antwerpen/ ; confirmés par ucicyclocrossworldcup.com/en/calendar/2026-2027/antwerpen-2 + sporza.be le 30/11/2026 ; programme TV tvsports.fr (Eurosport 2, 13:30 F / 15:00 H) et horaires ucicyclocrossworldcup.com relevés le 14/12/2026",
   "liens": []
  },
  {
@@ -757,10 +757,10 @@
   "pays": "Belgique",
   "genre": "H",
   "epreuve": "Élite hommes",
-  "diffuseur_fr": "Eurosport",
+  "diffuseur_fr": "Eurosport 2",
   "acces": "payant",
-  "fiabilite_diffuseur": "probable (Eurosport diffuse les manches de Coupe du monde ; programme France non publié au 30/11/2026)",
-  "source": "sporza.be calendrier 2026-27 + cyclo-cross.fr (TV France au 29/10/2026) ; horaires cyclocross24.com/race/antwerpen/ ; confirmés par ucicyclocrossworldcup.com/en/calendar/2026-2027/antwerpen-2 + sporza.be le 30/11/2026",
+  "fiabilite_diffuseur": "confirmé (programme TV relevé le 14/12/2026)",
+  "source": "sporza.be calendrier 2026-27 + cyclo-cross.fr (TV France au 29/10/2026) ; horaires cyclocross24.com/race/antwerpen/ ; confirmés par ucicyclocrossworldcup.com/en/calendar/2026-2027/antwerpen-2 + sporza.be le 30/11/2026 ; programme TV tvsports.fr (Eurosport 2, 13:30 F / 15:00 H) et horaires ucicyclocrossworldcup.com relevés le 14/12/2026",
   "liens": []
  },
  {
@@ -775,10 +775,10 @@
   "pays": "Belgique",
   "genre": "F",
   "epreuve": "Élite femmes",
-  "diffuseur_fr": "Eurosport",
+  "diffuseur_fr": "Eurosport 2",
   "acces": "payant",
-  "fiabilite_diffuseur": "probable (Eurosport diffuse les manches de Coupe du monde ; programme France non publié au 30/11/2026)",
-  "source": "sporza.be calendrier 2026-27 + cyclo-cross.fr (TV France au 29/10/2026) ; horaires cyclocross24.com/race/koksijde/ ; confirmés par ucicyclocrossworldcup.com/en/calendar/2026-2027/koksijde-3 + sporza.be le 30/11/2026",
+  "fiabilite_diffuseur": "confirmé (programme TV relevé le 14/12/2026)",
+  "source": "sporza.be calendrier 2026-27 + cyclo-cross.fr (TV France au 29/10/2026) ; horaires cyclocross24.com/race/koksijde/ ; confirmés par ucicyclocrossworldcup.com/en/calendar/2026-2027/koksijde-3 + sporza.be le 30/11/2026 ; programme TV tvsports.fr (Eurosport 2, 13:30 F / 15:00 H) et horaires ucicyclocrossworldcup.com relevés le 14/12/2026",
   "liens": []
  },
  {
@@ -793,10 +793,10 @@
   "pays": "Belgique",
   "genre": "H",
   "epreuve": "Élite hommes",
-  "diffuseur_fr": "Eurosport",
+  "diffuseur_fr": "Eurosport 2",
   "acces": "payant",
-  "fiabilite_diffuseur": "probable (Eurosport diffuse les manches de Coupe du monde ; programme France non publié au 30/11/2026)",
-  "source": "sporza.be calendrier 2026-27 + cyclo-cross.fr (TV France au 29/10/2026) ; horaires cyclocross24.com/race/koksijde/ ; confirmés par ucicyclocrossworldcup.com/en/calendar/2026-2027/koksijde-3 + sporza.be le 30/11/2026",
+  "fiabilite_diffuseur": "confirmé (programme TV relevé le 14/12/2026)",
+  "source": "sporza.be calendrier 2026-27 + cyclo-cross.fr (TV France au 29/10/2026) ; horaires cyclocross24.com/race/koksijde/ ; confirmés par ucicyclocrossworldcup.com/en/calendar/2026-2027/koksijde-3 + sporza.be le 30/11/2026 ; programme TV tvsports.fr (Eurosport 2, 13:30 F / 15:00 H) et horaires ucicyclocrossworldcup.com relevés le 14/12/2026",
   "liens": []
  },
  {
@@ -922,7 +922,7 @@
   "diffuseur_fr": "Eurosport",
   "acces": "payant",
   "fiabilite_diffuseur": "probable (Eurosport diffuse les manches de Coupe du monde ; programme France non publié au 30/11/2026)",
-  "source": "sporza.be calendrier 2026-27 + cyclo-cross.fr (TV France au 29/10/2026) ; horaires cyclocross24.com/race/gavere/ (relevés le 30/11/2026) ; horaires 13:40/15:10 concordants sur le calendrier Sporza 2026-27 (relu le 07/12/2026)",
+  "source": "sporza.be calendrier 2026-27 + cyclo-cross.fr (TV France au 29/10/2026) ; horaires cyclocross24.com/race/gavere/ (relevés le 30/11/2026) ; horaires 13:40/15:10 concordants sur le calendrier Sporza 2026-27 (relu le 07/12/2026) ; horaires ucicyclocrossworldcup.com relevés le 14/12/2026",
   "liens": []
  },
  {
@@ -940,7 +940,7 @@
   "diffuseur_fr": "Eurosport",
   "acces": "payant",
   "fiabilite_diffuseur": "probable (Eurosport diffuse les manches de Coupe du monde ; programme France non publié au 30/11/2026)",
-  "source": "sporza.be calendrier 2026-27 + cyclo-cross.fr (TV France au 29/10/2026) ; horaires cyclocross24.com/race/gavere/ (relevés le 30/11/2026) ; horaires 13:40/15:10 concordants sur le calendrier Sporza 2026-27 (relu le 07/12/2026)",
+  "source": "sporza.be calendrier 2026-27 + cyclo-cross.fr (TV France au 29/10/2026) ; horaires cyclocross24.com/race/gavere/ (relevés le 30/11/2026) ; horaires 13:40/15:10 concordants sur le calendrier Sporza 2026-27 (relu le 07/12/2026) ; horaires ucicyclocrossworldcup.com relevés le 14/12/2026",
   "liens": []
  },
  {
@@ -958,7 +958,7 @@
   "diffuseur_fr": "Eurosport",
   "acces": "payant",
   "fiabilite_diffuseur": "probable (Eurosport diffuse les manches de Coupe du monde ; programme France non publié au 30/11/2026)",
-  "source": "sporza.be calendrier 2026-27 + cyclo-cross.fr (TV France au 29/10/2026) ; horaires cyclocross24.com/race/namur/ (relevés le 30/11/2026) ; horaires 13:40/15:10 concordants sur le calendrier Sporza 2026-27 (relu le 07/12/2026)",
+  "source": "sporza.be calendrier 2026-27 + cyclo-cross.fr (TV France au 29/10/2026) ; horaires cyclocross24.com/race/namur/ (relevés le 30/11/2026) ; horaires 13:40/15:10 concordants sur le calendrier Sporza 2026-27 (relu le 07/12/2026) ; horaires ucicyclocrossworldcup.com relevés le 14/12/2026",
   "liens": []
  },
  {
@@ -976,7 +976,7 @@
   "diffuseur_fr": "Eurosport",
   "acces": "payant",
   "fiabilite_diffuseur": "probable (Eurosport diffuse les manches de Coupe du monde ; programme France non publié au 30/11/2026)",
-  "source": "sporza.be calendrier 2026-27 + cyclo-cross.fr (TV France au 29/10/2026) ; horaires cyclocross24.com/race/namur/ (relevés le 30/11/2026) ; horaires 13:40/15:10 concordants sur le calendrier Sporza 2026-27 (relu le 07/12/2026)",
+  "source": "sporza.be calendrier 2026-27 + cyclo-cross.fr (TV France au 29/10/2026) ; horaires cyclocross24.com/race/namur/ (relevés le 30/11/2026) ; horaires 13:40/15:10 concordants sur le calendrier Sporza 2026-27 (relu le 07/12/2026) ; horaires ucicyclocrossworldcup.com relevés le 14/12/2026",
   "liens": []
  },
  {
@@ -994,7 +994,7 @@
   "diffuseur_fr": "Eurosport",
   "acces": "payant",
   "fiabilite_diffuseur": "probable (Eurosport diffuse les manches de Coupe du monde ; programme France non publié au 30/11/2026)",
-  "source": "sporza.be calendrier 2026-27 + cyclo-cross.fr (TV France au 29/10/2026) ; horaires cyclocross24.com/race/besancon/ (relevés le 30/11/2026) ; horaires 13:40/15:10 concordants sur le calendrier Sporza 2026-27 (relu le 07/12/2026)",
+  "source": "sporza.be calendrier 2026-27 + cyclo-cross.fr (TV France au 29/10/2026) ; horaires cyclocross24.com/race/besancon/ (relevés le 30/11/2026) ; horaires 13:40/15:10 concordants sur le calendrier Sporza 2026-27 (relu le 07/12/2026) ; horaires ucicyclocrossworldcup.com relevés le 14/12/2026",
   "liens": []
  },
  {
@@ -1012,7 +1012,7 @@
   "diffuseur_fr": "Eurosport",
   "acces": "payant",
   "fiabilite_diffuseur": "probable (Eurosport diffuse les manches de Coupe du monde ; programme France non publié au 30/11/2026)",
-  "source": "sporza.be calendrier 2026-27 + cyclo-cross.fr (TV France au 29/10/2026) ; horaires cyclocross24.com/race/besancon/ (relevés le 30/11/2026) ; horaires 13:40/15:10 concordants sur le calendrier Sporza 2026-27 (relu le 07/12/2026)",
+  "source": "sporza.be calendrier 2026-27 + cyclo-cross.fr (TV France au 29/10/2026) ; horaires cyclocross24.com/race/besancon/ (relevés le 30/11/2026) ; horaires 13:40/15:10 concordants sur le calendrier Sporza 2026-27 (relu le 07/12/2026) ; horaires ucicyclocrossworldcup.com relevés le 14/12/2026",
   "liens": []
  },
  {
@@ -1058,15 +1058,15 @@
   "circuit": "Événement show",
   "debut": "2026-12-30",
   "fin": "2026-12-30",
-  "heure_fr": "",
+  "heure_fr": "18:15",
   "lieu": "Gelsenkirchen",
   "pays": "Allemagne",
   "genre": "H+F",
-  "epreuve": "Biathlon auf Schalke (World Team Challenge, mass start + poursuite en duos)",
+  "epreuve": "Biathlon auf Schalke (World Team Challenge, mass start 18:15 + poursuite 19:12 en duos)",
   "diffuseur_fr": "Pas de chaîne française – Sportschau (ARD), ZDF sportstudio",
   "acces": "à confirmer",
-  "fiabilite_diffuseur": "à confirmer (aucune diffusion France annoncée au 30/11/2026) ; horaire publié quelques semaines avant",
-  "source": "veltins-arena.de (relevé le 30/11/2026)",
+  "fiabilite_diffuseur": "à confirmer (aucune diffusion France annoncée au 14/12/2026)",
+  "source": "veltins-arena.de (relevé le 30/11/2026) ; horaires biathlon-aufschalke.de (programme de l'organisateur, susceptible d'ajustements) relevés le 14/12/2026",
   "liens": [
    {
     "nom": "Sportschau (ARD)",
@@ -1091,15 +1091,33 @@
   "circuit": "X²O Badkamers Trofee",
   "debut": "2027-01-01",
   "fin": "2027-01-01",
-  "heure_fr": "",
+  "heure_fr": "13:45",
   "lieu": "Baal",
   "pays": "Belgique",
-  "genre": "H+F",
-  "epreuve": "Course élite",
+  "genre": "F",
+  "epreuve": "Élite femmes",
   "diffuseur_fr": "Eurosport",
   "acces": "payant",
   "fiabilite_diffuseur": "à confirmer",
-  "source": "sporza.be calendrier 2026-27 + cyclo-cross.fr (TV France au 29/10/2026)",
+  "source": "sporza.be calendrier 2026-27 + cyclo-cross.fr (TV France au 29/10/2026) ; horaires gpsvennys.be/programma/ (organisateur) + Sporza relevés le 14/12/2026",
+  "liens": []
+ },
+ {
+  "id": "evt-0037-h",
+  "sport": "Cyclisme",
+  "discipline": "Cyclo-cross",
+  "circuit": "X²O Badkamers Trofee",
+  "debut": "2027-01-01",
+  "fin": "2027-01-01",
+  "heure_fr": "15:00",
+  "lieu": "Baal",
+  "pays": "Belgique",
+  "genre": "H",
+  "epreuve": "Élite hommes",
+  "diffuseur_fr": "Eurosport",
+  "acces": "payant",
+  "fiabilite_diffuseur": "à confirmer",
+  "source": "sporza.be calendrier 2026-27 + cyclo-cross.fr (TV France au 29/10/2026) ; horaires gpsvennys.be/programma/ (organisateur) + Sporza relevés le 14/12/2026",
   "liens": []
  },
  {
@@ -1117,7 +1135,7 @@
   "diffuseur_fr": "Eurosport (+ L'Équipe pour les étapes françaises ?)",
   "acces": "payant",
   "fiabilite_diffuseur": "probable",
-  "source": "wikipedia 2026-27 FIS Cross-Country World Cup + fis-ski.com ; horaires etusuora.com (horaires non confirmés par la FIS, relevés le 30/11/2026, à revérifier)",
+  "source": "wikipedia 2026-27 FIS Cross-Country World Cup + fis-ski.com ; horaires etusuora.com (relevés le 30/11/2026) ; horaires fis-ski.com (programme officiel PDF du 04/12/2026) et worldcupstationdesrousses.fr relevés le 14/12/2026",
   "liens": []
  },
  {
@@ -1135,7 +1153,7 @@
   "diffuseur_fr": "L'Équipe (clair) + Eurosport",
   "acces": "gratuit",
   "fiabilite_diffuseur": "probable (droits L'Équipe jusqu'en 2030)",
-  "source": "proxcskiing.com + wikipedia 2026-27 Biathlon World Cup",
+  "source": "proxcskiing.com + wikipedia 2026-27 Biathlon World Cup ; horaires biathlonworld.com relevés le 14/12/2026",
   "liens": []
  },
  {
@@ -1153,7 +1171,7 @@
   "diffuseur_fr": "L'Équipe (clair) + Eurosport",
   "acces": "gratuit",
   "fiabilite_diffuseur": "probable (droits L'Équipe jusqu'en 2030)",
-  "source": "proxcskiing.com + wikipedia 2026-27 Biathlon World Cup",
+  "source": "proxcskiing.com + wikipedia 2026-27 Biathlon World Cup ; horaires biathlonworld.com relevés le 14/12/2026",
   "liens": []
  },
  {
@@ -1163,15 +1181,33 @@
   "circuit": "Superprestige",
   "debut": "2027-01-02",
   "fin": "2027-01-02",
-  "heure_fr": "",
+  "heure_fr": "13:40",
   "lieu": "Gullegem",
   "pays": "Belgique",
-  "genre": "H+F",
-  "epreuve": "Course élite",
+  "genre": "F",
+  "epreuve": "Élite femmes",
   "diffuseur_fr": "Eurosport 2",
   "acces": "payant",
   "fiabilite_diffuseur": "confirmé",
-  "source": "sporza.be calendrier 2026-27 + cyclo-cross.fr (TV France au 29/10/2026)",
+  "source": "sporza.be calendrier 2026-27 + cyclo-cross.fr (TV France au 29/10/2026) ; horaires superprestigecyclocross.be (organisateur) + Sporza relevés le 14/12/2026",
+  "liens": []
+ },
+ {
+  "id": "evt-0041-h",
+  "sport": "Cyclisme",
+  "discipline": "Cyclo-cross",
+  "circuit": "Superprestige",
+  "debut": "2027-01-02",
+  "fin": "2027-01-02",
+  "heure_fr": "15:10",
+  "lieu": "Gullegem",
+  "pays": "Belgique",
+  "genre": "H",
+  "epreuve": "Élite hommes",
+  "diffuseur_fr": "Eurosport 2",
+  "acces": "payant",
+  "fiabilite_diffuseur": "confirmé",
+  "source": "sporza.be calendrier 2026-27 + cyclo-cross.fr (TV France au 29/10/2026) ; horaires superprestigecyclocross.be (organisateur) + Sporza relevés le 14/12/2026",
   "liens": []
  },
  {
@@ -1189,7 +1225,7 @@
   "diffuseur_fr": "Eurosport (+ L'Équipe pour les étapes françaises ?)",
   "acces": "payant",
   "fiabilite_diffuseur": "probable",
-  "source": "wikipedia 2026-27 FIS Cross-Country World Cup + fis-ski.com ; horaires etusuora.com (horaires non confirmés par la FIS, relevés le 30/11/2026, à revérifier)",
+  "source": "wikipedia 2026-27 FIS Cross-Country World Cup + fis-ski.com ; horaires etusuora.com (relevés le 30/11/2026) ; horaires fis-ski.com (programme officiel PDF du 04/12/2026) et worldcupstationdesrousses.fr relevés le 14/12/2026",
   "liens": []
  },
  {
@@ -1207,7 +1243,7 @@
   "diffuseur_fr": "Eurosport (+ L'Équipe pour les étapes françaises ?)",
   "acces": "payant",
   "fiabilite_diffuseur": "probable",
-  "source": "wikipedia 2026-27 FIS Cross-Country World Cup + fis-ski.com ; horaires etusuora.com (horaires non confirmés par la FIS, relevés le 30/11/2026, à revérifier)",
+  "source": "wikipedia 2026-27 FIS Cross-Country World Cup + fis-ski.com ; horaires etusuora.com (relevés le 30/11/2026) ; horaires fis-ski.com (programme officiel PDF du 04/12/2026) et worldcupstationdesrousses.fr relevés le 14/12/2026",
   "liens": []
  },
  {
@@ -1225,7 +1261,7 @@
   "diffuseur_fr": "L'Équipe (clair) + Eurosport",
   "acces": "gratuit",
   "fiabilite_diffuseur": "probable (droits L'Équipe jusqu'en 2030)",
-  "source": "proxcskiing.com + wikipedia 2026-27 Biathlon World Cup",
+  "source": "proxcskiing.com + wikipedia 2026-27 Biathlon World Cup ; horaires biathlonworld.com relevés le 14/12/2026",
   "liens": []
  },
  {
@@ -1243,7 +1279,7 @@
   "diffuseur_fr": "L'Équipe (clair) + Eurosport",
   "acces": "gratuit",
   "fiabilite_diffuseur": "probable (droits L'Équipe jusqu'en 2030)",
-  "source": "proxcskiing.com + wikipedia 2026-27 Biathlon World Cup",
+  "source": "proxcskiing.com + wikipedia 2026-27 Biathlon World Cup ; horaires biathlonworld.com relevés le 14/12/2026",
   "liens": []
  },
  {
@@ -1261,7 +1297,7 @@
   "diffuseur_fr": "Eurosport",
   "acces": "payant",
   "fiabilite_diffuseur": "probable (Eurosport diffuse les manches de Coupe du monde ; programme France non publié au 30/11/2026)",
-  "source": "sporza.be calendrier 2026-27 + cyclo-cross.fr (TV France au 29/10/2026) ; horaires cyclocross24.com/race/zonhoven/ (relevés le 30/11/2026, à revérifier)",
+  "source": "sporza.be calendrier 2026-27 + cyclo-cross.fr (TV France au 29/10/2026) ; horaires cyclocross24.com/race/zonhoven/ (relevés le 30/11/2026) ; horaires confirmés par ucicyclocrossworldcup.com/en/calendar/2026-2027/zonhoven-4 le 14/12/2026",
   "liens": []
  },
  {
@@ -1279,7 +1315,7 @@
   "diffuseur_fr": "Eurosport",
   "acces": "payant",
   "fiabilite_diffuseur": "probable (Eurosport diffuse les manches de Coupe du monde ; programme France non publié au 30/11/2026)",
-  "source": "sporza.be calendrier 2026-27 + cyclo-cross.fr (TV France au 29/10/2026) ; horaires cyclocross24.com/race/zonhoven/ (relevés le 30/11/2026, à revérifier)",
+  "source": "sporza.be calendrier 2026-27 + cyclo-cross.fr (TV France au 29/10/2026) ; horaires cyclocross24.com/race/zonhoven/ (relevés le 30/11/2026) ; horaires confirmés par ucicyclocrossworldcup.com/en/calendar/2026-2027/zonhoven-4 le 14/12/2026",
   "liens": []
  },
  {
@@ -1297,7 +1333,7 @@
   "diffuseur_fr": "Eurosport (+ L'Équipe pour les étapes françaises ?)",
   "acces": "payant",
   "fiabilite_diffuseur": "probable",
-  "source": "wikipedia 2026-27 FIS Cross-Country World Cup + fis-ski.com ; horaires etusuora.com (horaires non confirmés par la FIS, relevés le 30/11/2026, à revérifier)",
+  "source": "wikipedia 2026-27 FIS Cross-Country World Cup + fis-ski.com ; horaires etusuora.com (relevés le 30/11/2026) ; horaires fis-ski.com (programme officiel PDF du 04/12/2026) et worldcupstationdesrousses.fr relevés le 14/12/2026",
   "liens": []
  },
  {
@@ -1315,7 +1351,7 @@
   "diffuseur_fr": "Eurosport (+ L'Équipe pour les étapes françaises ?)",
   "acces": "payant",
   "fiabilite_diffuseur": "probable",
-  "source": "wikipedia 2026-27 FIS Cross-Country World Cup + fis-ski.com ; horaires etusuora.com (horaires non confirmés par la FIS, relevés le 30/11/2026, à revérifier)",
+  "source": "wikipedia 2026-27 FIS Cross-Country World Cup + fis-ski.com ; horaires etusuora.com (relevés le 30/11/2026) ; horaires fis-ski.com (programme officiel PDF du 04/12/2026) et worldcupstationdesrousses.fr relevés le 14/12/2026",
   "liens": []
  },
  {
@@ -4126,6 +4162,24 @@
   "liens": []
  },
  {
+  "id": "evt-0183",
+  "sport": "Cyclisme",
+  "discipline": "Route",
+  "circuit": "UCI Women's WorldTour",
+  "debut": "2027-05-06",
+  "fin": "2027-05-10",
+  "heure_fr": "",
+  "lieu": "Vuelta a Burgos Féminas",
+  "pays": "Espagne",
+  "genre": "F",
+  "epreuve": "Vuelta a Burgos Féminas (course par étapes)",
+  "diffuseur_fr": "Eurosport",
+  "acces": "payant",
+  "fiabilite_diffuseur": "probable",
+  "source": "cyclingnews.com 06/06/2026 ; dates UCI (communiqué du Comité directeur de Montréal, 20-22/09/2026, uci.org) relevées le 14/12/2026",
+  "liens": []
+ },
+ {
   "id": "evt-0178",
   "sport": "Athlétisme",
   "discipline": "Athlétisme",
@@ -4227,24 +4281,6 @@
   "acces": "gratuit",
   "fiabilite_diffuseur": "probable (droits L'Équipe jusqu'en 2028)",
   "source": "diamondleague.com/calendar",
-  "liens": []
- },
- {
-  "id": "evt-0183",
-  "sport": "Cyclisme",
-  "discipline": "Route",
-  "circuit": "UCI Women's WorldTour",
-  "debut": "2027-05-20",
-  "fin": "2027-05-23",
-  "heure_fr": "",
-  "lieu": "Vuelta a Burgos Féminas",
-  "pays": "Espagne",
-  "genre": "F",
-  "epreuve": "Vuelta a Burgos Féminas (course par étapes)",
-  "diffuseur_fr": "Eurosport",
-  "acces": "payant",
-  "fiabilite_diffuseur": "probable",
-  "source": "cyclingnews.com 06/06/2026",
   "liens": []
  },
  {
