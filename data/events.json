@@ -49,8 +49,8 @@
   "epreuve": "Course élite",
   "diffuseur_fr": "Eurosport",
   "acces": "payant",
-  "fiabilite_diffuseur": "à confirmer",
-  "source": "sporza.be calendrier 2026-27 + cyclo-cross.fr (TV France au 29/10/2026)",
+  "fiabilite_diffuseur": "probable (Eurosport / HBO Max diffuse tous les circuits de cyclo-cross en France : Coupe du monde, Superprestige, X²O, HG Cross)",
+  "source": "sporza.be calendrier 2026-27 + cyclo-cross.fr (TV France au 29/10/2026) ; règle diffuseur cyclo-cross (Eurosport) validée par l'utilisateur le 21/12/2026",
   "liens": []
  },
  {
@@ -1098,8 +1098,8 @@
   "epreuve": "Élite femmes",
   "diffuseur_fr": "Eurosport",
   "acces": "payant",
-  "fiabilite_diffuseur": "à confirmer",
-  "source": "sporza.be calendrier 2026-27 + cyclo-cross.fr (TV France au 29/10/2026) ; horaires gpsvennys.be/programma/ (organisateur) + Sporza relevés le 14/12/2026",
+  "fiabilite_diffuseur": "probable (Eurosport / HBO Max diffuse tous les circuits de cyclo-cross en France : Coupe du monde, Superprestige, X²O, HG Cross)",
+  "source": "sporza.be calendrier 2026-27 + cyclo-cross.fr (TV France au 29/10/2026) ; horaires gpsvennys.be/programma/ (organisateur) + Sporza relevés le 14/12/2026 ; règle diffuseur cyclo-cross (Eurosport) validée par l'utilisateur le 21/12/2026",
   "liens": []
  },
  {
@@ -1116,8 +1116,8 @@
   "epreuve": "Élite hommes",
   "diffuseur_fr": "Eurosport",
   "acces": "payant",
-  "fiabilite_diffuseur": "à confirmer",
-  "source": "sporza.be calendrier 2026-27 + cyclo-cross.fr (TV France au 29/10/2026) ; horaires gpsvennys.be/programma/ (organisateur) + Sporza relevés le 14/12/2026",
+  "fiabilite_diffuseur": "probable (Eurosport / HBO Max diffuse tous les circuits de cyclo-cross en France : Coupe du monde, Superprestige, X²O, HG Cross)",
+  "source": "sporza.be calendrier 2026-27 + cyclo-cross.fr (TV France au 29/10/2026) ; horaires gpsvennys.be/programma/ (organisateur) + Sporza relevés le 14/12/2026 ; règle diffuseur cyclo-cross (Eurosport) validée par l'utilisateur le 21/12/2026",
   "liens": []
  },
  {
@@ -1572,10 +1572,10 @@
   "pays": "France",
   "genre": "H+F",
   "epreuve": "Championnats de France",
-  "diffuseur_fr": "France TV (environ 70 min de direct)",
+  "diffuseur_fr": "France TV + Eurosport",
   "acces": "gratuit",
   "fiabilite_diffuseur": "à confirmer",
-  "source": "dicodusport.fr + cif-ffc.fr",
+  "source": "dicodusport.fr + cif-ffc.fr ; France TV + Eurosport selon le guide FFC cité par cyclo-cross.fr (relevé le 21/12/2026)",
   "liens": []
  },
  {
@@ -2254,8 +2254,8 @@
   "epreuve": "Course élite",
   "diffuseur_fr": "Eurosport",
   "acces": "payant",
-  "fiabilite_diffuseur": "à confirmer",
-  "source": "sporza.be calendrier 2026-27 + cyclo-cross.fr (TV France au 29/10/2026)",
+  "fiabilite_diffuseur": "probable (Eurosport / HBO Max diffuse tous les circuits de cyclo-cross en France : Coupe du monde, Superprestige, X²O, HG Cross)",
+  "source": "sporza.be calendrier 2026-27 + cyclo-cross.fr (TV France au 29/10/2026) ; règle diffuseur cyclo-cross (Eurosport) validée par l'utilisateur le 21/12/2026",
   "liens": []
  },
  {
@@ -2328,8 +2328,8 @@
   "epreuve": "Course élite",
   "diffuseur_fr": "Eurosport",
   "acces": "payant",
-  "fiabilite_diffuseur": "à confirmer",
-  "source": "sporza.be calendrier 2026-27 + cyclo-cross.fr (TV France au 29/10/2026)",
+  "fiabilite_diffuseur": "probable (Eurosport / HBO Max diffuse tous les circuits de cyclo-cross en France : Coupe du monde, Superprestige, X²O, HG Cross)",
+  "source": "sporza.be calendrier 2026-27 + cyclo-cross.fr (TV France au 29/10/2026) ; règle diffuseur cyclo-cross (Eurosport) validée par l'utilisateur le 21/12/2026",
   "liens": []
  },
  {
@@ -2418,8 +2418,8 @@
   "epreuve": "Course élite",
   "diffuseur_fr": "Eurosport",
   "acces": "payant",
-  "fiabilite_diffuseur": "à confirmer",
-  "source": "sporza.be calendrier 2026-27 + cyclo-cross.fr (TV France au 29/10/2026)",
+  "fiabilite_diffuseur": "probable (Eurosport / HBO Max diffuse tous les circuits de cyclo-cross en France : Coupe du monde, Superprestige, X²O, HG Cross)",
+  "source": "sporza.be calendrier 2026-27 + cyclo-cross.fr (TV France au 29/10/2026) ; règle diffuseur cyclo-cross (Eurosport) validée par l'utilisateur le 21/12/2026",
   "liens": []
  },
  {
@@ -2548,8 +2548,8 @@
   "epreuve": "Course élite",
   "diffuseur_fr": "Eurosport",
   "acces": "payant",
-  "fiabilite_diffuseur": "à confirmer",
-  "source": "sporza.be calendrier 2026-27 + cyclo-cross.fr (TV France au 29/10/2026)",
+  "fiabilite_diffuseur": "probable (Eurosport / HBO Max diffuse tous les circuits de cyclo-cross en France : Coupe du monde, Superprestige, X²O, HG Cross)",
+  "source": "sporza.be calendrier 2026-27 + cyclo-cross.fr (TV France au 29/10/2026) ; règle diffuseur cyclo-cross (Eurosport) validée par l'utilisateur le 21/12/2026",
   "liens": []
  },
  {
